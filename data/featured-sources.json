@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T21:46:29.972090Z",
+  "generated_at": "2026-12-02T17:09:48.079100Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 2,
+  "total_items": 14,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 193,
+      "duration_ms": 171,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 203,
-      "duration_ms": 105,
+      "duration_ms": 80,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 2940,
+      "duration_ms": 554,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 2770,
+      "duration_ms": 942,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 3057,
+      "duration_ms": 1139,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 346,
+      "duration_ms": 1256,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 579,
+      "duration_ms": 1549,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 41,
+      "duration_ms": 47,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 4319,
+      "duration_ms": 2247,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -160,7 +160,7 @@
       "effective_feed_url": "rsshub://bilibili/user/video/385670211",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 1,
+      "duration_ms": 0,
       "error": "No connection adapters were found for 'rsshub://bilibili/user/video/385670211'",
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1245,
+      "duration_ms": 1157,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,7 +184,7 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 2,
+      "total_items": 6,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
@@ -192,63 +192,328 @@
       ],
       "items": [
         {
-          "id": "8e7e8e87faaa394d2498d6c57901e17631d2e330",
+          "id": "b95a8a0c7421dab6294da6370bacbb7e1e38b8a4",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "在给 Next Token 做年终盘点的专题页\n\n现在搞这种东西真是简单。\n\n以前得吭哧瘪肚搞好久，一个人的话得弄好几天才行；现在扔几个参考进去，随便调一调就搞好了",
+          "url": "https://x.com/op7418/status/2128152587442737321",
+          "published_at": "2026-12-02T15:41:30Z",
+          "summary": "在给 Next Token 做年终盘点的专题页 现在搞这种东西真是简单。 以前得吭哧瘪肚搞好久，一个人的话得弄好几天才行；现在扔几个参考进去，随便调一调就搞好了💬3🔄0❤️2👀2005📊4⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "4f849e75afc21b7f3889a750d4ce73de3ed88ef1",
           "site_id": "featuredrss",
           "site_name": "常看博主精选",
           "source": "阿真Irene",
           "region": "domestic",
-          "title": "千问大小姐转正，表情包与动图短片制作详细教程分享！",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzYzODgwNw%3D%3D&mid=2247499223&idx=1&sn=5a56abdb233f1da2b8f58990ff094d67",
-          "published_at": "2026-12-01T03:47:00Z",
-          "summary": "太可爱了哈哈哈。"
+          "title": "实测Midjourney Niji V8，依旧插画审美天花板。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzYzODgwNw%3D%3D&mid=2247499229&idx=1&sn=15ff5ea72da167aac6805f25301bd5ee",
+          "published_at": "2026-12-02T04:48:00Z",
+          "summary": "多风格超大杯实测+提示词分享。"
         },
         {
-          "id": "052bbf02a85b32b21c9202fb213452fa203feff1",
+          "id": "b9441e1c8dfc3527ded15e6a5a775e465e68821d",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "补充说明\n\nhttps://t.co/cWAL2hWV9S",
+          "url": "https://x.com/op7418/status/2127954448240845016",
+          "published_at": "2026-12-02T02:34:10Z",
+          "summary": "补充说明 x.com/rodydavis/stat…Rody Davis@rodydavisThere is a lot of confusion and misinformation going around with the updated Antigravity TOS. Some important things to callout are required for using Antigravity in other tools: - Should not modify the harness or binary - Only use ACP…"
+        },
+        {
+          "id": "759123acebecf30eb1b828a2c58dcbbf066e83e1",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "场景创作过程和素材分解\n\nhttps://t.co/Kf3s1FZLQ0",
+          "url": "https://x.com/op7418/status/2127947722334625998",
+          "published_at": "2026-12-02T02:07:27Z",
+          "summary": "场景创作过程和素材分解 x.com/echtzeittokyo/…echtzeittokyo エヒトツァイト@echtzeittokyoI created this Blade Runner scene in @UnrealEngine 5.8 with @claudeai (Fable 5.2 / Opus 5.5) – here's the full breakdown:Your browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬3🔄1❤️5👀309…"
+        },
+        {
+          "id": "29b47c1faa92a33b2826dcfaaacccab35eb636b1",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "这个牛逼，用 Claude 和虚幻 5 一起重建了《银翼杀手》里边的场景\n\n3D 素材用的是 tripo 生成的，氛围太好了",
+          "url": "https://x.com/op7418/status/2127942293877608473",
+          "published_at": "2026-12-02T01:45:52Z",
+          "summary": "这个牛逼，用 Claude 和虚幻 5 一起重建了《银翼杀手》里边的场景 3D 素材用的是 tripo 生成的，氛围太好了Your browser does not support the video tag.🔗 View on Twitter💬57🔄13❤️222👀21905📊87⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "57981ae1ea143610e1c40453a0538873acc17b38",
           "site_id": "featuredrss",
           "site_name": "常看博主精选",
           "source": "数字生命卡兹克",
           "region": "domestic",
-          "title": "字节上线全模态音频模型Seed Audio 1.5，音频创作也终于迎来了它的Seedance。",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689024&idx=1&sn=21156eb481bf0e2954e61baf1032e091",
-          "published_at": "2026-12-01T03:11:00Z",
-          "summary": "创作者的黄金时代"
+          "title": "Prompt和Skill之后，我们可能都得学一点「AI管理学」。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689031&idx=1&sn=04b319503da2d336d810922a0cd8ccc1",
+          "published_at": "2026-12-01T23:56:00Z",
+          "summary": "你可以指挥3000个Agent吗？"
         }
       ]
     },
     "global": {
       "label": "国外精选",
-      "total_items": 0,
+      "total_items": 8,
       "feed_total": 7,
       "ok_feeds": 5,
       "failed_feeds": [
         "rsshub://bilibili/user/video/302188068",
         "rsshub://bilibili/user/video/385670211"
       ],
-      "items": []
+      "items": [
+        {
+          "id": "47a55db428f7e78d5031c2f39a19e54cae195dab",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "OpenAI(@OpenAI)",
+          "region": "global",
+          "title": "Can your dot help you find exactly what you’re looking for without having to endlessly scroll?\n\nYes,...",
+          "url": "https://x.com/OpenAI/status/2128140116573241756",
+          "published_at": "2026-12-02T14:51:57Z",
+          "summary": "Can your dot help you find exactly what you’re looking for without having to endlessly scroll? Yes, it can.Your browser does not support the video tag.🔗 View on Twitter💬7🔄8❤️205👀46962📊24⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "411489393331bc2e8d1638bfedd63695aaafe20d",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "OpenAI(@OpenAI)",
+          "region": "global",
+          "title": "What can your dot do?\n\nSpot an opportunity and act on it.\n\nLike catching a price drop and helping yo...",
+          "url": "https://x.com/OpenAI/status/2128137041762533531",
+          "published_at": "2026-12-02T14:39:44Z",
+          "summary": "What can your dot do? Spot an opportunity and act on it. Like catching a price drop and helping you get the difference back.Your browser does not support the video tag.🔗 View on Twitter💬12🔄12❤️401👀66947📊46⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "23945b350c76519a3e4ab59d8a52ca1c81c29394",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "OpenAI(@OpenAI)",
+          "region": "global",
+          "title": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU,...",
+          "url": "https://x.com/OpenAI/status/2128136924430991456",
+          "published_at": "2026-12-02T14:39:16Z",
+          "summary": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide. Yes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein. Rolling out now in ChatGPT. openai.com/index/bringing…Your browser does not support the video tag.🔗 View on Twitter💬670🔄703…"
+        },
+        {
+          "id": "154bc34f052941deb7708663dfdd21d3b31c73d4",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "OpenAI(@OpenAI)",
+          "region": "global",
+          "title": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient toke...",
+          "url": "https://x.com/OpenAI/status/2127923202923860274",
+          "published_at": "2026-12-02T00:30:01Z",
+          "summary": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. To help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our expan…"
+        },
+        {
+          "id": "b6ba671494edd1125969f753986a9ad8c5b2853e",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "OpenAI(@OpenAI)",
+          "region": "global",
+          "title": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient toke...",
+          "url": "https://x.com/OpenAI/status/2127922309256388620",
+          "published_at": "2026-12-02T00:26:28Z",
+          "summary": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. To help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our expan…"
+        },
+        {
+          "id": "d6cad6c2e506e1e0634621ed789505e2c11919a9",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "New to Gemini? No need to reintroduce yourself.  Easily import your memories from another AI app in ...",
+          "url": "https://x.com/GeminiApp/status/2127848338536218966",
+          "published_at": "2026-12-01T19:32:32Z",
+          "summary": "New to Gemini? No need to reintroduce yourself. Easily import your memories from another AI app in just a few clicks, and bring your old chats too. Learn more at gemini.google/import-memory💬7🔄1❤️18👀11058📊9⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "e8a753a5641a80abc8a4ab5b6574148ebe8fa85a",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "10)  Get a clearer picture of your finances by connecting Google Wallet to Gemini.\n\nVisualize your s...",
+          "url": "https://x.com/GeminiApp/status/2127848335679865153",
+          "published_at": "2026-12-01T19:32:31Z",
+          "summary": "10) Get a clearer picture of your finances by connecting Google Wallet to Gemini. Visualize your spending, find forgotten subscriptions, and set budgets while keeping the choice to turn the connection on or off anytime.Your browser does not support the video tag.🔗 View on Twitter…"
+        },
+        {
+          "id": "32b1dd96e377e8850886a345815483a2fbfcca47",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "November was a big month for Gemini Drops. Catch up on the latest updates, including Gemini 4 Neon, ...",
+          "url": "https://x.com/GeminiApp/status/2127847177913618742",
+          "published_at": "2026-12-01T19:27:55Z",
+          "summary": "November was a big month for Gemini Drops. Catch up on the latest updates, including Gemini 4 Neon, Tasks, custom GIFs, and more ⬇️💬76🔄71❤️982👀100437📊182⚡ Powered by xgo.ing"
+        }
+      ]
     }
   },
   "items": [
     {
-      "id": "8e7e8e87faaa394d2498d6c57901e17631d2e330",
+      "id": "b95a8a0c7421dab6294da6370bacbb7e1e38b8a4",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "在给 Next Token 做年终盘点的专题页\n\n现在搞这种东西真是简单。\n\n以前得吭哧瘪肚搞好久，一个人的话得弄好几天才行；现在扔几个参考进去，随便调一调就搞好了",
+      "url": "https://x.com/op7418/status/2128152587442737321",
+      "published_at": "2026-12-02T15:41:30Z",
+      "summary": "在给 Next Token 做年终盘点的专题页 现在搞这种东西真是简单。 以前得吭哧瘪肚搞好久，一个人的话得弄好几天才行；现在扔几个参考进去，随便调一调就搞好了💬3🔄0❤️2👀2005📊4⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "47a55db428f7e78d5031c2f39a19e54cae195dab",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "OpenAI(@OpenAI)",
+      "region": "global",
+      "title": "Can your dot help you find exactly what you’re looking for without having to endlessly scroll?\n\nYes,...",
+      "url": "https://x.com/OpenAI/status/2128140116573241756",
+      "published_at": "2026-12-02T14:51:57Z",
+      "summary": "Can your dot help you find exactly what you’re looking for without having to endlessly scroll? Yes, it can.Your browser does not support the video tag.🔗 View on Twitter💬7🔄8❤️205👀46962📊24⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "411489393331bc2e8d1638bfedd63695aaafe20d",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "OpenAI(@OpenAI)",
+      "region": "global",
+      "title": "What can your dot do?\n\nSpot an opportunity and act on it.\n\nLike catching a price drop and helping yo...",
+      "url": "https://x.com/OpenAI/status/2128137041762533531",
+      "published_at": "2026-12-02T14:39:44Z",
+      "summary": "What can your dot do? Spot an opportunity and act on it. Like catching a price drop and helping you get the difference back.Your browser does not support the video tag.🔗 View on Twitter💬12🔄12❤️401👀66947📊46⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "23945b350c76519a3e4ab59d8a52ca1c81c29394",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "OpenAI(@OpenAI)",
+      "region": "global",
+      "title": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU,...",
+      "url": "https://x.com/OpenAI/status/2128136924430991456",
+      "published_at": "2026-12-02T14:39:16Z",
+      "summary": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide. Yes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein. Rolling out now in ChatGPT. openai.com/index/bringing…Your browser does not support the video tag.🔗 View on Twitter💬670🔄703…"
+    },
+    {
+      "id": "4f849e75afc21b7f3889a750d4ce73de3ed88ef1",
       "site_id": "featuredrss",
       "site_name": "常看博主精选",
       "source": "阿真Irene",
       "region": "domestic",
-      "title": "千问大小姐转正，表情包与动图短片制作详细教程分享！",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzYzODgwNw%3D%3D&mid=2247499223&idx=1&sn=5a56abdb233f1da2b8f58990ff094d67",
-      "published_at": "2026-12-01T03:47:00Z",
-      "summary": "太可爱了哈哈哈。"
+      "title": "实测Midjourney Niji V8，依旧插画审美天花板。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzYzODgwNw%3D%3D&mid=2247499229&idx=1&sn=15ff5ea72da167aac6805f25301bd5ee",
+      "published_at": "2026-12-02T04:48:00Z",
+      "summary": "多风格超大杯实测+提示词分享。"
     },
     {
-      "id": "052bbf02a85b32b21c9202fb213452fa203feff1",
+      "id": "b9441e1c8dfc3527ded15e6a5a775e465e68821d",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "补充说明\n\nhttps://t.co/cWAL2hWV9S",
+      "url": "https://x.com/op7418/status/2127954448240845016",
+      "published_at": "2026-12-02T02:34:10Z",
+      "summary": "补充说明 x.com/rodydavis/stat…Rody Davis@rodydavisThere is a lot of confusion and misinformation going around with the updated Antigravity TOS. Some important things to callout are required for using Antigravity in other tools: - Should not modify the harness or binary - Only use ACP…"
+    },
+    {
+      "id": "759123acebecf30eb1b828a2c58dcbbf066e83e1",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "场景创作过程和素材分解\n\nhttps://t.co/Kf3s1FZLQ0",
+      "url": "https://x.com/op7418/status/2127947722334625998",
+      "published_at": "2026-12-02T02:07:27Z",
+      "summary": "场景创作过程和素材分解 x.com/echtzeittokyo/…echtzeittokyo エヒトツァイト@echtzeittokyoI created this Blade Runner scene in @UnrealEngine 5.8 with @claudeai (Fable 5.2 / Opus 5.5) – here's the full breakdown:Your browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬3🔄1❤️5👀309…"
+    },
+    {
+      "id": "29b47c1faa92a33b2826dcfaaacccab35eb636b1",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "这个牛逼，用 Claude 和虚幻 5 一起重建了《银翼杀手》里边的场景\n\n3D 素材用的是 tripo 生成的，氛围太好了",
+      "url": "https://x.com/op7418/status/2127942293877608473",
+      "published_at": "2026-12-02T01:45:52Z",
+      "summary": "这个牛逼，用 Claude 和虚幻 5 一起重建了《银翼杀手》里边的场景 3D 素材用的是 tripo 生成的，氛围太好了Your browser does not support the video tag.🔗 View on Twitter💬57🔄13❤️222👀21905📊87⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "154bc34f052941deb7708663dfdd21d3b31c73d4",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "OpenAI(@OpenAI)",
+      "region": "global",
+      "title": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient toke...",
+      "url": "https://x.com/OpenAI/status/2127923202923860274",
+      "published_at": "2026-12-02T00:30:01Z",
+      "summary": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. To help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our expan…"
+    },
+    {
+      "id": "b6ba671494edd1125969f753986a9ad8c5b2853e",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "OpenAI(@OpenAI)",
+      "region": "global",
+      "title": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient toke...",
+      "url": "https://x.com/OpenAI/status/2127922309256388620",
+      "published_at": "2026-12-02T00:26:28Z",
+      "summary": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. To help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our expan…"
+    },
+    {
+      "id": "57981ae1ea143610e1c40453a0538873acc17b38",
       "site_id": "featuredrss",
       "site_name": "常看博主精选",
       "source": "数字生命卡兹克",
       "region": "domestic",
-      "title": "字节上线全模态音频模型Seed Audio 1.5，音频创作也终于迎来了它的Seedance。",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689024&idx=1&sn=21156eb481bf0e2954e61baf1032e091",
-      "published_at": "2026-12-01T03:11:00Z",
-      "summary": "创作者的黄金时代"
+      "title": "Prompt和Skill之后，我们可能都得学一点「AI管理学」。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689031&idx=1&sn=04b319503da2d336d810922a0cd8ccc1",
+      "published_at": "2026-12-01T23:56:00Z",
+      "summary": "你可以指挥3000个Agent吗？"
+    },
+    {
+      "id": "d6cad6c2e506e1e0634621ed789505e2c11919a9",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "New to Gemini? No need to reintroduce yourself.  Easily import your memories from another AI app in ...",
+      "url": "https://x.com/GeminiApp/status/2127848338536218966",
+      "published_at": "2026-12-01T19:32:32Z",
+      "summary": "New to Gemini? No need to reintroduce yourself. Easily import your memories from another AI app in just a few clicks, and bring your old chats too. Learn more at gemini.google/import-memory💬7🔄1❤️18👀11058📊9⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "e8a753a5641a80abc8a4ab5b6574148ebe8fa85a",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "10)  Get a clearer picture of your finances by connecting Google Wallet to Gemini.\n\nVisualize your s...",
+      "url": "https://x.com/GeminiApp/status/2127848335679865153",
+      "published_at": "2026-12-01T19:32:31Z",
+      "summary": "10) Get a clearer picture of your finances by connecting Google Wallet to Gemini. Visualize your spending, find forgotten subscriptions, and set budgets while keeping the choice to turn the connection on or off anytime.Your browser does not support the video tag.🔗 View on Twitter…"
+    },
+    {
+      "id": "32b1dd96e377e8850886a345815483a2fbfcca47",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "November was a big month for Gemini Drops. Catch up on the latest updates, including Gemini 4 Neon, ...",
+      "url": "https://x.com/GeminiApp/status/2127847177913618742",
+      "published_at": "2026-12-01T19:27:55Z",
+      "summary": "November was a big month for Gemini Drops. Catch up on the latest updates, including Gemini 4 Neon, Tasks, custom GIFs, and more ⬇️💬76🔄71❤️982👀100437📊182⚡ Powered by xgo.ing"
     }
   ]
 }
