@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T09:51:54.945582Z",
+  "generated_at": "2026-12-04T18:35:46.238392Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 29,
+  "total_items": 20,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 350,
+      "duration_ms": 458,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 205,
-      "duration_ms": 118,
+      "duration_ms": 151,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1316,
+      "duration_ms": 1603,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1109,
+      "duration_ms": 1213,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1535,
+      "duration_ms": 1796,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 530,
+      "duration_ms": 1307,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1808,
+      "duration_ms": 608,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 32,
+      "duration_ms": 63,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 2486,
+      "duration_ms": 2521,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1580,
+      "duration_ms": 1815,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,13 +184,24 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 27,
+      "total_items": 18,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
         "https://imjuya.github.io/juya-ai-daily/rss.xml"
       ],
       "items": [
+        {
+          "id": "a8884e91eed8090a4b7dc0ac9db56cf0d51bf7a4",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "卡尔的AI沃茨",
+          "region": "domestic",
+          "title": "完整剔除Claude偷写的毒代码！公开1套Gemini 4 Neon和Step 5的新工作流",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514377&idx=1&sn=7a92b4c69d48f3c1fa60fca3b4abc325",
+          "published_at": "2026-12-04T11:09:00Z",
+          "summary": "A/你出招吧"
+        },
         {
           "id": "120a170f495f92ca52e25298f5bc71d564b9b10f",
           "site_id": "featuredrss",
@@ -200,7 +211,7 @@
           "title": "而且它这个支持站内搜索，直接可以让 AI 每天自动帮你跑和监控那些比较热门的头部内容，这个对于运营也非常有用",
           "url": "https://x.com/op7418/status/2128712090785616364",
           "published_at": "2026-12-04T04:44:46Z",
-          "summary": "而且它这个支持站内搜索，直接可以让 AI 每天自动帮你跑和监控那些比较热门的头部内容，这个对于运营也非常有用💬0🔄0❤️4👀3109📊1⚡ Powered by xgo.ing"
+          "summary": "而且它这个支持站内搜索，直接可以让 AI 每天自动帮你跑和监控那些比较热门的头部内容，这个对于运营也非常有用💬0🔄0❤️6👀3876📊1⚡ Powered by xgo.ing"
         },
         {
           "id": "bc19c197caf0200288f207dc2b4688877e2e3379",
@@ -211,7 +222,7 @@
           "title": "它这里边可以让你自建 AI 分身：\n\n自定义开场白，然后上传你自己的知识库，按你的方式说话和回答问题，这个对于粉丝维护很有用啊",
           "url": "https://x.com/op7418/status/2128711727734985056",
           "published_at": "2026-12-04T04:43:20Z",
-          "summary": "它这里边可以让你自建 AI 分身： 自定义开场白，然后上传你自己的知识库，按你的方式说话和回答问题，这个对于粉丝维护很有用啊💬2🔄0❤️1👀3460📊2⚡ Powered by xgo.ing"
+          "summary": "它这里边可以让你自建 AI 分身： 自定义开场白，然后上传你自己的知识库，按你的方式说话和回答问题，这个对于粉丝维护很有用啊💬2🔄0❤️1👀4321📊2⚡ Powered by xgo.ing"
         },
         {
           "id": "6118a40e2cc9c54a1454860ef4c513340af11153",
@@ -233,7 +244,7 @@
           "title": "啊？抖音居然开放 CLI 了\n\n可以让 Agent 直接帮你投稿、互动评论、进行作品分析、账号记录，还可以分析粉丝关系。\n\n我没想到抖音居然这么开放，这一下估计很多 AI 评论和自动化机器人要上了。\n...",
           "url": "https://x.com/op7418/status/2128705222373769363",
           "published_at": "2026-12-04T04:17:29Z",
-          "summary": "啊？抖音居然开放 CLI 了 可以让 Agent 直接帮你投稿、互动评论、进行作品分析、账号记录，还可以分析粉丝关系。 我没想到抖音居然这么开放，这一下估计很多 AI 评论和自动化机器人要上了。 不过其实通过官方的工具管是要比自己瞎弄要好，规则很清晰：在规范内的话就不用担心封号，规范外的话也容易被检测 这也是国内第一个这种头部内容平台敢开放 Agent 自动发布和自动评论的💬79🔄24❤️282👀39350📊137⚡ Powered by xgo.ing"
+          "summary": "啊？抖音居然开放 CLI 了 可以让 Agent 直接帮你投稿、互动评论、进行作品分析、账号记录，还可以分析粉丝关系。 我没想到抖音居然这么开放，这一下估计很多 AI 评论和自动化机器人要上了。 不过其实通过官方的工具管是要比自己瞎弄要好，规则很清晰：在规范内的话就不用担心封号，规范外的话也容易被检测 这也是国内第一个这种头部内容平台敢开放 Agent 自动发布和自动评论的💬96🔄40❤️364👀54872📊175⚡ Powered by xgo.ing"
         },
         {
           "id": "e3b1ec14ceef542fa9aff05560a565fc7835ede4",
@@ -277,7 +288,7 @@
           "title": "这个机甲游戏也很好",
           "url": "https://x.com/op7418/status/2128692894819356784",
           "published_at": "2026-12-04T03:28:29Z",
-          "summary": "这个机甲游戏也很好Leo Ge@gliang9机甲的夜战是非常迷人的！！！ #indiedev#indiegameYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬2🔄0❤️14👀5182📊4⚡ Powered by xgo.ing"
+          "summary": "这个机甲游戏也很好Leo Ge@gliang9机甲的夜战是非常迷人的！！！ #indiedev#indiegameYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬3🔄0❤️22👀7561📊5⚡ Powered by xgo.ing"
         },
         {
           "id": "c94734cbc9ed7cc3347bc8e81f2c58c48ed594bc",
@@ -299,7 +310,7 @@
           "title": "我还是没管那个代码里的注释，他的建议是把注释也一起删掉",
           "url": "https://x.com/op7418/status/2128671232384192681",
           "published_at": "2026-12-04T02:02:25Z",
-          "summary": "我还是没管那个代码里的注释，他的建议是把注释也一起删掉💬1🔄0❤️1👀2301📊1⚡ Powered by xgo.ing"
+          "summary": "我还是没管那个代码里的注释，他的建议是把注释也一起删掉💬1🔄0❤️1👀2641📊1⚡ Powered by xgo.ing"
         },
         {
           "id": "8128d64c36aae86b47b35a55471fbf6ee2dc6215",
@@ -310,7 +321,7 @@
           "title": "从扎克伯格到周受资再到老黄，每个人上听证会都能有这样一张类似的照片",
           "url": "https://x.com/op7418/status/2128668723372601612",
           "published_at": "2026-12-04T01:52:27Z",
-          "summary": "从扎克伯格到周受资再到老黄，每个人上听证会都能有这样一张类似的照片💬13🔄3❤️43👀17036📊16⚡ Powered by xgo.ing"
+          "summary": "从扎克伯格到周受资再到老黄，每个人上听证会都能有这样一张类似的照片💬14🔄3❤️54👀23052📊19⚡ Powered by xgo.ing"
         },
         {
           "id": "005efbeb98ce7c945312048ebe36cde992ab494b",
@@ -321,7 +332,7 @@
           "title": "🐂🍺 推荐阅读",
           "url": "https://x.com/op7418/status/2128666270044455259",
           "published_at": "2026-12-04T01:42:42Z",
-          "summary": "🐂🍺 推荐阅读Orange AI@oran_gex.com/i/article/2128…🔗 View Quoted Tweet💬0🔄1❤️12👀7414📊2⚡ Powered by xgo.ing"
+          "summary": "🐂🍺 推荐阅读Orange AI@oran_gex.com/i/article/2128…🔗 View Quoted Tweet💬0🔄1❤️17👀9286📊3⚡ Powered by xgo.ing"
         },
         {
           "id": "2a225db0499c98ec5f5388c014cadb10aa76bce1",
@@ -343,7 +354,7 @@
           "title": "一个 MiniMax M4 做的飞行小游戏，效果挺好啊",
           "url": "https://x.com/op7418/status/2128661953182913005",
           "published_at": "2026-12-04T01:25:32Z",
-          "summary": "一个 MiniMax M4 做的飞行小游戏，效果挺好啊Your browser does not support the video tag.🔗 View on Twitter💬34🔄3❤️134👀17721📊46⚡ Powered by xgo.ing"
+          "summary": "一个 MiniMax M4 做的飞行小游戏，效果挺好啊Your browser does not support the video tag.🔗 View on Twitter💬37🔄3❤️154👀21120📊51⚡ Powered by xgo.ing"
         },
         {
           "id": "5240924f40f5cbbce4dd44406d363a282b9f5497",
@@ -377,116 +388,6 @@
           "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689122&idx=1&sn=3df786924343f7ec844aee01e3731838",
           "published_at": "2026-12-03T23:54:00Z",
           "summary": "算力约束下的智能前沿"
-        },
-        {
-          "id": "30f2e712cdab180a3da7aa999b5e1a376faf9d2a",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "背部面板接缝处有点瑕疵，一次生成，让修的话也能修",
-          "url": "https://x.com/op7418/status/2128548841922429374",
-          "published_at": "2026-12-03T17:56:05Z",
-          "summary": "背部面板接缝处有点瑕疵，一次生成，让修的话也能修💬4🔄0❤️2👀3393📊4⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "211630569c8f310108a4e4d8f84ee12ce5208d62",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "Minimax M4 一次生成，纯 Html 单文件\n\n不依赖任何外部图片、字体、模型资源\n\n完全可交互的 3D 磁带录音机，提示词在视频最后",
-          "url": "https://x.com/op7418/status/2128547768339996894",
-          "published_at": "2026-12-03T17:51:49Z",
-          "summary": "Minimax M4 一次生成，纯 Html 单文件 不依赖任何外部图片、字体、模型资源 完全可交互的 3D 磁带录音机，提示词在视频最后Your browser does not support the video tag.🔗 View on Twitter💬41🔄19❤️209👀28822📊80⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "938d963dee27e635b3b8ebf5419944d82374c332",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "比如说，你想要找什么内容的参考，或者想找什么类型的设计作品，就可以让 Grok Bot 帮你找，它找的其实还挺全的",
-          "url": "https://x.com/op7418/status/2128503300245090813",
-          "published_at": "2026-12-03T14:55:07Z",
-          "summary": "比如说，你想要找什么内容的参考，或者想找什么类型的设计作品，就可以让 Grok Bot 帮你找，它找的其实还挺全的💬4🔄0❤️8👀2722📊5⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "29aa8546071fa46d2068b5807a2fb73fe3f706a1",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "刚好今天发了微信公众号以后，有一个朋友的问题我觉得挺好的，可以分享一下\n\n他问说应该去哪儿学 GPT 的生图的提示词和一些技巧\n\n我的建议其实是不要去学任何生图和提示词的技巧，应该把这些时间拿来看那些...",
-          "url": "https://x.com/op7418/status/2128501217450156387",
-          "published_at": "2026-12-03T14:46:50Z",
-          "summary": "刚好今天发了微信公众号以后，有一个朋友的问题我觉得挺好的，可以分享一下 他问说应该去哪儿学 GPT 的生图的提示词和一些技巧 我的建议其实是不要去学任何生图和提示词的技巧，应该把这些时间拿来看那些好的设计作品或者一些玩法，培养自己的审美 因为现在的 AI 都已经很厉害了，在理解上不需要什么特别的技巧，更多的是靠自己的品味，以及脑子里要知道自己生成的东西大概是什么样的，这个就需要长时间的训练和观察 而且有了 AI 以后，去找这些厉害的不同领域的优秀设计作品和东西，其实简单了不少歸藏(guizang.ai)@op7418在给 Next Token 做年终盘点…"
-        },
-        {
-          "id": "5bcb2dc133b0cd7b0a1834f57ec4a4902210a453",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "为了推他们的后量子密码学加密服务吗？\nhttps://t.co/VIne2cvJX1",
-          "url": "https://x.com/op7418/status/2128492323118223606",
-          "published_at": "2026-12-03T14:11:29Z",
-          "summary": "为了推他们的后量子密码学加密服务吗？ x.com/cloudflare/sta…Cloudflare@CloudflareCloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quan…"
-        },
-        {
-          "id": "955cf6c62ee290d8a28ee6ee8c9d8d6db0af2556",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "还加了一些 3D 素材",
-          "url": "https://x.com/op7418/status/2128487412242554886",
-          "published_at": "2026-12-03T13:51:59Z",
-          "summary": "还加了一些 3D 素材💬1🔄0❤️2👀2198📊1⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "25f273ce47ae08931f9dcee2c92be4f0453da390",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "继续迭代视频包装和剪辑 Skill\n\n新的主题也会同步到我的 PPT 和社交媒体卡片 Skill 上",
-          "url": "https://x.com/op7418/status/2128486779242287214",
-          "published_at": "2026-12-03T13:49:28Z",
-          "summary": "继续迭代视频包装和剪辑 Skill 新的主题也会同步到我的 PPT 和社交媒体卡片 Skill 上💬12🔄0❤️29👀6117📊16⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "9deccf03da7918fcf8b97ef285e4bb933cd75f79",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "@DashHuang 对了，纯想的新产品也很有意思：https://t.co/7zjhP7iRQd",
-          "url": "https://x.com/op7418/status/2128480112769442119",
-          "published_at": "2026-12-03T13:22:58Z",
-          "summary": "@DashHuang 对了，纯想的新产品也很有意思：x.com/chunxiangai/st…赵纯想@chunxiangaiCrommaCode 1.0.0 版本已经发布： 对 Antigravity、Claude Code、CodeX 的 GUI 使用体验，进行了多轮优化。1.0.0 版本中，梦幻泡影和量子堆肥均已闪亮登场。你的 AI 工作不再是纯文字的渲染，我们在 GPUI 中恣意狂欢，每一次思考都在与 GPU 共舞。 感谢社区意见箱的朋友的提议，所有意见都会被接管，很少被放弃！Your browser does not support the vi…"
-        },
-        {
-          "id": "238ff3a1e5a7e988b03ff1e13f7f69ac0c416363",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "顺便说一下，我是不会在不相关的内容下面去回复和推荐我的内容的，我觉得这样是非常不礼貌的一种行为。\n\n评论就评论，如果需要借对应的内容推荐自己的内容，我推荐的方法是转发之后评论在自己的推文下面",
-          "url": "https://x.com/op7418/status/2128469408901464496",
-          "published_at": "2026-12-03T12:40:26Z",
-          "summary": "顺便说一下，我是不会在不相关的内容下面去回复和推荐我的内容的，我觉得这样是非常不礼貌的一种行为。 评论就评论，如果需要借对应的内容推荐自己的内容，我推荐的方法是转发之后评论在自己的推文下面💬0🔄0❤️1👀34⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "f792c8b6cf0a2a89ffc55450eba6e38f235584d5",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "太敏感了，哥们儿，我就说个“套壳”俩字，就给我安上炒作的帽子了？\n\n套壳在你看来很负面吗？再说你扣帽子前能调研一下吗？我那 CodePilot 6000 多 star 是我刷的呗？\n\n好好说话都不会吗...",
-          "url": "https://x.com/op7418/status/2128464897319321629",
-          "published_at": "2026-12-03T12:22:31Z",
-          "summary": "太敏感了，哥们儿，我就说个“套壳”俩字，就给我安上炒作的帽子了？ 套壳在你看来很负面吗？再说你扣帽子前能调研一下吗？我那 CodePilot 6000 多 star 是我刷的呗？ 好好说话都不会吗？不知道 以为这几个软件是你写的呢 这几个软件作者还没啥呢？你还挺义愤填膺的？ 还顺便在评论区安利了一下你的文章，你要牛逼你转发呀，对吧？你在我评论区推你文章干嘛？又要蹭？又要骂？Erwin@ErwinWu000@op7418 我觉得你说话是真的离谱，把不同Harness接在一起就叫套壳？你根本就不知道这里面要做什么样的工程兜底。 我寻思你到底学过多少Agent…"
         }
       ]
     },
@@ -501,6 +402,17 @@
       ],
       "items": [
         {
+          "id": "1058d97204f52f0433ee2fb051a260e99044b702",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google AI(@GoogleAI)",
+          "region": "global",
+          "title": "Check out this week’s recap ⬇️\n\n— CellGemma is our new open model that predicts how human cells reac...",
+          "url": "https://x.com/GoogleAI/status/2128874428620505359",
+          "published_at": "2026-12-04T15:29:51Z",
+          "summary": "Check out this week’s recap ⬇️ — CellGemma is our new open model that predicts how human cells react to medicines, built on @GoogleGemma 4 — MedGemma 2 is our most advanced open model for healthcare, built on @GoogleGemma 4 — Gemini 4 Live and Gemini 4 Live Translate are our new…"
+        },
+        {
           "id": "4c2adfb0bff282e0192dec9c0f696773e044e55d",
           "site_id": "featuredrss",
           "site_name": "常看博主精选",
@@ -510,22 +422,33 @@
           "url": "https://x.com/OpenAI/status/2128580034936087028",
           "published_at": "2026-12-03T20:00:02Z",
           "summary": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities. Nonprofits can choose whichever AI tools best serve their work. OpenAI experts and engineers will work alongside them to support those choices and he…"
-        },
-        {
-          "id": "96717c4d7ebf19a3d51322379b533b54dc7b0f4c",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "OpenAI(@OpenAI)",
-          "region": "global",
-          "title": "Measuring alignment is difficult. We want to know whether models will behave as intended across far ...",
-          "url": "https://x.com/OpenAI/status/2128551052429635794",
-          "published_at": "2026-12-03T18:04:52Z",
-          "summary": "Measuring alignment is difficult. We want to know whether models will behave as intended across far more situations than we can ever test. At OpenAI, we combine evaluations on fixed tasks, monitoring during training and internal deployment, and adversarial auditing to elicit fail…"
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "1058d97204f52f0433ee2fb051a260e99044b702",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google AI(@GoogleAI)",
+      "region": "global",
+      "title": "Check out this week’s recap ⬇️\n\n— CellGemma is our new open model that predicts how human cells reac...",
+      "url": "https://x.com/GoogleAI/status/2128874428620505359",
+      "published_at": "2026-12-04T15:29:51Z",
+      "summary": "Check out this week’s recap ⬇️ — CellGemma is our new open model that predicts how human cells react to medicines, built on @GoogleGemma 4 — MedGemma 2 is our most advanced open model for healthcare, built on @GoogleGemma 4 — Gemini 4 Live and Gemini 4 Live Translate are our new…"
+    },
+    {
+      "id": "a8884e91eed8090a4b7dc0ac9db56cf0d51bf7a4",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "卡尔的AI沃茨",
+      "region": "domestic",
+      "title": "完整剔除Claude偷写的毒代码！公开1套Gemini 4 Neon和Step 5的新工作流",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514377&idx=1&sn=7a92b4c69d48f3c1fa60fca3b4abc325",
+      "published_at": "2026-12-04T11:09:00Z",
+      "summary": "A/你出招吧"
+    },
     {
       "id": "120a170f495f92ca52e25298f5bc71d564b9b10f",
       "site_id": "featuredrss",
@@ -535,7 +458,7 @@
       "title": "而且它这个支持站内搜索，直接可以让 AI 每天自动帮你跑和监控那些比较热门的头部内容，这个对于运营也非常有用",
       "url": "https://x.com/op7418/status/2128712090785616364",
       "published_at": "2026-12-04T04:44:46Z",
-      "summary": "而且它这个支持站内搜索，直接可以让 AI 每天自动帮你跑和监控那些比较热门的头部内容，这个对于运营也非常有用💬0🔄0❤️4👀3109📊1⚡ Powered by xgo.ing"
+      "summary": "而且它这个支持站内搜索，直接可以让 AI 每天自动帮你跑和监控那些比较热门的头部内容，这个对于运营也非常有用💬0🔄0❤️6👀3876📊1⚡ Powered by xgo.ing"
     },
     {
       "id": "bc19c197caf0200288f207dc2b4688877e2e3379",
@@ -546,7 +469,7 @@
       "title": "它这里边可以让你自建 AI 分身：\n\n自定义开场白，然后上传你自己的知识库，按你的方式说话和回答问题，这个对于粉丝维护很有用啊",
       "url": "https://x.com/op7418/status/2128711727734985056",
       "published_at": "2026-12-04T04:43:20Z",
-      "summary": "它这里边可以让你自建 AI 分身： 自定义开场白，然后上传你自己的知识库，按你的方式说话和回答问题，这个对于粉丝维护很有用啊💬2🔄0❤️1👀3460📊2⚡ Powered by xgo.ing"
+      "summary": "它这里边可以让你自建 AI 分身： 自定义开场白，然后上传你自己的知识库，按你的方式说话和回答问题，这个对于粉丝维护很有用啊💬2🔄0❤️1👀4321📊2⚡ Powered by xgo.ing"
     },
     {
       "id": "6118a40e2cc9c54a1454860ef4c513340af11153",
@@ -568,7 +491,7 @@
       "title": "啊？抖音居然开放 CLI 了\n\n可以让 Agent 直接帮你投稿、互动评论、进行作品分析、账号记录，还可以分析粉丝关系。\n\n我没想到抖音居然这么开放，这一下估计很多 AI 评论和自动化机器人要上了。\n...",
       "url": "https://x.com/op7418/status/2128705222373769363",
       "published_at": "2026-12-04T04:17:29Z",
-      "summary": "啊？抖音居然开放 CLI 了 可以让 Agent 直接帮你投稿、互动评论、进行作品分析、账号记录，还可以分析粉丝关系。 我没想到抖音居然这么开放，这一下估计很多 AI 评论和自动化机器人要上了。 不过其实通过官方的工具管是要比自己瞎弄要好，规则很清晰：在规范内的话就不用担心封号，规范外的话也容易被检测 这也是国内第一个这种头部内容平台敢开放 Agent 自动发布和自动评论的💬79🔄24❤️282👀39350📊137⚡ Powered by xgo.ing"
+      "summary": "啊？抖音居然开放 CLI 了 可以让 Agent 直接帮你投稿、互动评论、进行作品分析、账号记录，还可以分析粉丝关系。 我没想到抖音居然这么开放，这一下估计很多 AI 评论和自动化机器人要上了。 不过其实通过官方的工具管是要比自己瞎弄要好，规则很清晰：在规范内的话就不用担心封号，规范外的话也容易被检测 这也是国内第一个这种头部内容平台敢开放 Agent 自动发布和自动评论的💬96🔄40❤️364👀54872📊175⚡ Powered by xgo.ing"
     },
     {
       "id": "e3b1ec14ceef542fa9aff05560a565fc7835ede4",
@@ -612,7 +535,7 @@
       "title": "这个机甲游戏也很好",
       "url": "https://x.com/op7418/status/2128692894819356784",
       "published_at": "2026-12-04T03:28:29Z",
-      "summary": "这个机甲游戏也很好Leo Ge@gliang9机甲的夜战是非常迷人的！！！ #indiedev#indiegameYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬2🔄0❤️14👀5182📊4⚡ Powered by xgo.ing"
+      "summary": "这个机甲游戏也很好Leo Ge@gliang9机甲的夜战是非常迷人的！！！ #indiedev#indiegameYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬3🔄0❤️22👀7561📊5⚡ Powered by xgo.ing"
     },
     {
       "id": "c94734cbc9ed7cc3347bc8e81f2c58c48ed594bc",
@@ -634,7 +557,7 @@
       "title": "我还是没管那个代码里的注释，他的建议是把注释也一起删掉",
       "url": "https://x.com/op7418/status/2128671232384192681",
       "published_at": "2026-12-04T02:02:25Z",
-      "summary": "我还是没管那个代码里的注释，他的建议是把注释也一起删掉💬1🔄0❤️1👀2301📊1⚡ Powered by xgo.ing"
+      "summary": "我还是没管那个代码里的注释，他的建议是把注释也一起删掉💬1🔄0❤️1👀2641📊1⚡ Powered by xgo.ing"
     },
     {
       "id": "8128d64c36aae86b47b35a55471fbf6ee2dc6215",
@@ -645,7 +568,7 @@
       "title": "从扎克伯格到周受资再到老黄，每个人上听证会都能有这样一张类似的照片",
       "url": "https://x.com/op7418/status/2128668723372601612",
       "published_at": "2026-12-04T01:52:27Z",
-      "summary": "从扎克伯格到周受资再到老黄，每个人上听证会都能有这样一张类似的照片💬13🔄3❤️43👀17036📊16⚡ Powered by xgo.ing"
+      "summary": "从扎克伯格到周受资再到老黄，每个人上听证会都能有这样一张类似的照片💬14🔄3❤️54👀23052📊19⚡ Powered by xgo.ing"
     },
     {
       "id": "005efbeb98ce7c945312048ebe36cde992ab494b",
@@ -656,7 +579,7 @@
       "title": "🐂🍺 推荐阅读",
       "url": "https://x.com/op7418/status/2128666270044455259",
       "published_at": "2026-12-04T01:42:42Z",
-      "summary": "🐂🍺 推荐阅读Orange AI@oran_gex.com/i/article/2128…🔗 View Quoted Tweet💬0🔄1❤️12👀7414📊2⚡ Powered by xgo.ing"
+      "summary": "🐂🍺 推荐阅读Orange AI@oran_gex.com/i/article/2128…🔗 View Quoted Tweet💬0🔄1❤️17👀9286📊3⚡ Powered by xgo.ing"
     },
     {
       "id": "2a225db0499c98ec5f5388c014cadb10aa76bce1",
@@ -678,7 +601,7 @@
       "title": "一个 MiniMax M4 做的飞行小游戏，效果挺好啊",
       "url": "https://x.com/op7418/status/2128661953182913005",
       "published_at": "2026-12-04T01:25:32Z",
-      "summary": "一个 MiniMax M4 做的飞行小游戏，效果挺好啊Your browser does not support the video tag.🔗 View on Twitter💬34🔄3❤️134👀17721📊46⚡ Powered by xgo.ing"
+      "summary": "一个 MiniMax M4 做的飞行小游戏，效果挺好啊Your browser does not support the video tag.🔗 View on Twitter💬37🔄3❤️154👀21120📊51⚡ Powered by xgo.ing"
     },
     {
       "id": "5240924f40f5cbbce4dd44406d363a282b9f5497",
@@ -723,127 +646,6 @@
       "url": "https://x.com/OpenAI/status/2128580034936087028",
       "published_at": "2026-12-03T20:00:02Z",
       "summary": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities. Nonprofits can choose whichever AI tools best serve their work. OpenAI experts and engineers will work alongside them to support those choices and he…"
-    },
-    {
-      "id": "96717c4d7ebf19a3d51322379b533b54dc7b0f4c",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "OpenAI(@OpenAI)",
-      "region": "global",
-      "title": "Measuring alignment is difficult. We want to know whether models will behave as intended across far ...",
-      "url": "https://x.com/OpenAI/status/2128551052429635794",
-      "published_at": "2026-12-03T18:04:52Z",
-      "summary": "Measuring alignment is difficult. We want to know whether models will behave as intended across far more situations than we can ever test. At OpenAI, we combine evaluations on fixed tasks, monitoring during training and internal deployment, and adversarial auditing to elicit fail…"
-    },
-    {
-      "id": "30f2e712cdab180a3da7aa999b5e1a376faf9d2a",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "背部面板接缝处有点瑕疵，一次生成，让修的话也能修",
-      "url": "https://x.com/op7418/status/2128548841922429374",
-      "published_at": "2026-12-03T17:56:05Z",
-      "summary": "背部面板接缝处有点瑕疵，一次生成，让修的话也能修💬4🔄0❤️2👀3393📊4⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "211630569c8f310108a4e4d8f84ee12ce5208d62",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "Minimax M4 一次生成，纯 Html 单文件\n\n不依赖任何外部图片、字体、模型资源\n\n完全可交互的 3D 磁带录音机，提示词在视频最后",
-      "url": "https://x.com/op7418/status/2128547768339996894",
-      "published_at": "2026-12-03T17:51:49Z",
-      "summary": "Minimax M4 一次生成，纯 Html 单文件 不依赖任何外部图片、字体、模型资源 完全可交互的 3D 磁带录音机，提示词在视频最后Your browser does not support the video tag.🔗 View on Twitter💬41🔄19❤️209👀28822📊80⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "938d963dee27e635b3b8ebf5419944d82374c332",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "比如说，你想要找什么内容的参考，或者想找什么类型的设计作品，就可以让 Grok Bot 帮你找，它找的其实还挺全的",
-      "url": "https://x.com/op7418/status/2128503300245090813",
-      "published_at": "2026-12-03T14:55:07Z",
-      "summary": "比如说，你想要找什么内容的参考，或者想找什么类型的设计作品，就可以让 Grok Bot 帮你找，它找的其实还挺全的💬4🔄0❤️8👀2722📊5⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "29aa8546071fa46d2068b5807a2fb73fe3f706a1",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "刚好今天发了微信公众号以后，有一个朋友的问题我觉得挺好的，可以分享一下\n\n他问说应该去哪儿学 GPT 的生图的提示词和一些技巧\n\n我的建议其实是不要去学任何生图和提示词的技巧，应该把这些时间拿来看那些...",
-      "url": "https://x.com/op7418/status/2128501217450156387",
-      "published_at": "2026-12-03T14:46:50Z",
-      "summary": "刚好今天发了微信公众号以后，有一个朋友的问题我觉得挺好的，可以分享一下 他问说应该去哪儿学 GPT 的生图的提示词和一些技巧 我的建议其实是不要去学任何生图和提示词的技巧，应该把这些时间拿来看那些好的设计作品或者一些玩法，培养自己的审美 因为现在的 AI 都已经很厉害了，在理解上不需要什么特别的技巧，更多的是靠自己的品味，以及脑子里要知道自己生成的东西大概是什么样的，这个就需要长时间的训练和观察 而且有了 AI 以后，去找这些厉害的不同领域的优秀设计作品和东西，其实简单了不少歸藏(guizang.ai)@op7418在给 Next Token 做年终盘点…"
-    },
-    {
-      "id": "5bcb2dc133b0cd7b0a1834f57ec4a4902210a453",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "为了推他们的后量子密码学加密服务吗？\nhttps://t.co/VIne2cvJX1",
-      "url": "https://x.com/op7418/status/2128492323118223606",
-      "published_at": "2026-12-03T14:11:29Z",
-      "summary": "为了推他们的后量子密码学加密服务吗？ x.com/cloudflare/sta…Cloudflare@CloudflareCloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quan…"
-    },
-    {
-      "id": "955cf6c62ee290d8a28ee6ee8c9d8d6db0af2556",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "还加了一些 3D 素材",
-      "url": "https://x.com/op7418/status/2128487412242554886",
-      "published_at": "2026-12-03T13:51:59Z",
-      "summary": "还加了一些 3D 素材💬1🔄0❤️2👀2198📊1⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "25f273ce47ae08931f9dcee2c92be4f0453da390",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "继续迭代视频包装和剪辑 Skill\n\n新的主题也会同步到我的 PPT 和社交媒体卡片 Skill 上",
-      "url": "https://x.com/op7418/status/2128486779242287214",
-      "published_at": "2026-12-03T13:49:28Z",
-      "summary": "继续迭代视频包装和剪辑 Skill 新的主题也会同步到我的 PPT 和社交媒体卡片 Skill 上💬12🔄0❤️29👀6117📊16⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "9deccf03da7918fcf8b97ef285e4bb933cd75f79",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "@DashHuang 对了，纯想的新产品也很有意思：https://t.co/7zjhP7iRQd",
-      "url": "https://x.com/op7418/status/2128480112769442119",
-      "published_at": "2026-12-03T13:22:58Z",
-      "summary": "@DashHuang 对了，纯想的新产品也很有意思：x.com/chunxiangai/st…赵纯想@chunxiangaiCrommaCode 1.0.0 版本已经发布： 对 Antigravity、Claude Code、CodeX 的 GUI 使用体验，进行了多轮优化。1.0.0 版本中，梦幻泡影和量子堆肥均已闪亮登场。你的 AI 工作不再是纯文字的渲染，我们在 GPUI 中恣意狂欢，每一次思考都在与 GPU 共舞。 感谢社区意见箱的朋友的提议，所有意见都会被接管，很少被放弃！Your browser does not support the vi…"
-    },
-    {
-      "id": "238ff3a1e5a7e988b03ff1e13f7f69ac0c416363",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "顺便说一下，我是不会在不相关的内容下面去回复和推荐我的内容的，我觉得这样是非常不礼貌的一种行为。\n\n评论就评论，如果需要借对应的内容推荐自己的内容，我推荐的方法是转发之后评论在自己的推文下面",
-      "url": "https://x.com/op7418/status/2128469408901464496",
-      "published_at": "2026-12-03T12:40:26Z",
-      "summary": "顺便说一下，我是不会在不相关的内容下面去回复和推荐我的内容的，我觉得这样是非常不礼貌的一种行为。 评论就评论，如果需要借对应的内容推荐自己的内容，我推荐的方法是转发之后评论在自己的推文下面💬0🔄0❤️1👀34⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "f792c8b6cf0a2a89ffc55450eba6e38f235584d5",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "太敏感了，哥们儿，我就说个“套壳”俩字，就给我安上炒作的帽子了？\n\n套壳在你看来很负面吗？再说你扣帽子前能调研一下吗？我那 CodePilot 6000 多 star 是我刷的呗？\n\n好好说话都不会吗...",
-      "url": "https://x.com/op7418/status/2128464897319321629",
-      "published_at": "2026-12-03T12:22:31Z",
-      "summary": "太敏感了，哥们儿，我就说个“套壳”俩字，就给我安上炒作的帽子了？ 套壳在你看来很负面吗？再说你扣帽子前能调研一下吗？我那 CodePilot 6000 多 star 是我刷的呗？ 好好说话都不会吗？不知道 以为这几个软件是你写的呢 这几个软件作者还没啥呢？你还挺义愤填膺的？ 还顺便在评论区安利了一下你的文章，你要牛逼你转发呀，对吧？你在我评论区推你文章干嘛？又要蹭？又要骂？Erwin@ErwinWu000@op7418 我觉得你说话是真的离谱，把不同Harness接在一起就叫套壳？你根本就不知道这里面要做什么样的工程兜底。 我寻思你到底学过多少Agent…"
     }
   ]
 }
