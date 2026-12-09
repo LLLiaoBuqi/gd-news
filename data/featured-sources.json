@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T16:08:34.006490Z",
+  "generated_at": "2026-12-09T01:58:57.201426Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 9,
+  "total_items": 15,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 408,
+      "duration_ms": 560,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -33,8 +33,8 @@
       "feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
-      "item_count": 207,
-      "duration_ms": 129,
+      "item_count": 208,
+      "duration_ms": 123,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1241,
+      "duration_ms": 1052,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1420,
+      "duration_ms": 944,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1599,
+      "duration_ms": 1288,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1575,
+      "duration_ms": 846,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1168,
+      "duration_ms": 578,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 78,
+      "duration_ms": 63,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 2464,
+      "duration_ms": 2247,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1534,
+      "duration_ms": 1586,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,13 +184,46 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 8,
+      "total_items": 4,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
         "https://imjuya.github.io/juya-ai-daily/rss.xml"
       ],
       "items": [
+        {
+          "id": "7c0585418777540cd2be39e38cd550e745adafda",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "在 Gemini APP、flow、antigravity、Notebooklm 上都能使用",
+          "url": "https://x.com/op7418/status/2130350661913194774",
+          "published_at": "2026-12-08T17:15:52Z",
+          "summary": "在 Gemini APP、flow、antigravity、Notebooklm 上都能使用💬0🔄0❤️1👀1765⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "ae4a9e61e6fe6c9022df3706aa0397e272e9b3af",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "Nano banana 3 正式发布了！\n\n这次的新版本在图像的可控性上有了非常大的提升。\n\n支持通过点选或者是提示词隔离物体\n支持颜色和字体的精确控制\n支持直接输出透明 PNG\n支持直接输出可以编辑...",
+          "url": "https://x.com/op7418/status/2130349507137482899",
+          "published_at": "2026-12-08T17:11:17Z",
+          "summary": "Nano banana 3 正式发布了！ 这次的新版本在图像的可控性上有了非常大的提升。 支持通过点选或者是提示词隔离物体 支持颜色和字体的精确控制 支持直接输出透明 PNG 支持直接输出可以编辑的 SVG 图层 而且 SVG 拖动的时候还会根据背景图片的纹理进行变化。Your browser does not support the video tag.🔗 View on Twitter💬16🔄3❤️78👀12058📊27⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "c463c0412ff1aabc7efee2dfa66180ca83d43d59",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "Nano banana 3 已经向部分 Gemini app 用户推出了，感觉肯定是今晚发布了",
+          "url": "https://x.com/op7418/status/2130341213752770814",
+          "published_at": "2026-12-08T16:38:19Z",
+          "summary": "Nano banana 3 已经向部分 Gemini app 用户推出了，感觉肯定是今晚发布了Saadh@SaadhJawwadhGoogle Nano Banana 3 is here and now available in the Gemini App.🔗 View Quoted Tweet💬6🔄0❤️10👀4344📊5⚡ Powered by xgo.ing"
+        },
         {
           "id": "0bf20a887925145b930ba47df2131a0880fcf1cf",
           "site_id": "featuredrss",
@@ -200,90 +233,13 @@
           "title": "Opus 5.5 + Neon + @threejs  + GLSL \n\n纯代码生成的像素风 3D 仙侠场景",
           "url": "https://x.com/op7418/status/2130293078938534047",
           "published_at": "2026-12-08T13:27:03Z",
-          "summary": "Opus 5.5 + Neon + @threejs + GLSL 纯代码生成的像素风 3D 仙侠场景Your browser does not support the video tag.🔗 View on Twitter💬28🔄6❤️51👀6557📊35⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "75bcda0b9f4f042082957b32248d2a0011baf030",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "还是霓虹灯，看起来跟 Neon 还有点关系",
-          "url": "https://x.com/op7418/status/2130119499357868435",
-          "published_at": "2026-12-08T01:57:19Z",
-          "summary": "还是霓虹灯，看起来跟 Neon 还有点关系💬1🔄0❤️2👀2575📊1⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "663fc0d049c4895663fde3adaaac55dd83aeafe3",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "官方发布：",
-          "url": "https://x.com/op7418/status/2130115428030787732",
-          "published_at": "2026-12-08T01:41:08Z",
-          "summary": "官方发布：RyanLee@RyanLeeMiniMaxToday we’re open-sourcing MFlashKV, a high-performance NVMe I/O engine for KV caching on SSDs. Estimated cost per GB • HBM $220 • DRAM $10–34 • SSD $1.25 In a 768-session MiniMax-M4 replay, SSD-backed KV matched all-HBM at 14.2 ms median per output toke…"
-        },
-        {
-          "id": "f7fe94745f324709434010fb18fea40011b2b370",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "看来又有新的 Nano Banana 模型要发布了",
-          "url": "https://x.com/op7418/status/2130111755582115942",
-          "published_at": "2026-12-08T01:26:32Z",
-          "summary": "看来又有新的 Nano Banana 模型要发布了Logan Kilpatrick@OfficialLoganK🔗 View Quoted Tweet💬32🔄0❤️49👀12498📊25⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "684f8d12cd4b2fe3fa4eb0317fea846246e81ff9",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "数字生命卡兹克",
-          "region": "domestic",
-          "title": "分享一个我最近玩上瘾的Prompt，一句话把一切优化100倍。",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689196&idx=1&sn=e8fbd2230b52bf25f58bc31cf15623f7",
-          "published_at": "2026-12-07T23:56:00Z",
-          "summary": "大优化时代"
-        },
-        {
-          "id": "0857e4b2fd92e4f2b4c2ece3a687b5a4d6963ae4",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "啊？即梦居然上线了阿里的 HappyWan 视频模型",
-          "url": "https://x.com/op7418/status/2129976238332875052",
-          "published_at": "2026-12-07T16:28:02Z",
-          "summary": "啊？即梦居然上线了阿里的 HappyWan 视频模型💬24🔄1❤️47👀18776📊25⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "26c34a51f3acff5e32a1ed251fe23dba2b717e8d",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "项目地址：https://t.co/XIB4xz4j6D",
-          "url": "https://x.com/op7418/status/2129974598976541098",
-          "published_at": "2026-12-07T16:21:32Z",
-          "summary": "项目地址：github.com/MiniMax-AI/MFl…💬2🔄1❤️26👀13027📊9⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "e58b5a688be5fec065960497702a073ed7299036",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "MiniMax 这个 MFlashKV 的研究牛，直接给各大内存厂商整麻了估计。\n\n直接给存放 KV Cache 的成本降低了 160 倍\n\n他们把大语言模型推理时最占显存的 KV Cache，从昂贵...",
-          "url": "https://x.com/op7418/status/2129974520618561947",
-          "published_at": "2026-12-07T16:21:13Z",
-          "summary": "MiniMax 这个 MFlashKV 的研究牛，直接给各大内存厂商整麻了估计。 直接给存放 KV Cache 的成本降低了 160 倍 他们把大语言模型推理时最占显存的 KV Cache，从昂贵的 HBM 显存移动到了非常便宜的 SSD 固态硬盘上（HBM 是非常非常贵的）。 而且放到 SSD 上以后，最后的生成速度不会变慢。 如果用全国产 SSD 的话，可以降低 99.4% 的成本。 而且已经适配了华为的昇腾 950DT 和国产的 SSD💬109🔄61❤️742👀111677📊214⚡ Powered by xgo.ing"
+          "summary": "Opus 5.5 + Neon + @threejs + GLSL 纯代码生成的像素风 3D 仙侠场景Your browser does not support the video tag.🔗 View on Twitter💬34🔄10❤️87👀11078📊47⚡ Powered by xgo.ing"
         }
       ]
     },
     "global": {
       "label": "国外精选",
-      "total_items": 1,
+      "total_items": 11,
       "feed_total": 7,
       "ok_feeds": 5,
       "failed_feeds": [
@@ -291,6 +247,116 @@
         "rsshub://bilibili/user/video/385670211"
       ],
       "items": [
+        {
+          "id": "cedcf1f284a8f2305d3382a96cbe0a1016e9e778",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "OpenAI(@OpenAI)",
+          "region": "global",
+          "title": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discove...",
+          "url": "https://x.com/OpenAI/status/2130429982266843333",
+          "published_at": "2026-12-08T22:31:03Z",
+          "summary": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Daybreak models, with OpenAI coordinating the response. Searchlight brought the finding to us to help determine how far it reached. One of the hardest parts…"
+        },
+        {
+          "id": "0e9f6038a4a9a2be797523d3e474c60db7be6c49",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "And this is just the start. More artists and new styles are on the way.\n\nLearn more about these crea...",
+          "url": "https://x.com/GeminiApp/status/2130411477417054215",
+          "published_at": "2026-12-08T21:17:32Z",
+          "summary": "And this is just the start. More artists and new styles are on the way. Learn more about these creatives and try their designs out yourself in the Gemini app today.💬1🔄1❤️19👀7525📊4⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "956e0e43fe3305a75f58d8cbaccd81d92c66cd6c",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "You can also make your own: Save your colors, fonts, and references into a custom style and share th...",
+          "url": "https://x.com/GeminiApp/status/2130411475739287796",
+          "published_at": "2026-12-08T21:17:31Z",
+          "summary": "You can also make your own: Save your colors, fonts, and references into a custom style and share the link with others.Your browser does not support the video tag.🔗 View on Twitter💬2🔄2❤️27👀8245📊7⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "c312c548051c67f13b7a367fa408a8b2cf66e8ad",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "Introducing styles made by artists with Gemini\n\nToday we’re rolling out artist-created styles in Gem...",
+          "url": "https://x.com/GeminiApp/status/2130408817766944946",
+          "published_at": "2026-12-08T21:06:57Z",
+          "summary": "Introducing styles made by artists with Gemini Today we’re rolling out artist-created styles in Gemini: a new way to capture and share a distinct visual language. To build the first collection, we partnered directly with creatives across disciplines – from independent printmakers…"
+        },
+        {
+          "id": "e9b60926bd1e4f2aee8b9f68dafa3ccf231cf633",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "Create with many aspect ratios, transparent backgrounds, clearer text, stronger character consistenc...",
+          "url": "https://x.com/GeminiApp/status/2130359372874432595",
+          "published_at": "2026-12-08T17:50:29Z",
+          "summary": "Create with many aspect ratios, transparent backgrounds, clearer text, stronger character consistency, and multi-turn edits without scene drift, plus up to 2K resolution for Google AI Pro and Ultra subscribers.💬1🔄0❤️31👀10034📊4⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "5772c49edcc0cdf4a3da0259a0fee9e1e56a13da",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "Rolling out now to Gemini users 18+. Limits apply; features vary by plan.\nTry it at https://t.co/cme...",
+          "url": "https://x.com/GeminiApp/status/2130359374430535764",
+          "published_at": "2026-12-08T17:50:29Z",
+          "summary": "Rolling out now to Gemini users 18+. Limits apply; features vary by plan. Try it at gemini.google.com or read more. blog.google/innovation-and…💬0🔄1❤️39👀10235📊5⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "58cd57bf352628a1c0e88612c40748c4df9da7b6",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "Nano Banana 3 is rolling out in the Gemini app today, alongside a redesigned image creation and edit...",
+          "url": "https://x.com/GeminiApp/status/2130358851186958754",
+          "published_at": "2026-12-08T17:48:24Z",
+          "summary": "Nano Banana 3 is rolling out in the Gemini app today, alongside a redesigned image creation and editing experience 🍌 Here’s what’s new:💬77🔄155❤️1927👀138104📊325⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "73d79c1c9ea72657248ca7943260d8991e909011",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini.\n\n→ Precision editing\n→ New sty...",
+          "url": "https://x.com/GeminiApp/status/2130354931924148633",
+          "published_at": "2026-12-08T17:32:50Z",
+          "summary": "Introducing Nano Banana 3 and a fresh new image experience in Gemini. → Precision editing → New styles and templates → Rolling out free of charge for all users globally → And our best image model yet Try it today in Gemini.💬124🔄186❤️2246👀118350📊401⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "96821462dbc1ae47cb36ac7e60209cd5c7183ed8",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google AI(@GoogleAI)",
+          "region": "global",
+          "title": "You asked for more precision and control over your creations — say hello to Nano Banana 3, our best ...",
+          "url": "https://x.com/GoogleAI/status/2130347339936088108",
+          "published_at": "2026-12-08T17:02:40Z",
+          "summary": "You asked for more precision and control over your creations — say hello to Nano Banana 3, our best and most precise image model yet 🍌 It turns image generation into a true editing workflow. No more starting over just to refine one small detail. So, what exactly can it do? — Edit…"
+        },
+        {
+          "id": "8337dda26682997b3cb4dba6ce1dc3e45c95cc14",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google AI(@GoogleAI)",
+          "region": "global",
+          "title": "Nano Banana 3 is rolling out globally across Google products including @GeminiApp, @FlowbyGoogle, @G...",
+          "url": "https://x.com/GoogleAI/status/2130347341739659403",
+          "published_at": "2026-12-08T17:02:40Z",
+          "summary": "Nano Banana 3 is rolling out globally across Google products including @GeminiApp, @FlowbyGoogle, @GoogleAIStudio, @antigravity, the Gemini API, Gemini for business, and more. Features, limits, and availability vary by product, country, and plan (18+). Learn more and see where to…"
+        },
         {
           "id": "895fb27ce91dedc5757e4ac105b32f2f1511d51a",
           "site_id": "featuredrss",
@@ -300,12 +366,155 @@
           "title": "What's better than two bananas",
           "url": "https://x.com/GeminiApp/status/2130264389769183472",
           "published_at": "2026-12-08T11:33:03Z",
-          "summary": "What's better than two bananas💬1154🔄278❤️6905👀413041📊1738⚡ Powered by xgo.ing"
+          "summary": "What's better than two bananas💬1428🔄340❤️9500👀718638📊2231⚡ Powered by xgo.ing"
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "cedcf1f284a8f2305d3382a96cbe0a1016e9e778",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "OpenAI(@OpenAI)",
+      "region": "global",
+      "title": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discove...",
+      "url": "https://x.com/OpenAI/status/2130429982266843333",
+      "published_at": "2026-12-08T22:31:03Z",
+      "summary": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Daybreak models, with OpenAI coordinating the response. Searchlight brought the finding to us to help determine how far it reached. One of the hardest parts…"
+    },
+    {
+      "id": "0e9f6038a4a9a2be797523d3e474c60db7be6c49",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "And this is just the start. More artists and new styles are on the way.\n\nLearn more about these crea...",
+      "url": "https://x.com/GeminiApp/status/2130411477417054215",
+      "published_at": "2026-12-08T21:17:32Z",
+      "summary": "And this is just the start. More artists and new styles are on the way. Learn more about these creatives and try their designs out yourself in the Gemini app today.💬1🔄1❤️19👀7525📊4⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "956e0e43fe3305a75f58d8cbaccd81d92c66cd6c",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "You can also make your own: Save your colors, fonts, and references into a custom style and share th...",
+      "url": "https://x.com/GeminiApp/status/2130411475739287796",
+      "published_at": "2026-12-08T21:17:31Z",
+      "summary": "You can also make your own: Save your colors, fonts, and references into a custom style and share the link with others.Your browser does not support the video tag.🔗 View on Twitter💬2🔄2❤️27👀8245📊7⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "c312c548051c67f13b7a367fa408a8b2cf66e8ad",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "Introducing styles made by artists with Gemini\n\nToday we’re rolling out artist-created styles in Gem...",
+      "url": "https://x.com/GeminiApp/status/2130408817766944946",
+      "published_at": "2026-12-08T21:06:57Z",
+      "summary": "Introducing styles made by artists with Gemini Today we’re rolling out artist-created styles in Gemini: a new way to capture and share a distinct visual language. To build the first collection, we partnered directly with creatives across disciplines – from independent printmakers…"
+    },
+    {
+      "id": "e9b60926bd1e4f2aee8b9f68dafa3ccf231cf633",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "Create with many aspect ratios, transparent backgrounds, clearer text, stronger character consistenc...",
+      "url": "https://x.com/GeminiApp/status/2130359372874432595",
+      "published_at": "2026-12-08T17:50:29Z",
+      "summary": "Create with many aspect ratios, transparent backgrounds, clearer text, stronger character consistency, and multi-turn edits without scene drift, plus up to 2K resolution for Google AI Pro and Ultra subscribers.💬1🔄0❤️31👀10034📊4⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "5772c49edcc0cdf4a3da0259a0fee9e1e56a13da",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "Rolling out now to Gemini users 18+. Limits apply; features vary by plan.\nTry it at https://t.co/cme...",
+      "url": "https://x.com/GeminiApp/status/2130359374430535764",
+      "published_at": "2026-12-08T17:50:29Z",
+      "summary": "Rolling out now to Gemini users 18+. Limits apply; features vary by plan. Try it at gemini.google.com or read more. blog.google/innovation-and…💬0🔄1❤️39👀10235📊5⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "58cd57bf352628a1c0e88612c40748c4df9da7b6",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "Nano Banana 3 is rolling out in the Gemini app today, alongside a redesigned image creation and edit...",
+      "url": "https://x.com/GeminiApp/status/2130358851186958754",
+      "published_at": "2026-12-08T17:48:24Z",
+      "summary": "Nano Banana 3 is rolling out in the Gemini app today, alongside a redesigned image creation and editing experience 🍌 Here’s what’s new:💬77🔄155❤️1927👀138104📊325⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "73d79c1c9ea72657248ca7943260d8991e909011",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini.\n\n→ Precision editing\n→ New sty...",
+      "url": "https://x.com/GeminiApp/status/2130354931924148633",
+      "published_at": "2026-12-08T17:32:50Z",
+      "summary": "Introducing Nano Banana 3 and a fresh new image experience in Gemini. → Precision editing → New styles and templates → Rolling out free of charge for all users globally → And our best image model yet Try it today in Gemini.💬124🔄186❤️2246👀118350📊401⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "7c0585418777540cd2be39e38cd550e745adafda",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "在 Gemini APP、flow、antigravity、Notebooklm 上都能使用",
+      "url": "https://x.com/op7418/status/2130350661913194774",
+      "published_at": "2026-12-08T17:15:52Z",
+      "summary": "在 Gemini APP、flow、antigravity、Notebooklm 上都能使用💬0🔄0❤️1👀1765⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "ae4a9e61e6fe6c9022df3706aa0397e272e9b3af",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "Nano banana 3 正式发布了！\n\n这次的新版本在图像的可控性上有了非常大的提升。\n\n支持通过点选或者是提示词隔离物体\n支持颜色和字体的精确控制\n支持直接输出透明 PNG\n支持直接输出可以编辑...",
+      "url": "https://x.com/op7418/status/2130349507137482899",
+      "published_at": "2026-12-08T17:11:17Z",
+      "summary": "Nano banana 3 正式发布了！ 这次的新版本在图像的可控性上有了非常大的提升。 支持通过点选或者是提示词隔离物体 支持颜色和字体的精确控制 支持直接输出透明 PNG 支持直接输出可以编辑的 SVG 图层 而且 SVG 拖动的时候还会根据背景图片的纹理进行变化。Your browser does not support the video tag.🔗 View on Twitter💬16🔄3❤️78👀12058📊27⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "96821462dbc1ae47cb36ac7e60209cd5c7183ed8",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google AI(@GoogleAI)",
+      "region": "global",
+      "title": "You asked for more precision and control over your creations — say hello to Nano Banana 3, our best ...",
+      "url": "https://x.com/GoogleAI/status/2130347339936088108",
+      "published_at": "2026-12-08T17:02:40Z",
+      "summary": "You asked for more precision and control over your creations — say hello to Nano Banana 3, our best and most precise image model yet 🍌 It turns image generation into a true editing workflow. No more starting over just to refine one small detail. So, what exactly can it do? — Edit…"
+    },
+    {
+      "id": "8337dda26682997b3cb4dba6ce1dc3e45c95cc14",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google AI(@GoogleAI)",
+      "region": "global",
+      "title": "Nano Banana 3 is rolling out globally across Google products including @GeminiApp, @FlowbyGoogle, @G...",
+      "url": "https://x.com/GoogleAI/status/2130347341739659403",
+      "published_at": "2026-12-08T17:02:40Z",
+      "summary": "Nano Banana 3 is rolling out globally across Google products including @GeminiApp, @FlowbyGoogle, @GoogleAIStudio, @antigravity, the Gemini API, Gemini for business, and more. Features, limits, and availability vary by product, country, and plan (18+). Learn more and see where to…"
+    },
+    {
+      "id": "c463c0412ff1aabc7efee2dfa66180ca83d43d59",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "Nano banana 3 已经向部分 Gemini app 用户推出了，感觉肯定是今晚发布了",
+      "url": "https://x.com/op7418/status/2130341213752770814",
+      "published_at": "2026-12-08T16:38:19Z",
+      "summary": "Nano banana 3 已经向部分 Gemini app 用户推出了，感觉肯定是今晚发布了Saadh@SaadhJawwadhGoogle Nano Banana 3 is here and now available in the Gemini App.🔗 View Quoted Tweet💬6🔄0❤️10👀4344📊5⚡ Powered by xgo.ing"
+    },
     {
       "id": "0bf20a887925145b930ba47df2131a0880fcf1cf",
       "site_id": "featuredrss",
@@ -315,7 +524,7 @@
       "title": "Opus 5.5 + Neon + @threejs  + GLSL \n\n纯代码生成的像素风 3D 仙侠场景",
       "url": "https://x.com/op7418/status/2130293078938534047",
       "published_at": "2026-12-08T13:27:03Z",
-      "summary": "Opus 5.5 + Neon + @threejs + GLSL 纯代码生成的像素风 3D 仙侠场景Your browser does not support the video tag.🔗 View on Twitter💬28🔄6❤️51👀6557📊35⚡ Powered by xgo.ing"
+      "summary": "Opus 5.5 + Neon + @threejs + GLSL 纯代码生成的像素风 3D 仙侠场景Your browser does not support the video tag.🔗 View on Twitter💬34🔄10❤️87👀11078📊47⚡ Powered by xgo.ing"
     },
     {
       "id": "895fb27ce91dedc5757e4ac105b32f2f1511d51a",
@@ -326,84 +535,7 @@
       "title": "What's better than two bananas",
       "url": "https://x.com/GeminiApp/status/2130264389769183472",
       "published_at": "2026-12-08T11:33:03Z",
-      "summary": "What's better than two bananas💬1154🔄278❤️6905👀413041📊1738⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "75bcda0b9f4f042082957b32248d2a0011baf030",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "还是霓虹灯，看起来跟 Neon 还有点关系",
-      "url": "https://x.com/op7418/status/2130119499357868435",
-      "published_at": "2026-12-08T01:57:19Z",
-      "summary": "还是霓虹灯，看起来跟 Neon 还有点关系💬1🔄0❤️2👀2575📊1⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "663fc0d049c4895663fde3adaaac55dd83aeafe3",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "官方发布：",
-      "url": "https://x.com/op7418/status/2130115428030787732",
-      "published_at": "2026-12-08T01:41:08Z",
-      "summary": "官方发布：RyanLee@RyanLeeMiniMaxToday we’re open-sourcing MFlashKV, a high-performance NVMe I/O engine for KV caching on SSDs. Estimated cost per GB • HBM $220 • DRAM $10–34 • SSD $1.25 In a 768-session MiniMax-M4 replay, SSD-backed KV matched all-HBM at 14.2 ms median per output toke…"
-    },
-    {
-      "id": "f7fe94745f324709434010fb18fea40011b2b370",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "看来又有新的 Nano Banana 模型要发布了",
-      "url": "https://x.com/op7418/status/2130111755582115942",
-      "published_at": "2026-12-08T01:26:32Z",
-      "summary": "看来又有新的 Nano Banana 模型要发布了Logan Kilpatrick@OfficialLoganK🔗 View Quoted Tweet💬32🔄0❤️49👀12498📊25⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "684f8d12cd4b2fe3fa4eb0317fea846246e81ff9",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "数字生命卡兹克",
-      "region": "domestic",
-      "title": "分享一个我最近玩上瘾的Prompt，一句话把一切优化100倍。",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689196&idx=1&sn=e8fbd2230b52bf25f58bc31cf15623f7",
-      "published_at": "2026-12-07T23:56:00Z",
-      "summary": "大优化时代"
-    },
-    {
-      "id": "0857e4b2fd92e4f2b4c2ece3a687b5a4d6963ae4",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "啊？即梦居然上线了阿里的 HappyWan 视频模型",
-      "url": "https://x.com/op7418/status/2129976238332875052",
-      "published_at": "2026-12-07T16:28:02Z",
-      "summary": "啊？即梦居然上线了阿里的 HappyWan 视频模型💬24🔄1❤️47👀18776📊25⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "26c34a51f3acff5e32a1ed251fe23dba2b717e8d",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "项目地址：https://t.co/XIB4xz4j6D",
-      "url": "https://x.com/op7418/status/2129974598976541098",
-      "published_at": "2026-12-07T16:21:32Z",
-      "summary": "项目地址：github.com/MiniMax-AI/MFl…💬2🔄1❤️26👀13027📊9⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "e58b5a688be5fec065960497702a073ed7299036",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "MiniMax 这个 MFlashKV 的研究牛，直接给各大内存厂商整麻了估计。\n\n直接给存放 KV Cache 的成本降低了 160 倍\n\n他们把大语言模型推理时最占显存的 KV Cache，从昂贵...",
-      "url": "https://x.com/op7418/status/2129974520618561947",
-      "published_at": "2026-12-07T16:21:13Z",
-      "summary": "MiniMax 这个 MFlashKV 的研究牛，直接给各大内存厂商整麻了估计。 直接给存放 KV Cache 的成本降低了 160 倍 他们把大语言模型推理时最占显存的 KV Cache，从昂贵的 HBM 显存移动到了非常便宜的 SSD 固态硬盘上（HBM 是非常非常贵的）。 而且放到 SSD 上以后，最后的生成速度不会变慢。 如果用全国产 SSD 的话，可以降低 99.4% 的成本。 而且已经适配了华为的昇腾 950DT 和国产的 SSD💬109🔄61❤️742👀111677📊214⚡ Powered by xgo.ing"
+      "summary": "What's better than two bananas💬1428🔄340❤️9500👀718638📊2231⚡ Powered by xgo.ing"
     }
   ]
 }
