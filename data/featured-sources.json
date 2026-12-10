@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T05:10:43.710064Z",
+  "generated_at": "2026-12-10T21:08:30.342756Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 17,
+  "total_items": 20,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 398,
+      "duration_ms": 644,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -33,8 +33,8 @@
       "feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
-      "item_count": 209,
-      "duration_ms": 103,
+      "item_count": 210,
+      "duration_ms": 114,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 520,
+      "duration_ms": 1380,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1265,
+      "duration_ms": 1567,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1348,
+      "duration_ms": 1544,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 387,
+      "duration_ms": 1075,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 803,
+      "duration_ms": 1997,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 42,
+      "duration_ms": 22,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 2463,
+      "duration_ms": 2559,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1793,
+      "duration_ms": 2075,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,13 +184,35 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 8,
+      "total_items": 11,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
         "https://imjuya.github.io/juya-ai-daily/rss.xml"
       ],
       "items": [
+        {
+          "id": "246cd542c00abc7445355fcc51f3c1d988743c35",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "Muse 也在香港上线了",
+          "url": "https://x.com/op7418/status/2130898061912371434",
+          "published_at": "2026-12-10T05:31:02Z",
+          "summary": "Muse 也在香港上线了Muse@MuseMuse is now in Hong Kong! Less hustle, more Siu Mai 😋 Download the app atmuse.aiG🔗 View Quoted Tweet💬15🔄2❤️39👀12364📊14⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "889e59c82c1cac80a81528924674cb0f0807299f",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "这动漫场景，氛围、光线和笔触",
+          "url": "https://x.com/op7418/status/2130888928685379934",
+          "published_at": "2026-12-10T04:54:45Z",
+          "summary": "这动漫场景，氛围、光线和笔触💬0🔄0❤️3👀3226📊1⚡ Powered by xgo.ing"
+        },
         {
           "id": "397729e46a0b4a532509040e52a251969a30f05a",
           "site_id": "featuredrss",
@@ -200,7 +222,7 @@
           "title": "实在是太顶了！",
           "url": "https://x.com/op7418/status/2130888334595719462",
           "published_at": "2026-12-10T04:52:23Z",
-          "summary": "实在是太顶了！💬0🔄0❤️0👀24⚡ Powered by xgo.ing"
+          "summary": "实在是太顶了！💬1🔄0❤️6👀3980📊2⚡ Powered by xgo.ing"
         },
         {
           "id": "df6715786f11d635c986aa8f3189f19acddb2a29",
@@ -211,7 +233,7 @@
           "title": "🥔在直播，可以看看",
           "url": "https://x.com/op7418/status/2130884294021394921",
           "published_at": "2026-12-10T04:36:20Z",
-          "summary": "🥔在直播，可以看看lauren@potetothe debate continues! come hang with us x.com/i/broadcasts/2…🔗 View Quoted Tweet💬0🔄0❤️0👀772⚡ Powered by xgo.ing"
+          "summary": "🥔在直播，可以看看lauren@potetothe debate continues! come hang with us x.com/i/broadcasts/2…🔗 View Quoted Tweet💬0🔄0❤️4👀5016📊1⚡ Powered by xgo.ing"
         },
         {
           "id": "191495ae7dd0d7096225c36e152ded8d0542d703",
@@ -233,7 +255,7 @@
           "title": "由于 Nano Banana 3 具备自动的深度图和法线贴图功能\n\n甚至能对周围 3D 场景的光源做出实时反应\n\n仅用 2D 图片就能做出 3D 立体的感觉",
           "url": "https://x.com/op7418/status/2130870903705870573",
           "published_at": "2026-12-10T03:43:07Z",
-          "summary": "由于 Nano Banana 3 具备自动的深度图和法线贴图功能 甚至能对周围 3D 场景的光源做出实时反应 仅用 2D 图片就能做出 3D 立体的感觉💬2🔄0❤️4👀1196📊3⚡ Powered by xgo.ing"
+          "summary": "由于 Nano Banana 3 具备自动的深度图和法线贴图功能 甚至能对周围 3D 场景的光源做出实时反应 仅用 2D 图片就能做出 3D 立体的感觉💬4🔄1❤️11👀3866📊6⚡ Powered by xgo.ing"
         },
         {
           "id": "d48a60389087de56b6d3f7cc86528835fbb38ba0",
@@ -244,7 +266,7 @@
           "title": "Neon + Nano Banana 3 + Seedaudio 1.5 \n\n做的 Live 2D 游戏对话动画\n\n以前 Live2D 动画，我记得还需要花很多钱找人画的，现在都能一键直出了。\n\n表情...",
           "url": "https://x.com/op7418/status/2130870306009227733",
           "published_at": "2026-12-10T03:40:45Z",
-          "summary": "Neon + Nano Banana 3 + Seedaudio 1.5 做的 Live 2D 游戏对话动画 以前 Live2D 动画，我记得还需要花很多钱找人画的，现在都能一键直出了。 表情动作会自动根据音频进行匹配Your browser does not support the video tag.🔗 View on Twitter💬15🔄1❤️46👀5104📊22⚡ Powered by xgo.ing"
+          "summary": "Neon + Nano Banana 3 + Seedaudio 1.5 做的 Live 2D 游戏对话动画 以前 Live2D 动画，我记得还需要花很多钱找人画的，现在都能一键直出了。 表情动作会自动根据音频进行匹配Your browser does not support the video tag.🔗 View on Twitter💬44🔄29❤️228👀22786📊95⚡ Powered by xgo.ing"
         },
         {
           "id": "3660771ed721b5ae959f02d784915cc9c959ad8c",
@@ -255,7 +277,7 @@
           "title": "感觉大家都是这个问题：随着智能程度和功能越来越多，美学上的质量反而越来越差。\n\n再这么搞下去，Midjourney 哪怕从现在开始不更新都能活得很好",
           "url": "https://x.com/op7418/status/2130867372802343373",
           "published_at": "2026-12-10T03:29:05Z",
-          "summary": "感觉大家都是这个问题：随着智能程度和功能越来越多，美学上的质量反而越来越差。 再这么搞下去，Midjourney 哪怕从现在开始不更新都能活得很好歸藏(guizang.ai)@op7418Midjourney V9 发布，图像细节更丰富，美学也更好了！ 这是我的一些测试🔗 View Quoted Tweet💬16🔄0❤️29👀4271📊13⚡ Powered by xgo.ing"
+          "summary": "感觉大家都是这个问题：随着智能程度和功能越来越多，美学上的质量反而越来越差。 再这么搞下去，Midjourney 哪怕从现在开始不更新都能活得很好歸藏(guizang.ai)@op7418Midjourney V9 发布，图像细节更丰富，美学也更好了！ 这是我的一些测试🔗 View Quoted Tweet💬35🔄3❤️85👀17557📊33⚡ Powered by xgo.ing"
         },
         {
           "id": "7fa25db0c42477d9efff29f15cd10df6e62d6b8a",
@@ -277,7 +299,18 @@
           "title": "Midjourney V9 发布，图像细节更丰富，美学也更好了！\n\n这是我的一些测试",
           "url": "https://x.com/op7418/status/2130863372761764304",
           "published_at": "2026-12-10T03:13:12Z",
-          "summary": "Midjourney V9 发布，图像细节更丰富，美学也更好了！ 这是我的一些测试💬27🔄0❤️76👀11148📊33⚡ Powered by xgo.ing"
+          "summary": "Midjourney V9 发布，图像细节更丰富，美学也更好了！ 这是我的一些测试💬72🔄10❤️350👀48692📊107⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "a528af9ee8390e59950159869c1551c8ef4a10c5",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "数字生命卡兹克",
+          "region": "domestic",
+          "title": "分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689265&idx=1&sn=c143fc50cdc553e64030f7ab119418c5",
+          "published_at": "2026-12-09T23:56:00Z",
+          "summary": "告别复制粘贴"
         }
       ]
     },
@@ -292,108 +325,218 @@
       ],
       "items": [
         {
-          "id": "993c7e20b316d7f34ea91ef777c247717c4a3017",
+          "id": "3bc353054f3ea711c29976f2a8a0734ced3ce2b6",
           "site_id": "featuredrss",
           "site_name": "常看博主精选",
           "source": "OpenAI(@OpenAI)",
           "region": "global",
-          "title": "We’ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions...",
-          "url": "https://x.com/OpenAI/status/2130769873542205743",
-          "published_at": "2026-12-09T21:01:40Z",
-          "summary": "We’ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions. So we studied it—and we’ve published a full technical report on the energy, water, and greenhouse gas emissions used to answer a typical ChatGPT or Codex query: openai.com/index/…"
+          "title": "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of...",
+          "url": "https://x.com/OpenAI/status/2131126423024984096",
+          "published_at": "2026-12-10T20:38:28Z",
+          "summary": "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually weeks. Its maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the design of m…"
         },
         {
-          "id": "38ac27cc7eba3c45f5377ff157dcca74e44758e4",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google Gemini(@GeminiApp)",
-          "region": "global",
-          "title": "https://t.co/FWUYywU5vK",
-          "url": "https://x.com/GeminiApp/status/2130767701031428319",
-          "published_at": "2026-12-09T20:53:02Z",
-          "summary": "x.com/NeoAIForecast/…Neo@NeoAIForecastSitting down with kids and prompting Nano Banana 3 prompting their ideas and bringing them to life with Gemini Neon in a playable game! Nano Banana 3 + Neon = Happy kidsYour browser does not support the video tag.🔗 View on Twitter🔗 View Quote…"
-        },
-        {
-          "id": "fbb416483f508aa192a9fef0afa4d107ba2c1a7d",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google Gemini(@GeminiApp)",
-          "region": "global",
-          "title": "https://t.co/0bsWlhQPOb",
-          "url": "https://x.com/GeminiApp/status/2130767698800099702",
-          "published_at": "2026-12-09T20:53:01Z",
-          "summary": "x.com/pankajkumar_de…Pankaj Kumar@pankajkumar_devSome crazy generations I made with Nano Banana 3. Which one is your favourite?🔗 View Quoted Tweet💬3🔄2❤️67👀36308📊9⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "6d79a08de7ce249b2abb38cc53de75ad45717a71",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google Gemini(@GeminiApp)",
-          "region": "global",
-          "title": "https://t.co/9UnKKW2OHb",
-          "url": "https://x.com/GeminiApp/status/2130767696795222187",
-          "published_at": "2026-12-09T20:53:01Z",
-          "summary": "x.com/azed_ai/status…Amira Zairi@azed_aiTrying Nano Banana 3 with some cameras and film stocks It's just amazing🔗 View Quoted Tweet💬2🔄1❤️26👀9403📊4⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "1396416e196300320f866602c1997d1c40b8b89d",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google Gemini(@GeminiApp)",
-          "region": "global",
-          "title": "Running thread of Nano Banana 3 creations that caught our eye 🧵\n\nTry it free of charge today in Gem...",
-          "url": "https://x.com/GeminiApp/status/2130767693049643369",
-          "published_at": "2026-12-09T20:53:00Z",
-          "summary": "Running thread of Nano Banana 3 creations that caught our eye 🧵 Try it free of charge today in Gemini and tag us in your images 🍌💬126🔄69❤️2173👀307808📊427⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "75158fa797b74cc6bae7ddb470dadbc7c43645ce",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google Gemini(@GeminiApp)",
-          "region": "global",
-          "title": "Get started editing images with Nano Banana 3 in Gemini free of charge. Select, recolor, resize, or ...",
-          "url": "https://x.com/GeminiApp/status/2130728393855398019",
-          "published_at": "2026-12-09T18:16:50Z",
-          "summary": "Get started editing images with Nano Banana 3 in Gemini free of charge. Select, recolor, resize, or erase specific elements while keeping the rest of your vision intact.💬39🔄61❤️803👀62254📊134⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "4b624fa0f96df3b83a1d13774d0f82a644d869de",
+          "id": "3a4f22312247430c6ccd955a007c32754ffca9df",
           "site_id": "featuredrss",
           "site_name": "常看博主精选",
           "source": "OpenAI(@OpenAI)",
           "region": "global",
-          "title": "Our work with Mazda offers a glimpse into how AI could transform physical engineering. \n\nWith Astra ...",
-          "url": "https://x.com/OpenAI/status/2130698940093956400",
-          "published_at": "2026-12-09T16:19:48Z",
-          "summary": "Our work with Mazda offers a glimpse into how AI could transform physical engineering. With Astra carrying out design, meshing, simulation, and optimization, engineers can spend more time creatively exploring new designs and investigating the physics behind them.💬6🔄7❤️214👀53344📊2…"
+          "title": "Meet your dot in ChatGPT— it can help you with just about anything.",
+          "url": "https://x.com/OpenAI/status/2131102053875544569",
+          "published_at": "2026-12-10T19:01:38Z",
+          "summary": "Meet your dot in ChatGPT— it can help you with just about anything.Your browser does not support the video tag.🔗 View on Twitter💬643🔄155❤️3009👀346853📊809⚡ Powered by xgo.ing"
         },
         {
-          "id": "1ac5d08d90bb67329c669d8d5384782278a1fb78",
+          "id": "e965303bc18c16516a4f93e3c521fd2da37936f3",
           "site_id": "featuredrss",
           "site_name": "常看博主精选",
-          "source": "OpenAI(@OpenAI)",
+          "source": "Google Gemini(@GeminiApp)",
           "region": "global",
-          "title": "Once the agents could generate designs that quickly, running the simulations became the slow part. C...",
-          "url": "https://x.com/OpenAI/status/2130698938101682525",
-          "published_at": "2026-12-09T16:19:47Z",
-          "summary": "Once the agents could generate designs that quickly, running the simulations became the slow part. Could Astra learn from past simulations to predict how changes to a car’s shape would affect airflow? On a separate research dataset, Astra built a model that predicted drag with le…"
+          "title": "Join two members of the Google team who built the new image experience in Gemini for a live Discord ...",
+          "url": "https://x.com/GeminiApp/status/2131094096110362712",
+          "published_at": "2026-12-10T18:30:00Z",
+          "summary": "Join two members of the Google team who built the new image experience in Gemini for a live Discord demo covering the new precision editing tools, ready-to-use styles, and curated templates. 👉Join the Discord to watch live: discord.gg/geminiJ 📅Friday, December 11 at 11:30am PT💬17…"
         },
         {
-          "id": "69d5dc739ad4ab443e023fcf9d7bd0b739871fba",
+          "id": "051888311715f73a8dffaa2716764b658e8bba29",
           "site_id": "featuredrss",
           "site_name": "常看博主精选",
-          "source": "OpenAI(@OpenAI)",
+          "source": "Google AI(@GoogleAI)",
           "region": "global",
-          "title": "We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range o...",
-          "url": "https://x.com/OpenAI/status/2130698932653363576",
-          "published_at": "2026-12-09T16:19:46Z",
-          "summary": "We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range of car designs and pursue performance gains that were previously out of reach. Using the tools Mazda's engineers already use, Astra in Codex designed and simulated parts to reduce a…"
+          "title": "Here’s where to get started ⬇️\n\n— For Developers: Available today via the Gemini API and @GoogleAISt...",
+          "url": "https://x.com/GoogleAI/status/2131074266347020499",
+          "published_at": "2026-12-10T17:11:13Z",
+          "summary": "Here’s where to get started ⬇️ — For Developers: Available today via the Gemini API and @GoogleAIStudio — For Enterprises: Generally available in Gemini for business via API and the console — For Consumers: Available today in the @GeminiApp and on @YouTube for automatic captions…"
+        },
+        {
+          "id": "2ec8a1c7d8b020230d4a5d19e28a40844d84de17",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google AI(@GoogleAI)",
+          "region": "global",
+          "title": "Gemini Transcribe 1 and Gemini Transcribe Live 1, our next generation of speech-to-text models, are ...",
+          "url": "https://x.com/GoogleAI/status/2131074264480526708",
+          "published_at": "2026-12-10T17:11:12Z",
+          "summary": "Gemini Transcribe 1 and Gemini Transcribe Live 1, our next generation of speech-to-text models, are designed for more accurate and robust transcription in real-world environments across @Google and beyond. So what’s the difference between the models? Let’s break it down 👇 — Gemin…"
+        },
+        {
+          "id": "7bc53ae2d775bf2ae2fd8b96ac092fb1071731eb",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "@_GentleMonster_ @WarbyParker @SamsungMobile @googlemaps @gmail Find your pair online or in-store at...",
+          "url": "https://x.com/GeminiApp/status/2131057405027102967",
+          "published_at": "2026-12-10T16:04:13Z",
+          "summary": "@_GentleMonster_@WarbyParker@SamsungMobile@googlemaps@gmail Find your pair online or in-store at @_GentleMonster_ and @WarbyParker or at goo.gle/4A8OCWs Here are 10 ways to make the most of your frames: goo.gle/4jFGk29💬2🔄4❤️19👀8495📊7⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "c9c5fe43cfdfc3d1730d7695ace21a5db5ce625f",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "@_GentleMonster_ @WarbyParker @SamsungMobile @googlemaps @gmail Privacy designed for both sides of t...",
+          "url": "https://x.com/GeminiApp/status/2131057256016072891",
+          "published_at": "2026-12-10T16:03:37Z",
+          "summary": "@_GentleMonster_@WarbyParker@SamsungMobile@googlemaps@gmail Privacy designed for both sides of the lens. 🛡️ Intelligent eyewear has hardware and software controls that put you in charge and privacy protections for you and those around you. Learn more on the Google Safety Center:s…"
+        },
+        {
+          "id": "0f5ed14396c2f44ac4ebe270ffa8537fad50f97d",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "Hands-free help from Gemini, now in a pair of glasses. 👓\n\nIntelligent eyewear, made in partnership ...",
+          "url": "https://x.com/GeminiApp/status/2131049150938845451",
+          "published_at": "2026-12-10T15:31:25Z",
+          "summary": "Hands-free help from Gemini, now in a pair of glasses. 👓 Intelligent eyewear, made in partnership with @_GentleMonster_, @WarbyParker, and @SamsungMobile, starts hitting shelves today. A few things to try first ↓💬114🔄157❤️1536👀130430📊339⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "020301c260d79c9bc0eca5e7d29b9e37be9a7cf1",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Anthropic Research",
+          "region": "global",
+          "title": "Your thoughts on AI, 2026",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai",
+          "published_at": "2026-12-10T00:00:00Z",
+          "summary": "In October 2026, we interviewed nearly 500,000 people about what they wanted from AI."
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "3bc353054f3ea711c29976f2a8a0734ced3ce2b6",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "OpenAI(@OpenAI)",
+      "region": "global",
+      "title": "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of...",
+      "url": "https://x.com/OpenAI/status/2131126423024984096",
+      "published_at": "2026-12-10T20:38:28Z",
+      "summary": "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually weeks. Its maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the design of m…"
+    },
+    {
+      "id": "3a4f22312247430c6ccd955a007c32754ffca9df",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "OpenAI(@OpenAI)",
+      "region": "global",
+      "title": "Meet your dot in ChatGPT— it can help you with just about anything.",
+      "url": "https://x.com/OpenAI/status/2131102053875544569",
+      "published_at": "2026-12-10T19:01:38Z",
+      "summary": "Meet your dot in ChatGPT— it can help you with just about anything.Your browser does not support the video tag.🔗 View on Twitter💬643🔄155❤️3009👀346853📊809⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "e965303bc18c16516a4f93e3c521fd2da37936f3",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "Join two members of the Google team who built the new image experience in Gemini for a live Discord ...",
+      "url": "https://x.com/GeminiApp/status/2131094096110362712",
+      "published_at": "2026-12-10T18:30:00Z",
+      "summary": "Join two members of the Google team who built the new image experience in Gemini for a live Discord demo covering the new precision editing tools, ready-to-use styles, and curated templates. 👉Join the Discord to watch live: discord.gg/geminiJ 📅Friday, December 11 at 11:30am PT💬17…"
+    },
+    {
+      "id": "051888311715f73a8dffaa2716764b658e8bba29",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google AI(@GoogleAI)",
+      "region": "global",
+      "title": "Here’s where to get started ⬇️\n\n— For Developers: Available today via the Gemini API and @GoogleAISt...",
+      "url": "https://x.com/GoogleAI/status/2131074266347020499",
+      "published_at": "2026-12-10T17:11:13Z",
+      "summary": "Here’s where to get started ⬇️ — For Developers: Available today via the Gemini API and @GoogleAIStudio — For Enterprises: Generally available in Gemini for business via API and the console — For Consumers: Available today in the @GeminiApp and on @YouTube for automatic captions…"
+    },
+    {
+      "id": "2ec8a1c7d8b020230d4a5d19e28a40844d84de17",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google AI(@GoogleAI)",
+      "region": "global",
+      "title": "Gemini Transcribe 1 and Gemini Transcribe Live 1, our next generation of speech-to-text models, are ...",
+      "url": "https://x.com/GoogleAI/status/2131074264480526708",
+      "published_at": "2026-12-10T17:11:12Z",
+      "summary": "Gemini Transcribe 1 and Gemini Transcribe Live 1, our next generation of speech-to-text models, are designed for more accurate and robust transcription in real-world environments across @Google and beyond. So what’s the difference between the models? Let’s break it down 👇 — Gemin…"
+    },
+    {
+      "id": "7bc53ae2d775bf2ae2fd8b96ac092fb1071731eb",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "@_GentleMonster_ @WarbyParker @SamsungMobile @googlemaps @gmail Find your pair online or in-store at...",
+      "url": "https://x.com/GeminiApp/status/2131057405027102967",
+      "published_at": "2026-12-10T16:04:13Z",
+      "summary": "@_GentleMonster_@WarbyParker@SamsungMobile@googlemaps@gmail Find your pair online or in-store at @_GentleMonster_ and @WarbyParker or at goo.gle/4A8OCWs Here are 10 ways to make the most of your frames: goo.gle/4jFGk29💬2🔄4❤️19👀8495📊7⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "c9c5fe43cfdfc3d1730d7695ace21a5db5ce625f",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "@_GentleMonster_ @WarbyParker @SamsungMobile @googlemaps @gmail Privacy designed for both sides of t...",
+      "url": "https://x.com/GeminiApp/status/2131057256016072891",
+      "published_at": "2026-12-10T16:03:37Z",
+      "summary": "@_GentleMonster_@WarbyParker@SamsungMobile@googlemaps@gmail Privacy designed for both sides of the lens. 🛡️ Intelligent eyewear has hardware and software controls that put you in charge and privacy protections for you and those around you. Learn more on the Google Safety Center:s…"
+    },
+    {
+      "id": "0f5ed14396c2f44ac4ebe270ffa8537fad50f97d",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "Hands-free help from Gemini, now in a pair of glasses. 👓\n\nIntelligent eyewear, made in partnership ...",
+      "url": "https://x.com/GeminiApp/status/2131049150938845451",
+      "published_at": "2026-12-10T15:31:25Z",
+      "summary": "Hands-free help from Gemini, now in a pair of glasses. 👓 Intelligent eyewear, made in partnership with @_GentleMonster_, @WarbyParker, and @SamsungMobile, starts hitting shelves today. A few things to try first ↓💬114🔄157❤️1536👀130430📊339⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "246cd542c00abc7445355fcc51f3c1d988743c35",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "Muse 也在香港上线了",
+      "url": "https://x.com/op7418/status/2130898061912371434",
+      "published_at": "2026-12-10T05:31:02Z",
+      "summary": "Muse 也在香港上线了Muse@MuseMuse is now in Hong Kong! Less hustle, more Siu Mai 😋 Download the app atmuse.aiG🔗 View Quoted Tweet💬15🔄2❤️39👀12364📊14⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "889e59c82c1cac80a81528924674cb0f0807299f",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "这动漫场景，氛围、光线和笔触",
+      "url": "https://x.com/op7418/status/2130888928685379934",
+      "published_at": "2026-12-10T04:54:45Z",
+      "summary": "这动漫场景，氛围、光线和笔触💬0🔄0❤️3👀3226📊1⚡ Powered by xgo.ing"
+    },
     {
       "id": "397729e46a0b4a532509040e52a251969a30f05a",
       "site_id": "featuredrss",
@@ -403,7 +546,7 @@
       "title": "实在是太顶了！",
       "url": "https://x.com/op7418/status/2130888334595719462",
       "published_at": "2026-12-10T04:52:23Z",
-      "summary": "实在是太顶了！💬0🔄0❤️0👀24⚡ Powered by xgo.ing"
+      "summary": "实在是太顶了！💬1🔄0❤️6👀3980📊2⚡ Powered by xgo.ing"
     },
     {
       "id": "df6715786f11d635c986aa8f3189f19acddb2a29",
@@ -414,7 +557,7 @@
       "title": "🥔在直播，可以看看",
       "url": "https://x.com/op7418/status/2130884294021394921",
       "published_at": "2026-12-10T04:36:20Z",
-      "summary": "🥔在直播，可以看看lauren@potetothe debate continues! come hang with us x.com/i/broadcasts/2…🔗 View Quoted Tweet💬0🔄0❤️0👀772⚡ Powered by xgo.ing"
+      "summary": "🥔在直播，可以看看lauren@potetothe debate continues! come hang with us x.com/i/broadcasts/2…🔗 View Quoted Tweet💬0🔄0❤️4👀5016📊1⚡ Powered by xgo.ing"
     },
     {
       "id": "191495ae7dd0d7096225c36e152ded8d0542d703",
@@ -436,7 +579,7 @@
       "title": "由于 Nano Banana 3 具备自动的深度图和法线贴图功能\n\n甚至能对周围 3D 场景的光源做出实时反应\n\n仅用 2D 图片就能做出 3D 立体的感觉",
       "url": "https://x.com/op7418/status/2130870903705870573",
       "published_at": "2026-12-10T03:43:07Z",
-      "summary": "由于 Nano Banana 3 具备自动的深度图和法线贴图功能 甚至能对周围 3D 场景的光源做出实时反应 仅用 2D 图片就能做出 3D 立体的感觉💬2🔄0❤️4👀1196📊3⚡ Powered by xgo.ing"
+      "summary": "由于 Nano Banana 3 具备自动的深度图和法线贴图功能 甚至能对周围 3D 场景的光源做出实时反应 仅用 2D 图片就能做出 3D 立体的感觉💬4🔄1❤️11👀3866📊6⚡ Powered by xgo.ing"
     },
     {
       "id": "d48a60389087de56b6d3f7cc86528835fbb38ba0",
@@ -447,7 +590,7 @@
       "title": "Neon + Nano Banana 3 + Seedaudio 1.5 \n\n做的 Live 2D 游戏对话动画\n\n以前 Live2D 动画，我记得还需要花很多钱找人画的，现在都能一键直出了。\n\n表情...",
       "url": "https://x.com/op7418/status/2130870306009227733",
       "published_at": "2026-12-10T03:40:45Z",
-      "summary": "Neon + Nano Banana 3 + Seedaudio 1.5 做的 Live 2D 游戏对话动画 以前 Live2D 动画，我记得还需要花很多钱找人画的，现在都能一键直出了。 表情动作会自动根据音频进行匹配Your browser does not support the video tag.🔗 View on Twitter💬15🔄1❤️46👀5104📊22⚡ Powered by xgo.ing"
+      "summary": "Neon + Nano Banana 3 + Seedaudio 1.5 做的 Live 2D 游戏对话动画 以前 Live2D 动画，我记得还需要花很多钱找人画的，现在都能一键直出了。 表情动作会自动根据音频进行匹配Your browser does not support the video tag.🔗 View on Twitter💬44🔄29❤️228👀22786📊95⚡ Powered by xgo.ing"
     },
     {
       "id": "3660771ed721b5ae959f02d784915cc9c959ad8c",
@@ -458,7 +601,7 @@
       "title": "感觉大家都是这个问题：随着智能程度和功能越来越多，美学上的质量反而越来越差。\n\n再这么搞下去，Midjourney 哪怕从现在开始不更新都能活得很好",
       "url": "https://x.com/op7418/status/2130867372802343373",
       "published_at": "2026-12-10T03:29:05Z",
-      "summary": "感觉大家都是这个问题：随着智能程度和功能越来越多，美学上的质量反而越来越差。 再这么搞下去，Midjourney 哪怕从现在开始不更新都能活得很好歸藏(guizang.ai)@op7418Midjourney V9 发布，图像细节更丰富，美学也更好了！ 这是我的一些测试🔗 View Quoted Tweet💬16🔄0❤️29👀4271📊13⚡ Powered by xgo.ing"
+      "summary": "感觉大家都是这个问题：随着智能程度和功能越来越多，美学上的质量反而越来越差。 再这么搞下去，Midjourney 哪怕从现在开始不更新都能活得很好歸藏(guizang.ai)@op7418Midjourney V9 发布，图像细节更丰富，美学也更好了！ 这是我的一些测试🔗 View Quoted Tweet💬35🔄3❤️85👀17557📊33⚡ Powered by xgo.ing"
     },
     {
       "id": "7fa25db0c42477d9efff29f15cd10df6e62d6b8a",
@@ -480,106 +623,29 @@
       "title": "Midjourney V9 发布，图像细节更丰富，美学也更好了！\n\n这是我的一些测试",
       "url": "https://x.com/op7418/status/2130863372761764304",
       "published_at": "2026-12-10T03:13:12Z",
-      "summary": "Midjourney V9 发布，图像细节更丰富，美学也更好了！ 这是我的一些测试💬27🔄0❤️76👀11148📊33⚡ Powered by xgo.ing"
+      "summary": "Midjourney V9 发布，图像细节更丰富，美学也更好了！ 这是我的一些测试💬72🔄10❤️350👀48692📊107⚡ Powered by xgo.ing"
     },
     {
-      "id": "993c7e20b316d7f34ea91ef777c247717c4a3017",
+      "id": "020301c260d79c9bc0eca5e7d29b9e37be9a7cf1",
       "site_id": "featuredrss",
       "site_name": "常看博主精选",
-      "source": "OpenAI(@OpenAI)",
+      "source": "Anthropic Research",
       "region": "global",
-      "title": "We’ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions...",
-      "url": "https://x.com/OpenAI/status/2130769873542205743",
-      "published_at": "2026-12-09T21:01:40Z",
-      "summary": "We’ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions. So we studied it—and we’ve published a full technical report on the energy, water, and greenhouse gas emissions used to answer a typical ChatGPT or Codex query: openai.com/index/…"
+      "title": "Your thoughts on AI, 2026",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai",
+      "published_at": "2026-12-10T00:00:00Z",
+      "summary": "In October 2026, we interviewed nearly 500,000 people about what they wanted from AI."
     },
     {
-      "id": "38ac27cc7eba3c45f5377ff157dcca74e44758e4",
+      "id": "a528af9ee8390e59950159869c1551c8ef4a10c5",
       "site_id": "featuredrss",
       "site_name": "常看博主精选",
-      "source": "Google Gemini(@GeminiApp)",
-      "region": "global",
-      "title": "https://t.co/FWUYywU5vK",
-      "url": "https://x.com/GeminiApp/status/2130767701031428319",
-      "published_at": "2026-12-09T20:53:02Z",
-      "summary": "x.com/NeoAIForecast/…Neo@NeoAIForecastSitting down with kids and prompting Nano Banana 3 prompting their ideas and bringing them to life with Gemini Neon in a playable game! Nano Banana 3 + Neon = Happy kidsYour browser does not support the video tag.🔗 View on Twitter🔗 View Quote…"
-    },
-    {
-      "id": "fbb416483f508aa192a9fef0afa4d107ba2c1a7d",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google Gemini(@GeminiApp)",
-      "region": "global",
-      "title": "https://t.co/0bsWlhQPOb",
-      "url": "https://x.com/GeminiApp/status/2130767698800099702",
-      "published_at": "2026-12-09T20:53:01Z",
-      "summary": "x.com/pankajkumar_de…Pankaj Kumar@pankajkumar_devSome crazy generations I made with Nano Banana 3. Which one is your favourite?🔗 View Quoted Tweet💬3🔄2❤️67👀36308📊9⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "6d79a08de7ce249b2abb38cc53de75ad45717a71",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google Gemini(@GeminiApp)",
-      "region": "global",
-      "title": "https://t.co/9UnKKW2OHb",
-      "url": "https://x.com/GeminiApp/status/2130767696795222187",
-      "published_at": "2026-12-09T20:53:01Z",
-      "summary": "x.com/azed_ai/status…Amira Zairi@azed_aiTrying Nano Banana 3 with some cameras and film stocks It's just amazing🔗 View Quoted Tweet💬2🔄1❤️26👀9403📊4⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "1396416e196300320f866602c1997d1c40b8b89d",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google Gemini(@GeminiApp)",
-      "region": "global",
-      "title": "Running thread of Nano Banana 3 creations that caught our eye 🧵\n\nTry it free of charge today in Gem...",
-      "url": "https://x.com/GeminiApp/status/2130767693049643369",
-      "published_at": "2026-12-09T20:53:00Z",
-      "summary": "Running thread of Nano Banana 3 creations that caught our eye 🧵 Try it free of charge today in Gemini and tag us in your images 🍌💬126🔄69❤️2173👀307808📊427⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "75158fa797b74cc6bae7ddb470dadbc7c43645ce",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google Gemini(@GeminiApp)",
-      "region": "global",
-      "title": "Get started editing images with Nano Banana 3 in Gemini free of charge. Select, recolor, resize, or ...",
-      "url": "https://x.com/GeminiApp/status/2130728393855398019",
-      "published_at": "2026-12-09T18:16:50Z",
-      "summary": "Get started editing images with Nano Banana 3 in Gemini free of charge. Select, recolor, resize, or erase specific elements while keeping the rest of your vision intact.💬39🔄61❤️803👀62254📊134⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "4b624fa0f96df3b83a1d13774d0f82a644d869de",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "OpenAI(@OpenAI)",
-      "region": "global",
-      "title": "Our work with Mazda offers a glimpse into how AI could transform physical engineering. \n\nWith Astra ...",
-      "url": "https://x.com/OpenAI/status/2130698940093956400",
-      "published_at": "2026-12-09T16:19:48Z",
-      "summary": "Our work with Mazda offers a glimpse into how AI could transform physical engineering. With Astra carrying out design, meshing, simulation, and optimization, engineers can spend more time creatively exploring new designs and investigating the physics behind them.💬6🔄7❤️214👀53344📊2…"
-    },
-    {
-      "id": "1ac5d08d90bb67329c669d8d5384782278a1fb78",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "OpenAI(@OpenAI)",
-      "region": "global",
-      "title": "Once the agents could generate designs that quickly, running the simulations became the slow part. C...",
-      "url": "https://x.com/OpenAI/status/2130698938101682525",
-      "published_at": "2026-12-09T16:19:47Z",
-      "summary": "Once the agents could generate designs that quickly, running the simulations became the slow part. Could Astra learn from past simulations to predict how changes to a car’s shape would affect airflow? On a separate research dataset, Astra built a model that predicted drag with le…"
-    },
-    {
-      "id": "69d5dc739ad4ab443e023fcf9d7bd0b739871fba",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "OpenAI(@OpenAI)",
-      "region": "global",
-      "title": "We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range o...",
-      "url": "https://x.com/OpenAI/status/2130698932653363576",
-      "published_at": "2026-12-09T16:19:46Z",
-      "summary": "We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range of car designs and pursue performance gains that were previously out of reach. Using the tools Mazda's engineers already use, Astra in Codex designed and simulated parts to reduce a…"
+      "source": "数字生命卡兹克",
+      "region": "domestic",
+      "title": "分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689265&idx=1&sn=c143fc50cdc553e64030f7ab119418c5",
+      "published_at": "2026-12-09T23:56:00Z",
+      "summary": "告别复制粘贴"
     }
   ]
 }
