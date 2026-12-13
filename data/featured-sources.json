@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T19:26:00.011630Z",
+  "generated_at": "2026-12-13T08:03:10.388487Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 26,
+  "total_items": 20,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1462,
+      "duration_ms": 380,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 211,
-      "duration_ms": 85,
+      "duration_ms": 110,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 896,
+      "duration_ms": 756,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1534,
+      "duration_ms": 1209,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1419,
+      "duration_ms": 1103,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 699,
+      "duration_ms": 568,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 576,
+      "duration_ms": 1015,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 32,
+      "duration_ms": 13,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 2424,
+      "duration_ms": 2296,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1462,
+      "duration_ms": 2112,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,13 +184,79 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 22,
+      "total_items": 20,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
         "https://imjuya.github.io/juya-ai-daily/rss.xml"
       ],
       "items": [
+        {
+          "id": "07e7febc78bbf33cf7dca4009f56b870498ef122",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "可以读，但成功率不高，调用了工具：https://t.co/ZbEmGFm5RP",
+          "url": "https://x.com/op7418/status/2132015279509328183",
+          "published_at": "2026-12-13T07:30:28Z",
+          "summary": "可以读，但成功率不高，调用了工具：x.com/op7418/status/…歸藏(guizang.ai)@op7418试了一下，GPT-6.3 Astra 甚至能读唇语！ 第一次我给了它一个把音轨拉到最低的视频，它依然能从拉到最低的音轨里（我耳朵是听不出来声音的）分析出一部分声音。 它结合残余的声音和我的唇形，推测出了我说的内容。 第二次我完全没有发出声音，直接给了它视频，90 个字里边，他猜出了 40 个字，成功率是 44%，已经非常高了。 完全可以通过这些已经猜出的文字，推测出整段的大概内容Your browser does not support…"
+        },
+        {
+          "id": "9ca4a03f53c22204dc099597338e99d768a85b5e",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "问了一下，他是在网上找了一个读唇语的模型，然后自己部署了以后，写了 Python 代码交叉验证，结合多次上下文识别结果，然后再自己判断",
+          "url": "https://x.com/op7418/status/2132014972100399439",
+          "published_at": "2026-12-13T07:29:14Z",
+          "summary": "问了一下，他是在网上找了一个读唇语的模型，然后自己部署了以后，写了 Python 代码交叉验证，结合多次上下文识别结果，然后再自己判断💬1🔄0❤️2👀573📊1⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "987bc07d95f9508420baeb199ea8ef9ff27710a6",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "试了一下，GPT-6.3 Astra 甚至能读唇语！\n\n第一次我给了它一个把音轨拉到最低的视频，它依然能从拉到最低的音轨里（我耳朵是听不出来声音的）分析出一部分声音。\n\n它结合残余的声音和我的唇形，推...",
+          "url": "https://x.com/op7418/status/2132013465883787667",
+          "published_at": "2026-12-13T07:23:15Z",
+          "summary": "试了一下，GPT-6.3 Astra 甚至能读唇语！ 第一次我给了它一个把音轨拉到最低的视频，它依然能从拉到最低的音轨里（我耳朵是听不出来声音的）分析出一部分声音。 它结合残余的声音和我的唇形，推测出了我说的内容。 第二次我完全没有发出声音，直接给了它视频，90 个字里边，他猜出了 40 个字，成功率是 44%，已经非常高了。 完全可以通过这些已经猜出的文字，推测出整段的大概内容Your browser does not support the video tag.🔗 View on Twitter歸藏(guizang.ai)@op7418太恐怖了！ G…"
+        },
+        {
+          "id": "70a31b163ace6f97fa6d512c81737b5b34c50316",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "试试它能不能从已经消音的说话视频里，通过唇形分析出来我说了什么话",
+          "url": "https://x.com/op7418/status/2132004430329655551",
+          "published_at": "2026-12-13T06:47:21Z",
+          "summary": "试试它能不能从已经消音的说话视频里，通过唇形分析出来我说了什么话💬2🔄0❤️6👀3580📊2⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "43851bb3b63e309d54ef168e7f3b44d671155844",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "太恐怖了！\n\nGPT-6.3 Astra 真能根据打字的声音判断正在打什么字！\n\n我这个字完全就是随便打的，不是任何典籍的内容",
+          "url": "https://x.com/op7418/status/2132000510773432730",
+          "published_at": "2026-12-13T06:31:47Z",
+          "summary": "太恐怖了！ GPT-6.3 Astra 真能根据打字的声音判断正在打什么字！ 我这个字完全就是随便打的，不是任何典籍的内容Your browser does not support the video tag.🔗 View on Twitter💬44🔄11❤️137👀25148📊61⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "eb9821916dbe3a4e5dad8b665e122ad32e26fcf8",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "让 GPT-6.3 Astra 顺手给游戏 Demo 剪了个宣传片，这比我自己录屏处理好太多了",
+          "url": "https://x.com/op7418/status/2131964753899901001",
+          "published_at": "2026-12-13T04:09:41Z",
+          "summary": "让 GPT-6.3 Astra 顺手给游戏 Demo 剪了个宣传片，这比我自己录屏处理好太多了Your browser does not support the video tag.🔗 View on Twitter歸藏(guizang.ai)@op74186.3 Astra 做的中式机甲游戏 DemoYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬23🔄0❤️19👀3955📊17⚡ Powered by xgo.ing"
+        },
         {
           "id": "dbda486585163fc14f18d284614b76680cf38a59",
           "site_id": "featuredrss",
@@ -211,7 +277,7 @@
           "title": "我没想到他这个技能跟场景里的钟都能有交互，我以为那钟是死的呢，结果技能打上去能给那钟敲动",
           "url": "https://x.com/op7418/status/2131786984507256970",
           "published_at": "2026-12-12T16:23:18Z",
-          "summary": "我没想到他这个技能跟场景里的钟都能有交互，我以为那钟是死的呢，结果技能打上去能给那钟敲动💬0🔄0❤️1👀992⚡ Powered by xgo.ing"
+          "summary": "我没想到他这个技能跟场景里的钟都能有交互，我以为那钟是死的呢，结果技能打上去能给那钟敲动💬2🔄0❤️2👀2014📊2⚡ Powered by xgo.ing"
         },
         {
           "id": "697cbed5641bdee88a065ecf27a50c69f4c8ebce",
@@ -222,7 +288,7 @@
           "title": "右键飞剑的技能是一次性搞定的，依旧没有用任何外部素材",
           "url": "https://x.com/op7418/status/2131784059395432560",
           "published_at": "2026-12-12T16:11:41Z",
-          "summary": "右键飞剑的技能是一次性搞定的，依旧没有用任何外部素材💬2🔄0❤️1👀1400📊2⚡ Powered by xgo.ing"
+          "summary": "右键飞剑的技能是一次性搞定的，依旧没有用任何外部素材💬4🔄0❤️1👀2894📊4⚡ Powered by xgo.ing"
         },
         {
           "id": "c64160d9a9e8531b5c5b7c408047f7554559e789",
@@ -233,7 +299,7 @@
           "title": "6.3 Astra 做的中式机甲游戏 Demo",
           "url": "https://x.com/op7418/status/2131779460785680877",
           "published_at": "2026-12-12T15:53:24Z",
-          "summary": "6.3 Astra 做的中式机甲游戏 DemoYour browser does not support the video tag.🔗 View on Twitter歸藏(guizang.ai)@op7418GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景 每个元素都可以交互，已震惊瘫坐 guizang-isle.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬6🔄0❤️17👀4366📊…"
+          "summary": "6.3 Astra 做的中式机甲游戏 DemoYour browser does not support the video tag.🔗 View on Twitter歸藏(guizang.ai)@op7418GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景 每个元素都可以交互，已震惊瘫坐 guizang-isle.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬14🔄0❤️36👀1186…"
         },
         {
           "id": "ed092f093ac52d9487765119f9fd83055457f423",
@@ -244,7 +310,7 @@
           "title": "重新给 Codepilot 做了个官网：https://t.co/t4xnmMVErQ",
           "url": "https://x.com/op7418/status/2131745616883781908",
           "published_at": "2026-12-12T13:38:55Z",
-          "summary": "重新给 Codepilot 做了个官网：x.com/op7418/status/…歸藏(guizang.ai)@op7418GPT-6.3 Astra 给 Codepilot 新做的官网 他读取了我的代码库获取的信息，我让他随便调用 Tripo CLI 和即梦 CLIYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬0🔄0❤️3👀1779📊1⚡ Powered by xgo.ing"
+          "summary": "重新给 Codepilot 做了个官网：x.com/op7418/status/…歸藏(guizang.ai)@op7418GPT-6.3 Astra 给 Codepilot 新做的官网 他读取了我的代码库获取的信息，我让他随便调用 Tripo CLI 和即梦 CLIYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬0🔄0❤️3👀2446📊1⚡ Powered by xgo.ing"
         },
         {
           "id": "817bc1df0a5f2a001bc58751de524712ec4119fd",
@@ -255,7 +321,18 @@
           "title": "GPT-6.3 Astra 给 Codepilot 新做的官网\n\n他读取了我的代码库获取的信息，我让他随便调用 Tripo CLI 和即梦 CLI",
           "url": "https://x.com/op7418/status/2131739152882573441",
           "published_at": "2026-12-12T13:13:14Z",
-          "summary": "GPT-6.3 Astra 给 Codepilot 新做的官网 他读取了我的代码库获取的信息，我让他随便调用 Tripo CLI 和即梦 CLIYour browser does not support the video tag.🔗 View on Twitter💬35🔄7❤️161👀19050📊64⚡ Powered by xgo.ing"
+          "summary": "GPT-6.3 Astra 给 Codepilot 新做的官网 他读取了我的代码库获取的信息，我让他随便调用 Tripo CLI 和即梦 CLIYour browser does not support the video tag.🔗 View on Twitter💬44🔄13❤️254👀30954📊93⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "8b2934b552335207a11ee344af7c2bd3512d2102",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "阿真Irene",
+          "region": "domestic",
+          "title": "GPT-6.3 Astra变得更强，御三家视觉创作能力对比！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzYzODgwNw%3D%3D&mid=2247499381&idx=1&sn=c9cca0a6b48e4899f70a5bc5914b77de",
+          "published_at": "2026-12-12T11:57:00Z",
+          "summary": "GPT-6.3 Astra 体验一波。"
         },
         {
           "id": "2e1b5e0b9907948f6189b6365c8510c3ee554516",
@@ -266,7 +343,7 @@
           "title": "同意",
           "url": "https://x.com/op7418/status/2131696713408884857",
           "published_at": "2026-12-12T10:24:36Z",
-          "summary": "同意汗青 HQ@hq4ai视频模型面临大模型的全面冲击： 1. 以今天Astra6.3展现的能力，3D资产的工作栈在顶级工业，尤其是科幻特效这类制作中的可用性大大提升。资产优势太大了：可复用，不存在抽卡。 表演侧还是真人和视频模型的旗舰去混合工作流。 2. 短剧市场里大部分团队其实不需要旗舰，那么Happywan和可灵重新入场后，这个市场也会很热闹，价格战可预见。 3. 非叙事类的影像需求（说明类、科普类、插图动画类），此时此刻Astra6.3就基本已经全部吃掉了。 个人观点。🔗 View Quoted Tweet💬10🔄1❤️45👀22260📊12⚡…"
+          "summary": "同意汗青 HQ@hq4ai视频模型面临大模型的全面冲击： 1. 以今天Astra6.3展现的能力，3D资产的工作栈在顶级工业，尤其是科幻特效这类制作中的可用性大大提升。资产优势太大了：可复用，不存在抽卡。 表演侧还是真人和视频模型的旗舰去混合工作流。 2. 短剧市场里大部分团队其实不需要旗舰，那么Happywan和可灵重新入场后，这个市场也会很热闹，价格战可预见。 3. 非叙事类的影像需求（说明类、科普类、插图动画类），此时此刻Astra6.3就基本已经全部吃掉了。 个人观点。🔗 View Quoted Tweet💬11🔄2❤️55👀29153📊14⚡…"
         },
         {
           "id": "0f06d4c46d71c2a4f55dcb90b6a7c390b8ffb126",
@@ -277,7 +354,7 @@
           "title": "注意，从今天中午 Codex重置到现在我一直在跑项目，而且都是快速模式、极高的推理强度，用到现在才用了 7%",
           "url": "https://x.com/op7418/status/2131674136779042979",
           "published_at": "2026-12-12T08:54:53Z",
-          "summary": "注意，从今天中午 Codex重置到现在我一直在跑项目，而且都是快速模式、极高的推理强度，用到现在才用了 7%歸藏(guizang.ai)@op7418GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景 每个元素都可以交互，已震惊瘫坐 guizang-isle.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬60🔄1❤️53👀26821📊45⚡ Powered by xgo.ing"
+          "summary": "注意，从今天中午 Codex重置到现在我一直在跑项目，而且都是快速模式、极高的推理强度，用到现在才用了 7%歸藏(guizang.ai)@op7418GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景 每个元素都可以交互，已震惊瘫坐 guizang-isle.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬67🔄1❤️65👀32929📊51⚡ Powered by xgo.ing"
         },
         {
           "id": "1cfbdd5f05a4a63ca2033422a25e88e601cfa491",
@@ -288,7 +365,7 @@
           "title": "纯代码矢量动画https://t.co/yLxe9OaVFN",
           "url": "https://x.com/op7418/status/2131667738020208991",
           "published_at": "2026-12-12T08:29:27Z",
-          "summary": "纯代码矢量动画x.com/op7418/status/…歸藏(guizang.ai)@op7418GPT-6.3 Astra 做的 SVG 矢量动画科普视频。 蝙蝠和蝴蝶的这个细节太丰富了，这种视频，完全不需要视频模型了 注意这里边所有的画面全部都是 SVG 画的，是可以无限放大的 理论上每一帧都可以导出一个可编辑的矢量的 SVG 图片Your browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬0🔄0❤️3👀3499📊1⚡ Powered by xgo.…"
+          "summary": "纯代码矢量动画x.com/op7418/status/…歸藏(guizang.ai)@op7418GPT-6.3 Astra 做的 SVG 矢量动画科普视频。 蝙蝠和蝴蝶的这个细节太丰富了，这种视频，完全不需要视频模型了 注意这里边所有的画面全部都是 SVG 画的，是可以无限放大的 理论上每一帧都可以导出一个可编辑的矢量的 SVG 图片Your browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬1🔄0❤️3👀4224📊1⚡ Powered by xgo.…"
         },
         {
           "id": "3e8f022f0b35c82731beadc5f9631701a1823462",
@@ -299,7 +376,7 @@
           "title": "GPT-6.3 Astra 做的 SVG 矢量动画科普视频。\n\n蝙蝠和蝴蝶的这个细节太丰富了，这种视频，完全不需要视频模型了\n\n注意这里边所有的画面全部都是 SVG 画的，是可以无限放大的\n\n理论上每...",
           "url": "https://x.com/op7418/status/2131667425284505865",
           "published_at": "2026-12-12T08:28:13Z",
-          "summary": "GPT-6.3 Astra 做的 SVG 矢量动画科普视频。 蝙蝠和蝴蝶的这个细节太丰富了，这种视频，完全不需要视频模型了 注意这里边所有的画面全部都是 SVG 画的，是可以无限放大的 理论上每一帧都可以导出一个可编辑的矢量的 SVG 图片Your browser does not support the video tag.🔗 View on Twitter💬28🔄3❤️40👀12300📊32⚡ Powered by xgo.ing"
+          "summary": "GPT-6.3 Astra 做的 SVG 矢量动画科普视频。 蝙蝠和蝴蝶的这个细节太丰富了，这种视频，完全不需要视频模型了 注意这里边所有的画面全部都是 SVG 画的，是可以无限放大的 理论上每一帧都可以导出一个可编辑的矢量的 SVG 图片Your browser does not support the video tag.🔗 View on Twitter💬30🔄3❤️52👀16064📊37⚡ Powered by xgo.ing"
         },
         {
           "id": "469b090a8b12133aad607a519d7705d3a207e5bb",
@@ -310,7 +387,7 @@
           "title": "分音轨这些很多音频模型也能做到，用代码写也有一些是可以的。\n\n但是这整套东西，加上视频制作，再加上情绪分析和人物面部识别，一起去做的话，这个模型应该还是很强的",
           "url": "https://x.com/op7418/status/2131665227339161634",
           "published_at": "2026-12-12T08:19:29Z",
-          "summary": "分音轨这些很多音频模型也能做到，用代码写也有一些是可以的。 但是这整套东西，加上视频制作，再加上情绪分析和人物面部识别，一起去做的话，这个模型应该还是很强的💬0🔄1❤️3👀2350📊1⚡ Powered by xgo.ing"
+          "summary": "分音轨这些很多音频模型也能做到，用代码写也有一些是可以的。 但是这整套东西，加上视频制作，再加上情绪分析和人物面部识别，一起去做的话，这个模型应该还是很强的💬1🔄1❤️4👀2634📊2⚡ Powered by xgo.ing"
         },
         {
           "id": "d658f86946bd1a5bd9e126e69a029923affb32c9",
@@ -333,166 +410,88 @@
           "url": "https://x.com/op7418/status/2131662293150900553",
           "published_at": "2026-12-12T08:07:49Z",
           "summary": "6.3 Astra 居然能模仿人类画师绘画过程，从 AI 生成图片倒推！ 我在原提示词基础上加上了更加真实的人类画师经常出现的这种旋转和放大操作 提示词： 首先，请生成一张日式动漫风格的可爱女孩图片。然后，制作一段视频，完整、正确地按顺序展示手绘这张图片的过程，做成延时摄影视频，在视频过程中要模仿人类画手的一些操作，比如说旋转、放大等动作Your browser does not support the video tag.🔗 View on Twitterなゆえんじん@nayuenginいやね、このレベルのAGIなら、もしかしてできるんじゃないかなーと…"
-        },
-        {
-          "id": "3a0c7246b4ef512fb9ddf6caec2581a44333856d",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "哎 剪辑 skill 可以不用做了，做得晚就不用做了",
-          "url": "https://x.com/op7418/status/2131660250063479192",
-          "published_at": "2026-12-12T07:59:42Z",
-          "summary": "哎 剪辑 skill 可以不用做了，做得晚就不用做了💬3🔄0❤️12👀3030📊4⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "c12f1354af9196a350fd4e44f942702695119ea4",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "GPT-6.3 Astra 的音视频理解能力也相当恐怖！\n\n能将我们疯狂插话和抢话的场景分出 4 条独立的音轨\n\n对音频进行美化、降噪，制作对应的空间立体声，还能分析每个人的情绪",
-          "url": "https://x.com/op7418/status/2131659779194180060",
-          "published_at": "2026-12-12T07:57:50Z",
-          "summary": "GPT-6.3 Astra 的音视频理解能力也相当恐怖！ 能将我们疯狂插话和抢话的场景分出 4 条独立的音轨 对音频进行美化、降噪，制作对应的空间立体声，还能分析每个人的情绪Your browser does not support the video tag.🔗 View on Twitter💬49🔄11❤️199👀30292📊78⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "aec53ef99577bbb6703c48b1e7d457d23f7a422f",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "用即梦跑了个视频",
-          "url": "https://x.com/op7418/status/2131623205647610067",
-          "published_at": "2026-12-12T05:32:30Z",
-          "summary": "用即梦跑了个视频Your browser does not support the video tag.🔗 View on Twitter歸藏(guizang.ai)@op7418Midjourney V9，一些中式赛博朋克角色设定图🔗 View Quoted Tweet💬10🔄1❤️16👀5093📊8⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "040229a1305be70ee51183e7c8e6bd2e9b01ad5a",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "林教头风雪山神庙",
-          "url": "https://x.com/op7418/status/2131622082077392922",
-          "published_at": "2026-12-12T05:28:02Z",
-          "summary": "林教头风雪山神庙Your browser does not support the video tag.🔗 View on Twitter💬3🔄3❤️20👀4070📊7⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "2548e23ecb1b49c70db4722b97a10fe7e80cfcd7",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "3D 体素风格，这个有提示词：https://t.co/zZv4pvZlhR",
-          "url": "https://x.com/op7418/status/2131615948042109130",
-          "published_at": "2026-12-12T05:03:40Z",
-          "summary": "3D 体素风格，这个有提示词：x.com/op7418/status/…歸藏(guizang.ai)@op7418GPT-6.3 Astra 3D 体素风格《西游记-东海龙宫》场景 提示词在视频最后，可以替换你想要的对应场景Your browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬0🔄0❤️2👀2422📊1⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "76e56aa33799bf513c5994f27ee4b7e14214cf7d",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "GPT-6.3 Astra 3D 体素风格《西游记-东海龙宫》场景\n\n提示词在视频最后，可以替换你想要的对应场景",
-          "url": "https://x.com/op7418/status/2131614998304841943",
-          "published_at": "2026-12-12T04:59:53Z",
-          "summary": "GPT-6.3 Astra 3D 体素风格《西游记-东海龙宫》场景 提示词在视频最后，可以替换你想要的对应场景Your browser does not support the video tag.🔗 View on Twitter💬30🔄12❤️96👀22785📊50⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "4a9436582cb8543ea24e9be71a98579b2a3219c3",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "3D 这块确实拉满了，其他老问题，比如说防御性编程、不说人话等，有改善，但是依然存在",
-          "url": "https://x.com/op7418/status/2131597480441876961",
-          "published_at": "2026-12-12T03:50:17Z",
-          "summary": "3D 这块确实拉满了，其他老问题，比如说防御性编程、不说人话等，有改善，但是依然存在💬8🔄0❤️8👀4854📊7⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "8d6fa2ca52846a240507ee8110caf392c6e39861",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景\n\n每个元素都可以交互，已震惊瘫坐\n\nhttps://t.co/P5zqV7iQRi",
-          "url": "https://x.com/op7418/status/2131590027503436112",
-          "published_at": "2026-12-12T03:20:40Z",
-          "summary": "GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景 每个元素都可以交互，已震惊瘫坐 guizang-isle.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter💬110🔄89❤️1172👀118021📊323⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "5796e28fe110e3fd903bba7ea34d3d6f479c7f3b",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "今天中午之前，Codex 应该有重置哈，大家早上起来可以死命蹬了，刚好还是周末",
-          "url": "https://x.com/op7418/status/2131569962431263074",
-          "published_at": "2026-12-12T02:00:56Z",
-          "summary": "今天中午之前，Codex 应该有重置哈，大家早上起来可以死命蹬了，刚好还是周末Tibo@thsottiauxFun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11. Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.Y…"
         }
       ]
     },
     "global": {
       "label": "国外精选",
-      "total_items": 4,
+      "total_items": 0,
       "feed_total": 7,
       "ok_feeds": 5,
       "failed_feeds": [
         "rsshub://bilibili/user/video/302188068",
         "rsshub://bilibili/user/video/385670211"
       ],
-      "items": [
-        {
-          "id": "263402ed18704896be69d0e40069963550ce59d4",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "OpenAI(@OpenAI)",
-          "region": "global",
-          "title": "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise,...",
-          "url": "https://x.com/OpenAI/status/2131479599213351401",
-          "published_at": "2026-12-11T20:01:52Z",
-          "summary": "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users. In the API, gpt-6.3-astra is our fastest frontier model to date, with the same standard pricing as GPT-6.2 Astra.Your browser does not support the video tag.🔗 View…"
-        },
-        {
-          "id": "d147815e4019a1d5f262b2fb6f73d546e91fcb83",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "OpenAI(@OpenAI)",
-          "region": "global",
-          "title": "With Persistent mode, GPT-6.3 Astra can spend more time, even over a day, on one request.\n\nThat extr...",
-          "url": "https://x.com/OpenAI/status/2131479151567843480",
-          "published_at": "2026-12-11T20:00:05Z",
-          "summary": "With Persistent mode, GPT-6.3 Astra can spend more time, even over a day, on one request. That extra time allows it to explore more ambitious approaches and improve its work through repeated experimentation. In persistent mode, GPT‑6.3 Astra can build a custom renderer for an ani…"
-        },
-        {
-          "id": "9803bd0ae3783b24de5bed8ba713ca1751c32664",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "OpenAI(@OpenAI)",
-          "region": "global",
-          "title": "It’s our best coding model ever, and further extends Astra’s lead on cost efficiency.\n\nOn Terminal-B...",
-          "url": "https://x.com/OpenAI/status/2131478545449046096",
-          "published_at": "2026-12-11T19:57:40Z",
-          "summary": "It’s our best coding model ever, and further extends Astra’s lead on cost efficiency. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than Gemini 4 Neon, Opus 5.5 and Fable 5.2, at one-third of Opus’s estimated cost per task.💬81🔄138❤️4024👀504302📊429⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "90e1ea9aa2ac42dbd0e79cb4e7c434ed1859f4e9",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "OpenAI(@OpenAI)",
-          "region": "global",
-          "title": "For the first time, GPT-6.3 Astra can perceive motion and sound directly.\n\nIt can connect a shift in...",
-          "url": "https://x.com/OpenAI/status/2131478217202823298",
-          "published_at": "2026-12-11T19:56:22Z",
-          "summary": "For the first time, GPT-6.3 Astra can perceive motion and sound directly. It can connect a shift in someone’s tone or a sound off-camera to what’s happening on screen. And by processing video frames together, it uses fewer tokens so analysis can be faster and cheaper. It’s also s…"
-        }
-      ]
+      "items": []
     }
   },
   "items": [
+    {
+      "id": "07e7febc78bbf33cf7dca4009f56b870498ef122",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "可以读，但成功率不高，调用了工具：https://t.co/ZbEmGFm5RP",
+      "url": "https://x.com/op7418/status/2132015279509328183",
+      "published_at": "2026-12-13T07:30:28Z",
+      "summary": "可以读，但成功率不高，调用了工具：x.com/op7418/status/…歸藏(guizang.ai)@op7418试了一下，GPT-6.3 Astra 甚至能读唇语！ 第一次我给了它一个把音轨拉到最低的视频，它依然能从拉到最低的音轨里（我耳朵是听不出来声音的）分析出一部分声音。 它结合残余的声音和我的唇形，推测出了我说的内容。 第二次我完全没有发出声音，直接给了它视频，90 个字里边，他猜出了 40 个字，成功率是 44%，已经非常高了。 完全可以通过这些已经猜出的文字，推测出整段的大概内容Your browser does not support…"
+    },
+    {
+      "id": "9ca4a03f53c22204dc099597338e99d768a85b5e",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "问了一下，他是在网上找了一个读唇语的模型，然后自己部署了以后，写了 Python 代码交叉验证，结合多次上下文识别结果，然后再自己判断",
+      "url": "https://x.com/op7418/status/2132014972100399439",
+      "published_at": "2026-12-13T07:29:14Z",
+      "summary": "问了一下，他是在网上找了一个读唇语的模型，然后自己部署了以后，写了 Python 代码交叉验证，结合多次上下文识别结果，然后再自己判断💬1🔄0❤️2👀573📊1⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "987bc07d95f9508420baeb199ea8ef9ff27710a6",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "试了一下，GPT-6.3 Astra 甚至能读唇语！\n\n第一次我给了它一个把音轨拉到最低的视频，它依然能从拉到最低的音轨里（我耳朵是听不出来声音的）分析出一部分声音。\n\n它结合残余的声音和我的唇形，推...",
+      "url": "https://x.com/op7418/status/2132013465883787667",
+      "published_at": "2026-12-13T07:23:15Z",
+      "summary": "试了一下，GPT-6.3 Astra 甚至能读唇语！ 第一次我给了它一个把音轨拉到最低的视频，它依然能从拉到最低的音轨里（我耳朵是听不出来声音的）分析出一部分声音。 它结合残余的声音和我的唇形，推测出了我说的内容。 第二次我完全没有发出声音，直接给了它视频，90 个字里边，他猜出了 40 个字，成功率是 44%，已经非常高了。 完全可以通过这些已经猜出的文字，推测出整段的大概内容Your browser does not support the video tag.🔗 View on Twitter歸藏(guizang.ai)@op7418太恐怖了！ G…"
+    },
+    {
+      "id": "70a31b163ace6f97fa6d512c81737b5b34c50316",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "试试它能不能从已经消音的说话视频里，通过唇形分析出来我说了什么话",
+      "url": "https://x.com/op7418/status/2132004430329655551",
+      "published_at": "2026-12-13T06:47:21Z",
+      "summary": "试试它能不能从已经消音的说话视频里，通过唇形分析出来我说了什么话💬2🔄0❤️6👀3580📊2⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "43851bb3b63e309d54ef168e7f3b44d671155844",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "太恐怖了！\n\nGPT-6.3 Astra 真能根据打字的声音判断正在打什么字！\n\n我这个字完全就是随便打的，不是任何典籍的内容",
+      "url": "https://x.com/op7418/status/2132000510773432730",
+      "published_at": "2026-12-13T06:31:47Z",
+      "summary": "太恐怖了！ GPT-6.3 Astra 真能根据打字的声音判断正在打什么字！ 我这个字完全就是随便打的，不是任何典籍的内容Your browser does not support the video tag.🔗 View on Twitter💬44🔄11❤️137👀25148📊61⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "eb9821916dbe3a4e5dad8b665e122ad32e26fcf8",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "让 GPT-6.3 Astra 顺手给游戏 Demo 剪了个宣传片，这比我自己录屏处理好太多了",
+      "url": "https://x.com/op7418/status/2131964753899901001",
+      "published_at": "2026-12-13T04:09:41Z",
+      "summary": "让 GPT-6.3 Astra 顺手给游戏 Demo 剪了个宣传片，这比我自己录屏处理好太多了Your browser does not support the video tag.🔗 View on Twitter歸藏(guizang.ai)@op74186.3 Astra 做的中式机甲游戏 DemoYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬23🔄0❤️19👀3955📊17⚡ Powered by xgo.ing"
+    },
     {
       "id": "dbda486585163fc14f18d284614b76680cf38a59",
       "site_id": "featuredrss",
@@ -513,7 +512,7 @@
       "title": "我没想到他这个技能跟场景里的钟都能有交互，我以为那钟是死的呢，结果技能打上去能给那钟敲动",
       "url": "https://x.com/op7418/status/2131786984507256970",
       "published_at": "2026-12-12T16:23:18Z",
-      "summary": "我没想到他这个技能跟场景里的钟都能有交互，我以为那钟是死的呢，结果技能打上去能给那钟敲动💬0🔄0❤️1👀992⚡ Powered by xgo.ing"
+      "summary": "我没想到他这个技能跟场景里的钟都能有交互，我以为那钟是死的呢，结果技能打上去能给那钟敲动💬2🔄0❤️2👀2014📊2⚡ Powered by xgo.ing"
     },
     {
       "id": "697cbed5641bdee88a065ecf27a50c69f4c8ebce",
@@ -524,7 +523,7 @@
       "title": "右键飞剑的技能是一次性搞定的，依旧没有用任何外部素材",
       "url": "https://x.com/op7418/status/2131784059395432560",
       "published_at": "2026-12-12T16:11:41Z",
-      "summary": "右键飞剑的技能是一次性搞定的，依旧没有用任何外部素材💬2🔄0❤️1👀1400📊2⚡ Powered by xgo.ing"
+      "summary": "右键飞剑的技能是一次性搞定的，依旧没有用任何外部素材💬4🔄0❤️1👀2894📊4⚡ Powered by xgo.ing"
     },
     {
       "id": "c64160d9a9e8531b5c5b7c408047f7554559e789",
@@ -535,7 +534,7 @@
       "title": "6.3 Astra 做的中式机甲游戏 Demo",
       "url": "https://x.com/op7418/status/2131779460785680877",
       "published_at": "2026-12-12T15:53:24Z",
-      "summary": "6.3 Astra 做的中式机甲游戏 DemoYour browser does not support the video tag.🔗 View on Twitter歸藏(guizang.ai)@op7418GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景 每个元素都可以交互，已震惊瘫坐 guizang-isle.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬6🔄0❤️17👀4366📊…"
+      "summary": "6.3 Astra 做的中式机甲游戏 DemoYour browser does not support the video tag.🔗 View on Twitter歸藏(guizang.ai)@op7418GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景 每个元素都可以交互，已震惊瘫坐 guizang-isle.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬14🔄0❤️36👀1186…"
     },
     {
       "id": "ed092f093ac52d9487765119f9fd83055457f423",
@@ -546,7 +545,7 @@
       "title": "重新给 Codepilot 做了个官网：https://t.co/t4xnmMVErQ",
       "url": "https://x.com/op7418/status/2131745616883781908",
       "published_at": "2026-12-12T13:38:55Z",
-      "summary": "重新给 Codepilot 做了个官网：x.com/op7418/status/…歸藏(guizang.ai)@op7418GPT-6.3 Astra 给 Codepilot 新做的官网 他读取了我的代码库获取的信息，我让他随便调用 Tripo CLI 和即梦 CLIYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬0🔄0❤️3👀1779📊1⚡ Powered by xgo.ing"
+      "summary": "重新给 Codepilot 做了个官网：x.com/op7418/status/…歸藏(guizang.ai)@op7418GPT-6.3 Astra 给 Codepilot 新做的官网 他读取了我的代码库获取的信息，我让他随便调用 Tripo CLI 和即梦 CLIYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬0🔄0❤️3👀2446📊1⚡ Powered by xgo.ing"
     },
     {
       "id": "817bc1df0a5f2a001bc58751de524712ec4119fd",
@@ -557,7 +556,18 @@
       "title": "GPT-6.3 Astra 给 Codepilot 新做的官网\n\n他读取了我的代码库获取的信息，我让他随便调用 Tripo CLI 和即梦 CLI",
       "url": "https://x.com/op7418/status/2131739152882573441",
       "published_at": "2026-12-12T13:13:14Z",
-      "summary": "GPT-6.3 Astra 给 Codepilot 新做的官网 他读取了我的代码库获取的信息，我让他随便调用 Tripo CLI 和即梦 CLIYour browser does not support the video tag.🔗 View on Twitter💬35🔄7❤️161👀19050📊64⚡ Powered by xgo.ing"
+      "summary": "GPT-6.3 Astra 给 Codepilot 新做的官网 他读取了我的代码库获取的信息，我让他随便调用 Tripo CLI 和即梦 CLIYour browser does not support the video tag.🔗 View on Twitter💬44🔄13❤️254👀30954📊93⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "8b2934b552335207a11ee344af7c2bd3512d2102",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "阿真Irene",
+      "region": "domestic",
+      "title": "GPT-6.3 Astra变得更强，御三家视觉创作能力对比！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzYzODgwNw%3D%3D&mid=2247499381&idx=1&sn=c9cca0a6b48e4899f70a5bc5914b77de",
+      "published_at": "2026-12-12T11:57:00Z",
+      "summary": "GPT-6.3 Astra 体验一波。"
     },
     {
       "id": "2e1b5e0b9907948f6189b6365c8510c3ee554516",
@@ -568,7 +578,7 @@
       "title": "同意",
       "url": "https://x.com/op7418/status/2131696713408884857",
       "published_at": "2026-12-12T10:24:36Z",
-      "summary": "同意汗青 HQ@hq4ai视频模型面临大模型的全面冲击： 1. 以今天Astra6.3展现的能力，3D资产的工作栈在顶级工业，尤其是科幻特效这类制作中的可用性大大提升。资产优势太大了：可复用，不存在抽卡。 表演侧还是真人和视频模型的旗舰去混合工作流。 2. 短剧市场里大部分团队其实不需要旗舰，那么Happywan和可灵重新入场后，这个市场也会很热闹，价格战可预见。 3. 非叙事类的影像需求（说明类、科普类、插图动画类），此时此刻Astra6.3就基本已经全部吃掉了。 个人观点。🔗 View Quoted Tweet💬10🔄1❤️45👀22260📊12⚡…"
+      "summary": "同意汗青 HQ@hq4ai视频模型面临大模型的全面冲击： 1. 以今天Astra6.3展现的能力，3D资产的工作栈在顶级工业，尤其是科幻特效这类制作中的可用性大大提升。资产优势太大了：可复用，不存在抽卡。 表演侧还是真人和视频模型的旗舰去混合工作流。 2. 短剧市场里大部分团队其实不需要旗舰，那么Happywan和可灵重新入场后，这个市场也会很热闹，价格战可预见。 3. 非叙事类的影像需求（说明类、科普类、插图动画类），此时此刻Astra6.3就基本已经全部吃掉了。 个人观点。🔗 View Quoted Tweet💬11🔄2❤️55👀29153📊14⚡…"
     },
     {
       "id": "0f06d4c46d71c2a4f55dcb90b6a7c390b8ffb126",
@@ -579,7 +589,7 @@
       "title": "注意，从今天中午 Codex重置到现在我一直在跑项目，而且都是快速模式、极高的推理强度，用到现在才用了 7%",
       "url": "https://x.com/op7418/status/2131674136779042979",
       "published_at": "2026-12-12T08:54:53Z",
-      "summary": "注意，从今天中午 Codex重置到现在我一直在跑项目，而且都是快速模式、极高的推理强度，用到现在才用了 7%歸藏(guizang.ai)@op7418GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景 每个元素都可以交互，已震惊瘫坐 guizang-isle.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬60🔄1❤️53👀26821📊45⚡ Powered by xgo.ing"
+      "summary": "注意，从今天中午 Codex重置到现在我一直在跑项目，而且都是快速模式、极高的推理强度，用到现在才用了 7%歸藏(guizang.ai)@op7418GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景 每个元素都可以交互，已震惊瘫坐 guizang-isle.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬67🔄1❤️65👀32929📊51⚡ Powered by xgo.ing"
     },
     {
       "id": "1cfbdd5f05a4a63ca2033422a25e88e601cfa491",
@@ -590,7 +600,7 @@
       "title": "纯代码矢量动画https://t.co/yLxe9OaVFN",
       "url": "https://x.com/op7418/status/2131667738020208991",
       "published_at": "2026-12-12T08:29:27Z",
-      "summary": "纯代码矢量动画x.com/op7418/status/…歸藏(guizang.ai)@op7418GPT-6.3 Astra 做的 SVG 矢量动画科普视频。 蝙蝠和蝴蝶的这个细节太丰富了，这种视频，完全不需要视频模型了 注意这里边所有的画面全部都是 SVG 画的，是可以无限放大的 理论上每一帧都可以导出一个可编辑的矢量的 SVG 图片Your browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬0🔄0❤️3👀3499📊1⚡ Powered by xgo.…"
+      "summary": "纯代码矢量动画x.com/op7418/status/…歸藏(guizang.ai)@op7418GPT-6.3 Astra 做的 SVG 矢量动画科普视频。 蝙蝠和蝴蝶的这个细节太丰富了，这种视频，完全不需要视频模型了 注意这里边所有的画面全部都是 SVG 画的，是可以无限放大的 理论上每一帧都可以导出一个可编辑的矢量的 SVG 图片Your browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬1🔄0❤️3👀4224📊1⚡ Powered by xgo.…"
     },
     {
       "id": "3e8f022f0b35c82731beadc5f9631701a1823462",
@@ -601,7 +611,7 @@
       "title": "GPT-6.3 Astra 做的 SVG 矢量动画科普视频。\n\n蝙蝠和蝴蝶的这个细节太丰富了，这种视频，完全不需要视频模型了\n\n注意这里边所有的画面全部都是 SVG 画的，是可以无限放大的\n\n理论上每...",
       "url": "https://x.com/op7418/status/2131667425284505865",
       "published_at": "2026-12-12T08:28:13Z",
-      "summary": "GPT-6.3 Astra 做的 SVG 矢量动画科普视频。 蝙蝠和蝴蝶的这个细节太丰富了，这种视频，完全不需要视频模型了 注意这里边所有的画面全部都是 SVG 画的，是可以无限放大的 理论上每一帧都可以导出一个可编辑的矢量的 SVG 图片Your browser does not support the video tag.🔗 View on Twitter💬28🔄3❤️40👀12300📊32⚡ Powered by xgo.ing"
+      "summary": "GPT-6.3 Astra 做的 SVG 矢量动画科普视频。 蝙蝠和蝴蝶的这个细节太丰富了，这种视频，完全不需要视频模型了 注意这里边所有的画面全部都是 SVG 画的，是可以无限放大的 理论上每一帧都可以导出一个可编辑的矢量的 SVG 图片Your browser does not support the video tag.🔗 View on Twitter💬30🔄3❤️52👀16064📊37⚡ Powered by xgo.ing"
     },
     {
       "id": "469b090a8b12133aad607a519d7705d3a207e5bb",
@@ -612,7 +622,7 @@
       "title": "分音轨这些很多音频模型也能做到，用代码写也有一些是可以的。\n\n但是这整套东西，加上视频制作，再加上情绪分析和人物面部识别，一起去做的话，这个模型应该还是很强的",
       "url": "https://x.com/op7418/status/2131665227339161634",
       "published_at": "2026-12-12T08:19:29Z",
-      "summary": "分音轨这些很多音频模型也能做到，用代码写也有一些是可以的。 但是这整套东西，加上视频制作，再加上情绪分析和人物面部识别，一起去做的话，这个模型应该还是很强的💬0🔄1❤️3👀2350📊1⚡ Powered by xgo.ing"
+      "summary": "分音轨这些很多音频模型也能做到，用代码写也有一些是可以的。 但是这整套东西，加上视频制作，再加上情绪分析和人物面部识别，一起去做的话，这个模型应该还是很强的💬1🔄1❤️4👀2634📊2⚡ Powered by xgo.ing"
     },
     {
       "id": "d658f86946bd1a5bd9e126e69a029923affb32c9",
@@ -635,149 +645,6 @@
       "url": "https://x.com/op7418/status/2131662293150900553",
       "published_at": "2026-12-12T08:07:49Z",
       "summary": "6.3 Astra 居然能模仿人类画师绘画过程，从 AI 生成图片倒推！ 我在原提示词基础上加上了更加真实的人类画师经常出现的这种旋转和放大操作 提示词： 首先，请生成一张日式动漫风格的可爱女孩图片。然后，制作一段视频，完整、正确地按顺序展示手绘这张图片的过程，做成延时摄影视频，在视频过程中要模仿人类画手的一些操作，比如说旋转、放大等动作Your browser does not support the video tag.🔗 View on Twitterなゆえんじん@nayuenginいやね、このレベルのAGIなら、もしかしてできるんじゃないかなーと…"
-    },
-    {
-      "id": "3a0c7246b4ef512fb9ddf6caec2581a44333856d",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "哎 剪辑 skill 可以不用做了，做得晚就不用做了",
-      "url": "https://x.com/op7418/status/2131660250063479192",
-      "published_at": "2026-12-12T07:59:42Z",
-      "summary": "哎 剪辑 skill 可以不用做了，做得晚就不用做了💬3🔄0❤️12👀3030📊4⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "c12f1354af9196a350fd4e44f942702695119ea4",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "GPT-6.3 Astra 的音视频理解能力也相当恐怖！\n\n能将我们疯狂插话和抢话的场景分出 4 条独立的音轨\n\n对音频进行美化、降噪，制作对应的空间立体声，还能分析每个人的情绪",
-      "url": "https://x.com/op7418/status/2131659779194180060",
-      "published_at": "2026-12-12T07:57:50Z",
-      "summary": "GPT-6.3 Astra 的音视频理解能力也相当恐怖！ 能将我们疯狂插话和抢话的场景分出 4 条独立的音轨 对音频进行美化、降噪，制作对应的空间立体声，还能分析每个人的情绪Your browser does not support the video tag.🔗 View on Twitter💬49🔄11❤️199👀30292📊78⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "aec53ef99577bbb6703c48b1e7d457d23f7a422f",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "用即梦跑了个视频",
-      "url": "https://x.com/op7418/status/2131623205647610067",
-      "published_at": "2026-12-12T05:32:30Z",
-      "summary": "用即梦跑了个视频Your browser does not support the video tag.🔗 View on Twitter歸藏(guizang.ai)@op7418Midjourney V9，一些中式赛博朋克角色设定图🔗 View Quoted Tweet💬10🔄1❤️16👀5093📊8⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "040229a1305be70ee51183e7c8e6bd2e9b01ad5a",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "林教头风雪山神庙",
-      "url": "https://x.com/op7418/status/2131622082077392922",
-      "published_at": "2026-12-12T05:28:02Z",
-      "summary": "林教头风雪山神庙Your browser does not support the video tag.🔗 View on Twitter💬3🔄3❤️20👀4070📊7⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "2548e23ecb1b49c70db4722b97a10fe7e80cfcd7",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "3D 体素风格，这个有提示词：https://t.co/zZv4pvZlhR",
-      "url": "https://x.com/op7418/status/2131615948042109130",
-      "published_at": "2026-12-12T05:03:40Z",
-      "summary": "3D 体素风格，这个有提示词：x.com/op7418/status/…歸藏(guizang.ai)@op7418GPT-6.3 Astra 3D 体素风格《西游记-东海龙宫》场景 提示词在视频最后，可以替换你想要的对应场景Your browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬0🔄0❤️2👀2422📊1⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "76e56aa33799bf513c5994f27ee4b7e14214cf7d",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "GPT-6.3 Astra 3D 体素风格《西游记-东海龙宫》场景\n\n提示词在视频最后，可以替换你想要的对应场景",
-      "url": "https://x.com/op7418/status/2131614998304841943",
-      "published_at": "2026-12-12T04:59:53Z",
-      "summary": "GPT-6.3 Astra 3D 体素风格《西游记-东海龙宫》场景 提示词在视频最后，可以替换你想要的对应场景Your browser does not support the video tag.🔗 View on Twitter💬30🔄12❤️96👀22785📊50⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "4a9436582cb8543ea24e9be71a98579b2a3219c3",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "3D 这块确实拉满了，其他老问题，比如说防御性编程、不说人话等，有改善，但是依然存在",
-      "url": "https://x.com/op7418/status/2131597480441876961",
-      "published_at": "2026-12-12T03:50:17Z",
-      "summary": "3D 这块确实拉满了，其他老问题，比如说防御性编程、不说人话等，有改善，但是依然存在💬8🔄0❤️8👀4854📊7⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "8d6fa2ca52846a240507ee8110caf392c6e39861",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景\n\n每个元素都可以交互，已震惊瘫坐\n\nhttps://t.co/P5zqV7iQRi",
-      "url": "https://x.com/op7418/status/2131590027503436112",
-      "published_at": "2026-12-12T03:20:40Z",
-      "summary": "GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景 每个元素都可以交互，已震惊瘫坐 guizang-isle.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter💬110🔄89❤️1172👀118021📊323⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "5796e28fe110e3fd903bba7ea34d3d6f479c7f3b",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "今天中午之前，Codex 应该有重置哈，大家早上起来可以死命蹬了，刚好还是周末",
-      "url": "https://x.com/op7418/status/2131569962431263074",
-      "published_at": "2026-12-12T02:00:56Z",
-      "summary": "今天中午之前，Codex 应该有重置哈，大家早上起来可以死命蹬了，刚好还是周末Tibo@thsottiauxFun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11. Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.Y…"
-    },
-    {
-      "id": "263402ed18704896be69d0e40069963550ce59d4",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "OpenAI(@OpenAI)",
-      "region": "global",
-      "title": "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise,...",
-      "url": "https://x.com/OpenAI/status/2131479599213351401",
-      "published_at": "2026-12-11T20:01:52Z",
-      "summary": "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users. In the API, gpt-6.3-astra is our fastest frontier model to date, with the same standard pricing as GPT-6.2 Astra.Your browser does not support the video tag.🔗 View…"
-    },
-    {
-      "id": "d147815e4019a1d5f262b2fb6f73d546e91fcb83",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "OpenAI(@OpenAI)",
-      "region": "global",
-      "title": "With Persistent mode, GPT-6.3 Astra can spend more time, even over a day, on one request.\n\nThat extr...",
-      "url": "https://x.com/OpenAI/status/2131479151567843480",
-      "published_at": "2026-12-11T20:00:05Z",
-      "summary": "With Persistent mode, GPT-6.3 Astra can spend more time, even over a day, on one request. That extra time allows it to explore more ambitious approaches and improve its work through repeated experimentation. In persistent mode, GPT‑6.3 Astra can build a custom renderer for an ani…"
-    },
-    {
-      "id": "9803bd0ae3783b24de5bed8ba713ca1751c32664",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "OpenAI(@OpenAI)",
-      "region": "global",
-      "title": "It’s our best coding model ever, and further extends Astra’s lead on cost efficiency.\n\nOn Terminal-B...",
-      "url": "https://x.com/OpenAI/status/2131478545449046096",
-      "published_at": "2026-12-11T19:57:40Z",
-      "summary": "It’s our best coding model ever, and further extends Astra’s lead on cost efficiency. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than Gemini 4 Neon, Opus 5.5 and Fable 5.2, at one-third of Opus’s estimated cost per task.💬81🔄138❤️4024👀504302📊429⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "90e1ea9aa2ac42dbd0e79cb4e7c434ed1859f4e9",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "OpenAI(@OpenAI)",
-      "region": "global",
-      "title": "For the first time, GPT-6.3 Astra can perceive motion and sound directly.\n\nIt can connect a shift in...",
-      "url": "https://x.com/OpenAI/status/2131478217202823298",
-      "published_at": "2026-12-11T19:56:22Z",
-      "summary": "For the first time, GPT-6.3 Astra can perceive motion and sound directly. It can connect a shift in someone’s tone or a sound off-camera to what’s happening on screen. And by processing video frames together, it uses fewer tokens so analysis can be faster and cheaper. It’s also s…"
     }
   ]
 }
