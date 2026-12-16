@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T04:49:33.354371Z",
+  "generated_at": "2026-12-16T15:44:08.041241Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 7,
+  "total_items": 6,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 248,
+      "duration_ms": 378,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 214,
-      "duration_ms": 97,
+      "duration_ms": 124,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 967,
+      "duration_ms": 1215,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1191,
+      "duration_ms": 1719,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1060,
+      "duration_ms": 1331,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 510,
+      "duration_ms": 586,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 408,
+      "duration_ms": 1637,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 64,
+      "duration_ms": 90,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 2890,
+      "duration_ms": 2809,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1135,
+      "duration_ms": 1870,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,13 +184,24 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 3,
+      "total_items": 2,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
         "https://imjuya.github.io/juya-ai-daily/rss.xml"
       ],
       "items": [
+        {
+          "id": "53fd707287d390cc995ed6844739eb222525b09e",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "🍐🎼",
+          "url": "https://x.com/op7418/status/2133094652500914408",
+          "published_at": "2026-12-16T06:59:30Z",
+          "summary": "🍐🎼thijs@thijs6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many!Your bro…"
+        },
         {
           "id": "073c251451f2686c93f4a241bc90f49ce0a49fde",
           "site_id": "featuredrss",
@@ -200,29 +211,7 @@
           "title": "居然有视频模型能将水墨动画做到如此地步！\n\nKling 4.5 + Carbon，提示词 6500 字",
           "url": "https://x.com/op7418/status/2133027409624740087",
           "published_at": "2026-12-16T02:32:18Z",
-          "summary": "居然有视频模型能将水墨动画做到如此地步！ Kling 4.5 + Carbon，提示词 6500 字Your browser does not support the video tag.🔗 View on Twitter💬32🔄1❤️46👀4968📊32⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "c7a9746b624654333b297b7825f037616efcacd7",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "没想到是 Claude 第一个做了这个功能。\n\n我还记得在去年楷杰第一次给我展示马卡龙的时候，我跟他说过这个点子。",
-          "url": "https://x.com/op7418/status/2132760816336379999",
-          "published_at": "2026-12-15T08:52:58Z",
-          "summary": "没想到是 Claude 第一个做了这个功能。 我还记得在去年楷杰第一次给我展示马卡龙的时候，我跟他说过这个点子。Claude@claudeaiMake your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and sta…"
-        },
-        {
-          "id": "7edc6899b21f74863e6bb3e14386b230d5f0ce64",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "让 OpenAI 新出的 SkyDive 帮我玩游戏\n\n有点抽象，给我整的血压高了",
-          "url": "https://x.com/op7418/status/2132701294515425760",
-          "published_at": "2026-12-15T04:56:26Z",
-          "summary": "让 OpenAI 新出的 SkyDive 帮我玩游戏 有点抽象，给我整的血压高了Your browser does not support the video tag.🔗 View on Twitter💬24🔄0❤️37👀17563📊25⚡ Powered by xgo.ing"
+          "summary": "居然有视频模型能将水墨动画做到如此地步！ Kling 4.5 + Carbon，提示词 6500 字Your browser does not support the video tag.🔗 View on Twitter💬74🔄12❤️253👀32663📊102⚡ Powered by xgo.ing"
         }
       ]
     },
@@ -256,7 +245,7 @@
           "title": "For the first time, eligible ChatGPT Enterprise users can Sign in with ChatGPT⁠ to see how their org...",
           "url": "https://x.com/OpenAI/status/2132902001805758867",
           "published_at": "2026-12-15T18:13:59Z",
-          "summary": "For the first time, eligible ChatGPT Enterprise users can Sign in with ChatGPT⁠ to see how their organization compares to frontier firms in our Enterprise Signals report. openai.com/signals/enterp…💬5🔄10❤️189👀48467📊25⚡ Powered by xgo.ing"
+          "summary": "For the first time, eligible ChatGPT Enterprise users can Sign in with ChatGPT⁠ to see how their organization compares to frontier firms in our Enterprise Signals report. openai.com/signals/enterp…💬7🔄11❤️213👀57179📊29⚡ Powered by xgo.ing"
         },
         {
           "id": "d02a8acbd223d11e60d8e5e3def5424e763f275f",
@@ -278,12 +267,23 @@
           "title": "However, computer use is still early.\n\nAt OpenAI, 76% of weekly active users regularly used browser ...",
           "url": "https://x.com/OpenAI/status/2132901999847035082",
           "published_at": "2026-12-15T18:13:58Z",
-          "summary": "However, computer use is still early. At OpenAI, 76% of weekly active users regularly used browser or computer use, compared to 15% at frontier firms and just 2% at typical firms.💬34🔄20❤️537👀80713📊77⚡ Powered by xgo.ing"
+          "summary": "However, computer use is still early. At OpenAI, 76% of weekly active users regularly used browser or computer use, compared to 15% at frontier firms and just 2% at typical firms.💬38🔄23❤️600👀99556📊86⚡ Powered by xgo.ing"
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "53fd707287d390cc995ed6844739eb222525b09e",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "🍐🎼",
+      "url": "https://x.com/op7418/status/2133094652500914408",
+      "published_at": "2026-12-16T06:59:30Z",
+      "summary": "🍐🎼thijs@thijs6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many!Your bro…"
+    },
     {
       "id": "073c251451f2686c93f4a241bc90f49ce0a49fde",
       "site_id": "featuredrss",
@@ -293,7 +293,7 @@
       "title": "居然有视频模型能将水墨动画做到如此地步！\n\nKling 4.5 + Carbon，提示词 6500 字",
       "url": "https://x.com/op7418/status/2133027409624740087",
       "published_at": "2026-12-16T02:32:18Z",
-      "summary": "居然有视频模型能将水墨动画做到如此地步！ Kling 4.5 + Carbon，提示词 6500 字Your browser does not support the video tag.🔗 View on Twitter💬32🔄1❤️46👀4968📊32⚡ Powered by xgo.ing"
+      "summary": "居然有视频模型能将水墨动画做到如此地步！ Kling 4.5 + Carbon，提示词 6500 字Your browser does not support the video tag.🔗 View on Twitter💬74🔄12❤️253👀32663📊102⚡ Powered by xgo.ing"
     },
     {
       "id": "a0fa4682fa9a6326f6ec9f47ec0a051c1e113bdd",
@@ -315,7 +315,7 @@
       "title": "For the first time, eligible ChatGPT Enterprise users can Sign in with ChatGPT⁠ to see how their org...",
       "url": "https://x.com/OpenAI/status/2132902001805758867",
       "published_at": "2026-12-15T18:13:59Z",
-      "summary": "For the first time, eligible ChatGPT Enterprise users can Sign in with ChatGPT⁠ to see how their organization compares to frontier firms in our Enterprise Signals report. openai.com/signals/enterp…💬5🔄10❤️189👀48467📊25⚡ Powered by xgo.ing"
+      "summary": "For the first time, eligible ChatGPT Enterprise users can Sign in with ChatGPT⁠ to see how their organization compares to frontier firms in our Enterprise Signals report. openai.com/signals/enterp…💬7🔄11❤️213👀57179📊29⚡ Powered by xgo.ing"
     },
     {
       "id": "d02a8acbd223d11e60d8e5e3def5424e763f275f",
@@ -337,29 +337,7 @@
       "title": "However, computer use is still early.\n\nAt OpenAI, 76% of weekly active users regularly used browser ...",
       "url": "https://x.com/OpenAI/status/2132901999847035082",
       "published_at": "2026-12-15T18:13:58Z",
-      "summary": "However, computer use is still early. At OpenAI, 76% of weekly active users regularly used browser or computer use, compared to 15% at frontier firms and just 2% at typical firms.💬34🔄20❤️537👀80713📊77⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "c7a9746b624654333b297b7825f037616efcacd7",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "没想到是 Claude 第一个做了这个功能。\n\n我还记得在去年楷杰第一次给我展示马卡龙的时候，我跟他说过这个点子。",
-      "url": "https://x.com/op7418/status/2132760816336379999",
-      "published_at": "2026-12-15T08:52:58Z",
-      "summary": "没想到是 Claude 第一个做了这个功能。 我还记得在去年楷杰第一次给我展示马卡龙的时候，我跟他说过这个点子。Claude@claudeaiMake your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and sta…"
-    },
-    {
-      "id": "7edc6899b21f74863e6bb3e14386b230d5f0ce64",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "让 OpenAI 新出的 SkyDive 帮我玩游戏\n\n有点抽象，给我整的血压高了",
-      "url": "https://x.com/op7418/status/2132701294515425760",
-      "published_at": "2026-12-15T04:56:26Z",
-      "summary": "让 OpenAI 新出的 SkyDive 帮我玩游戏 有点抽象，给我整的血压高了Your browser does not support the video tag.🔗 View on Twitter💬24🔄0❤️37👀17563📊25⚡ Powered by xgo.ing"
+      "summary": "However, computer use is still early. At OpenAI, 76% of weekly active users regularly used browser or computer use, compared to 15% at frontier firms and just 2% at typical firms.💬38🔄23❤️600👀99556📊86⚡ Powered by xgo.ing"
     }
   ]
 }
