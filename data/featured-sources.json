@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T15:56:16.567469Z",
+  "generated_at": "2026-12-17T20:15:33.679978Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 27,
+  "total_items": 23,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1545,
+      "duration_ms": 176,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -33,8 +33,8 @@
       "feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
-      "item_count": 214,
-      "duration_ms": 86,
+      "item_count": 215,
+      "duration_ms": 82,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1049,
+      "duration_ms": 997,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1284,
+      "duration_ms": 1517,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1169,
+      "duration_ms": 1297,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1661,
+      "duration_ms": 654,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1138,
+      "duration_ms": 540,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 89,
+      "duration_ms": 31,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 2867,
+      "duration_ms": 3214,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1219,
+      "duration_ms": 1447,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,13 +184,24 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 12,
+      "total_items": 13,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
         "https://imjuya.github.io/juya-ai-daily/rss.xml"
       ],
       "items": [
+        {
+          "id": "b1e90858c06ca4bbf5f40bc78ebd7cdd6466849f",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "Raycast 也出了一个 Agent 应用，漂亮倒是挺漂亮的，该有的东西也都有\n\n但没有什么特别独特的地方，能连接 Raycast 本身算一个\n\n可以使用 ChatGPT 和 Claude 的额度（...",
+          "url": "https://x.com/op7418/status/2133605827869397421",
+          "published_at": "2026-12-17T16:50:44Z",
+          "summary": "Raycast 也出了一个 Agent 应用，漂亮倒是挺漂亮的，该有的东西也都有 但没有什么特别独特的地方，能连接 Raycast 本身算一个 可以使用 ChatGPT 和 Claude 的额度（如果你买了订阅的话），可以进行一些 Agent 的编排，然后支持手机远程控制。 其他的就没什么了，就是一些该有的常规支持，看起来没有什么非用不可的理由Raycast@raycastIntroducing Raycast Agents A new app, for a new era. Download today for free 👉raycast.com/ag…"
+        },
         {
           "id": "bfffb35264ae87a4f7f02d9b80754d0a12b8e2c7",
           "site_id": "featuredrss",
@@ -200,7 +211,7 @@
           "title": "统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的\n\n主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面",
           "url": "https://x.com/op7418/status/2133509929223025145",
           "published_at": "2026-12-17T10:29:40Z",
-          "summary": "统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的 主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面歸藏(guizang.ai)@op7418GPT-6.3 Astra 持续模式运行 6 个小时，做的机甲飞行游戏 可以玩玩试试：changfeng-guizang.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬20🔄0❤️19👀5457📊15…"
+          "summary": "统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的 主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面歸藏(guizang.ai)@op7418GPT-6.3 Astra 持续模式运行 6 个小时，做的机甲飞行游戏 可以玩玩试试：changfeng-guizang.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬20🔄0❤️22👀6352📊15…"
         },
         {
           "id": "0bb508738e615a82c39070882e592d8a4cf7ab25",
@@ -244,7 +255,7 @@
           "title": "这个页面自定义可以添加，但作为一个 personal agent，我觉得不应该出现这种东西",
           "url": "https://x.com/op7418/status/2133468747704988118",
           "published_at": "2026-12-17T07:46:02Z",
-          "summary": "这个页面自定义可以添加，但作为一个 personal agent，我觉得不应该出现这种东西💬1🔄0❤️2👀2515📊1⚡ Powered by xgo.ing"
+          "summary": "这个页面自定义可以添加，但作为一个 personal agent，我觉得不应该出现这种东西💬1🔄0❤️2👀2741📊1⚡ Powered by xgo.ing"
         },
         {
           "id": "99e0371164a8683d9421ce5986a96b1d9f988322",
@@ -288,7 +299,7 @@
           "title": "做成动态壁纸了：https://t.co/Uk6zjooRJp",
           "url": "https://x.com/op7418/status/2133432395248636322",
           "published_at": "2026-12-17T05:21:34Z",
-          "summary": "做成动态壁纸了：x.com/op7418/status/…歸藏(guizang.ai)@op7418把几十万人看过的 6.3 Astra 网页做成了 Mac 动态壁纸 - 新增早上、傍晚、夜晚三种场景 - 雨天、雾天、大雪三种天气 - 根据浏览器和本地时间渲染场景 - 跟天气相关的白噪音 优化建模细节，清晰度和效果大幅提升： guizang.ai/isleYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬0🔄0❤️1👀1727⚡ Powered…"
+          "summary": "做成动态壁纸了：x.com/op7418/status/…歸藏(guizang.ai)@op7418把几十万人看过的 6.3 Astra 网页做成了 Mac 动态壁纸 - 新增早上、傍晚、夜晚三种场景 - 雨天、雾天、大雪三种天气 - 根据浏览器和本地时间渲染场景 - 跟天气相关的白噪音 优化建模细节，清晰度和效果大幅提升： guizang.ai/isleYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬0🔄0❤️1👀1795⚡ Powered…"
         },
         {
           "id": "fa73a52282e03232d8de16a4ab1951787ba0f47a",
@@ -327,7 +338,7 @@
     },
     "global": {
       "label": "国外精选",
-      "total_items": 15,
+      "total_items": 10,
       "feed_total": 7,
       "ok_feeds": 5,
       "failed_feeds": [
@@ -335,6 +346,61 @@
         "rsshub://bilibili/user/video/385670211"
       ],
       "items": [
+        {
+          "id": "94ef678efae4707d7b1f1dcd12d72057c6da7982",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "The new Gemini agent is now available free of charge for eligible users in the U.S., Canada, Austral...",
+          "url": "https://x.com/GeminiApp/status/2133623674796392540",
+          "published_at": "2026-12-17T18:01:39Z",
+          "summary": "The new Gemini agent is now available free of charge for eligible users in the U.S., Canada, Australia, and South Korea on @Android, iOS, web, macOS, and Windows. Tap Agent in Gemini's left menu to try it out. How have you been using the new Gemini agent so far? Share your favori…"
+        },
+        {
+          "id": "9043815b690a99edf4830eb9a3ff09b92988c50f",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "Last-minute hosting save: A table for a holiday party was delayed in the mail, so Gemini flagged it,...",
+          "url": "https://x.com/GeminiApp/status/2133623536015360270",
+          "published_at": "2026-12-17T18:01:06Z",
+          "summary": "Last-minute hosting save: A table for a holiday party was delayed in the mail, so Gemini flagged it, helped call a local rental shop, and lined up an option for the next day, tablecloth included. Credits caught before midnight: Gemini found $100 in expiring credits buried in old…"
+        },
+        {
+          "id": "5b711f68a8c81beae452f98f686f482119df01af",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped ...",
+          "url": "https://x.com/GeminiApp/status/2133623342573949182",
+          "published_at": "2026-12-17T18:00:20Z",
+          "summary": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped us stay on top of things 👇💬40🔄27❤️693👀45973📊110⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "d33b914f1baa3fb97268fb4b7e4e4d55ab5514c5",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Anthropic Research",
+          "region": "global",
+          "title": "Introducing Claude Conjectures",
+          "url": "https://www.anthropic.com/conjectures",
+          "published_at": "2026-12-17T00:00:00Z",
+          "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in gra…"
+        },
+        {
+          "id": "ba2f88b8e3785965cbda3d4c5c0f095166791327",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Anthropic News",
+          "region": "global",
+          "title": "Introducing Claude Conjectures",
+          "url": "https://www.anthropic.com/conjectures",
+          "published_at": "2026-12-17T00:00:00Z",
+          "summary": "Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to…"
+        },
         {
           "id": "6ee8b45559e1d042d53eb160a381597f320f19bc",
           "site_id": "featuredrss",
@@ -344,7 +410,7 @@
           "title": "One conversation. Steps ahead of your day 🏃\n\nThe new Gemini agent works across your Google apps to ...",
           "url": "https://x.com/GeminiApp/status/2133306860241571960",
           "published_at": "2026-12-16T21:02:45Z",
-          "summary": "One conversation. Steps ahead of your day 🏃 The new Gemini agent works across your Google apps to flag what matters and take tasks off your plate, all in one chat. Available free of charge for eligible users in the U.S., Canada, Australia, and South Korea. Try it today!💬100🔄76❤️9…"
+          "summary": "One conversation. Steps ahead of your day 🏃 The new Gemini agent works across your Google apps to flag what matters and take tasks off your plate, all in one chat. Available free of charge for eligible users in the U.S., Canada, Australia, and South Korea. Try it today!💬110🔄83❤️1…"
         },
         {
           "id": "ac69d5a171a447c5a3208c3f817f24b3711a89eb",
@@ -388,122 +454,56 @@
           "title": "Your day, tasks, and chats, all in one place.\n\nThe new Gemini agent is now available for all eligibl...",
           "url": "https://x.com/GeminiApp/status/2133298338791645281",
           "published_at": "2026-12-16T20:28:53Z",
-          "summary": "Your day, tasks, and chats, all in one place. The new Gemini agent is now available for all eligible users, free of charge. It gives you a heads-up before things slip, gets things done for you, and keeps up whether you're typing or talking. Here's everything it can do 🧵💬207🔄177❤️…"
-        },
-        {
-          "id": "abc635af0c85654cb4e3fd64e510bae89529c39c",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google AI(@GoogleAI)",
-          "region": "global",
-          "title": "Ready to get started? Here’s how:\n\n— For everyone: Experience the updated Gemini Live on mobile in t...",
-          "url": "https://x.com/GoogleAI/status/2133292195629105283",
-          "published_at": "2026-12-16T20:04:28Z",
-          "summary": "Ready to get started? Here’s how: — For everyone: Experience the updated Gemini Live on mobile in the @GeminiApp, rolling out now — For developers: Try both models in @GoogleAIStudio, build with Gemini Live Duplex 1 via the Live Interactions API, or upgrade your production voice…"
-        },
-        {
-          "id": "52aa0d45352394d5c6c1bac5442e509032933ab5",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google AI(@GoogleAI)",
-          "region": "global",
-          "title": "Gemini Live 1 is our upgraded voice model built for everyday use around the world. Available today i...",
-          "url": "https://x.com/GoogleAI/status/2133292190625350018",
-          "published_at": "2026-12-16T20:04:27Z",
-          "summary": "Gemini Live 1 is our upgraded voice model built for everyday use around the world. Available today in Google AI Studio and the Gemini API, and rolling out to Gemini Live on mobile in the @GeminiApp, it’s designed to make your daily voice chats smoother and more reliable. Here’s w…"
-        },
-        {
-          "id": "b34cc24f49c53d4b6658e00ca1765dc056f6781d",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google AI(@GoogleAI)",
-          "region": "global",
-          "title": "Today, we’re expanding the Gemini Live family with Gemini Live Duplex 1 — our first full-duplex mode...",
-          "url": "https://x.com/GoogleAI/status/2133292186582315093",
-          "published_at": "2026-12-16T20:04:26Z",
-          "summary": "Today, we’re expanding the Gemini Live family with Gemini Live Duplex 1 — our first full-duplex model that can see, listen, and talk all at the same time — and Gemini Live 1, our upgraded voice experience for everyday use and production voice agents. So, how do both models work?…"
-        },
-        {
-          "id": "68bbc7b18e36bb43d024b94ff7709f42ad2815e1",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google Gemini(@GeminiApp)",
-          "region": "global",
-          "title": "Windows folks, this one's for you.\n\nIn the Gemini app for Windows, you can now press Alt+G to pull u...",
-          "url": "https://x.com/GeminiApp/status/2133248076739661946",
-          "published_at": "2026-12-16T17:09:09Z",
-          "summary": "Windows folks, this one's for you. In the Gemini app for Windows, you can now press Alt+G to pull up mini chat over any app, share a window for help in the moment, and connect local folders to organize and edit files right on your PC. More desktop capabilities will keep rolling o…"
-        },
-        {
-          "id": "2faf5882656d2223c1aab2a670c208df8276a151",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google Gemini(@GeminiApp)",
-          "region": "global",
-          "title": "All three updates are free of charge and are rolling out starting today. Download or update the Gemi...",
-          "url": "https://x.com/GeminiApp/status/2133238901934538994",
-          "published_at": "2026-12-16T16:32:42Z",
-          "summary": "All three updates are free of charge and are rolling out starting today. Download or update the Gemini app for Mac at gemini.google/mac For personal accounts (18+): Computer use is available in English in the US, India, Japan, and South Korea. Native app integrations are in Engli…"
-        },
-        {
-          "id": "3b14f3fb7046580f2330c6e3282ff3d2ae9956b4",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google Gemini(@GeminiApp)",
-          "region": "global",
-          "title": "3) Your files now open right beside your chat, ready to refine.\n\nTurn connected folders, notes, CSVs...",
-          "url": "https://x.com/GeminiApp/status/2133238662083305655",
-          "published_at": "2026-12-16T16:31:45Z",
-          "summary": "3) Your files now open right beside your chat, ready to refine. Turn connected folders, notes, CSVs, or PDFs into a polished doc, deck, spreadsheet, or web app in @GoogleWorkspace or formats like .docx, .pptx, and .xlsx. Review each draft in tabs next to your chat, then save it s…"
-        },
-        {
-          "id": "3ba08a4e87c3d38e9b7652c45118274c31a4dd67",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google Gemini(@GeminiApp)",
-          "region": "global",
-          "title": "2) Now you can connect Apple Mail, Notes, Reminders, Calendar, and Messages to Gemini.\n\nStop digging...",
-          "url": "https://x.com/GeminiApp/status/2133238580235661624",
-          "published_at": "2026-12-16T16:31:25Z",
-          "summary": "2) Now you can connect Apple Mail, Notes, Reminders, Calendar, and Messages to Gemini. Stop digging through texts and emails for follow-ups. Pull them straight into Reminders, turn trip notes into Calendar events, and prep for tomorrow's meetings with your Notes. Nothing gets sen…"
-        },
-        {
-          "id": "14ef8127d5dfcda3f41ee16278678c81bf687d21",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google Gemini(@GeminiApp)",
-          "region": "global",
-          "title": "The Gemini app for Mac just got 3 new updates 🧵\n\n1) Computer use is now free of charge. Hand off cl...",
-          "url": "https://x.com/GeminiApp/status/2133238511910396355",
-          "published_at": "2026-12-16T16:31:09Z",
-          "summary": "The Gemini app for Mac just got 3 new updates 🧵 1) Computer use is now free of charge. Hand off clicking, typing, and form-filling across your files, apps, and the web, like prepping resale listings from a folder of photos. It runs in the background, so your screen stays free.💬30…"
-        },
-        {
-          "id": "5913a994dba21e8bb7045f9ee68efd8ac9840598",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google AI(@GoogleAI)",
-          "region": "global",
-          "title": "Today we’re introducing Gemini Titanium — our most advanced dedicated frontier cybersecurity model, ...",
-          "url": "https://x.com/GoogleAI/status/2133231268032651678",
-          "published_at": "2026-12-16T16:02:22Z",
-          "summary": "Today we’re introducing Gemini Titanium — our most advanced dedicated frontier cybersecurity model, built for the hardest dual-use and defensive security tasks. Titanium helps defenders find and fix critical vulnerabilities faster. We’re starting to roll out the model across sele…"
-        },
-        {
-          "id": "248c9a4d7302b69ccdf0707d2402b725d96f7b56",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google AI(@GoogleAI)",
-          "region": "global",
-          "title": "How Titanium is rolling out: \n\n— Via API: Available now to select Fairwind Beacon partners, a new, s...",
-          "url": "https://x.com/GoogleAI/status/2133231270108762545",
-          "published_at": "2026-12-16T16:02:22Z",
-          "summary": "How Titanium is rolling out: — Via API: Available now to select Fairwind Beacon partners, a new, stricter tier within our Fairwind Program with heightened vetting and security standards, reserved for approved critical infrastructure operators, allied governments, and authorized s…"
+          "summary": "Your day, tasks, and chats, all in one place. The new Gemini agent is now available for all eligible users, free of charge. It gives you a heads-up before things slip, gets things done for you, and keeps up whether you're typing or talking. Here's everything it can do 🧵💬225🔄196❤️…"
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "94ef678efae4707d7b1f1dcd12d72057c6da7982",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "The new Gemini agent is now available free of charge for eligible users in the U.S., Canada, Austral...",
+      "url": "https://x.com/GeminiApp/status/2133623674796392540",
+      "published_at": "2026-12-17T18:01:39Z",
+      "summary": "The new Gemini agent is now available free of charge for eligible users in the U.S., Canada, Australia, and South Korea on @Android, iOS, web, macOS, and Windows. Tap Agent in Gemini's left menu to try it out. How have you been using the new Gemini agent so far? Share your favori…"
+    },
+    {
+      "id": "9043815b690a99edf4830eb9a3ff09b92988c50f",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "Last-minute hosting save: A table for a holiday party was delayed in the mail, so Gemini flagged it,...",
+      "url": "https://x.com/GeminiApp/status/2133623536015360270",
+      "published_at": "2026-12-17T18:01:06Z",
+      "summary": "Last-minute hosting save: A table for a holiday party was delayed in the mail, so Gemini flagged it, helped call a local rental shop, and lined up an option for the next day, tablecloth included. Credits caught before midnight: Gemini found $100 in expiring credits buried in old…"
+    },
+    {
+      "id": "5b711f68a8c81beae452f98f686f482119df01af",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped ...",
+      "url": "https://x.com/GeminiApp/status/2133623342573949182",
+      "published_at": "2026-12-17T18:00:20Z",
+      "summary": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped us stay on top of things 👇💬40🔄27❤️693👀45973📊110⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "b1e90858c06ca4bbf5f40bc78ebd7cdd6466849f",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "Raycast 也出了一个 Agent 应用，漂亮倒是挺漂亮的，该有的东西也都有\n\n但没有什么特别独特的地方，能连接 Raycast 本身算一个\n\n可以使用 ChatGPT 和 Claude 的额度（...",
+      "url": "https://x.com/op7418/status/2133605827869397421",
+      "published_at": "2026-12-17T16:50:44Z",
+      "summary": "Raycast 也出了一个 Agent 应用，漂亮倒是挺漂亮的，该有的东西也都有 但没有什么特别独特的地方，能连接 Raycast 本身算一个 可以使用 ChatGPT 和 Claude 的额度（如果你买了订阅的话），可以进行一些 Agent 的编排，然后支持手机远程控制。 其他的就没什么了，就是一些该有的常规支持，看起来没有什么非用不可的理由Raycast@raycastIntroducing Raycast Agents A new app, for a new era. Download today for free 👉raycast.com/ag…"
+    },
     {
       "id": "bfffb35264ae87a4f7f02d9b80754d0a12b8e2c7",
       "site_id": "featuredrss",
@@ -513,7 +513,7 @@
       "title": "统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的\n\n主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面",
       "url": "https://x.com/op7418/status/2133509929223025145",
       "published_at": "2026-12-17T10:29:40Z",
-      "summary": "统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的 主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面歸藏(guizang.ai)@op7418GPT-6.3 Astra 持续模式运行 6 个小时，做的机甲飞行游戏 可以玩玩试试：changfeng-guizang.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬20🔄0❤️19👀5457📊15…"
+      "summary": "统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的 主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面歸藏(guizang.ai)@op7418GPT-6.3 Astra 持续模式运行 6 个小时，做的机甲飞行游戏 可以玩玩试试：changfeng-guizang.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬20🔄0❤️22👀6352📊15…"
     },
     {
       "id": "0bb508738e615a82c39070882e592d8a4cf7ab25",
@@ -557,7 +557,7 @@
       "title": "这个页面自定义可以添加，但作为一个 personal agent，我觉得不应该出现这种东西",
       "url": "https://x.com/op7418/status/2133468747704988118",
       "published_at": "2026-12-17T07:46:02Z",
-      "summary": "这个页面自定义可以添加，但作为一个 personal agent，我觉得不应该出现这种东西💬1🔄0❤️2👀2515📊1⚡ Powered by xgo.ing"
+      "summary": "这个页面自定义可以添加，但作为一个 personal agent，我觉得不应该出现这种东西💬1🔄0❤️2👀2741📊1⚡ Powered by xgo.ing"
     },
     {
       "id": "99e0371164a8683d9421ce5986a96b1d9f988322",
@@ -601,7 +601,7 @@
       "title": "做成动态壁纸了：https://t.co/Uk6zjooRJp",
       "url": "https://x.com/op7418/status/2133432395248636322",
       "published_at": "2026-12-17T05:21:34Z",
-      "summary": "做成动态壁纸了：x.com/op7418/status/…歸藏(guizang.ai)@op7418把几十万人看过的 6.3 Astra 网页做成了 Mac 动态壁纸 - 新增早上、傍晚、夜晚三种场景 - 雨天、雾天、大雪三种天气 - 根据浏览器和本地时间渲染场景 - 跟天气相关的白噪音 优化建模细节，清晰度和效果大幅提升： guizang.ai/isleYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬0🔄0❤️1👀1727⚡ Powered…"
+      "summary": "做成动态壁纸了：x.com/op7418/status/…歸藏(guizang.ai)@op7418把几十万人看过的 6.3 Astra 网页做成了 Mac 动态壁纸 - 新增早上、傍晚、夜晚三种场景 - 雨天、雾天、大雪三种天气 - 根据浏览器和本地时间渲染场景 - 跟天气相关的白噪音 优化建模细节，清晰度和效果大幅提升： guizang.ai/isleYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬0🔄0❤️1👀1795⚡ Powered…"
     },
     {
       "id": "fa73a52282e03232d8de16a4ab1951787ba0f47a",
@@ -637,6 +637,28 @@
       "summary": "谷歌也走了这种将 Personal Agent 整合在原有 App 里面的方案。 它的 Gemini Agent 现在对美国已经全量了。 试了一下，谷歌的模型用着还是挺舒服的，尤其是用在 Personal Agent 里面。 但它没有连接器，只能用谷歌自家的东西，这个很烦，完全没办法获取其他上下文。Google Gemini@GeminiAppYour day, tasks, and chats, all in one place. The new Gemini agent is now available for all eligible users,…"
     },
     {
+      "id": "d33b914f1baa3fb97268fb4b7e4e4d55ab5514c5",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Anthropic Research",
+      "region": "global",
+      "title": "Introducing Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in gra…"
+    },
+    {
+      "id": "ba2f88b8e3785965cbda3d4c5c0f095166791327",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Anthropic News",
+      "region": "global",
+      "title": "Introducing Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": "Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to…"
+    },
+    {
       "id": "6ee8b45559e1d042d53eb160a381597f320f19bc",
       "site_id": "featuredrss",
       "site_name": "常看博主精选",
@@ -645,7 +667,7 @@
       "title": "One conversation. Steps ahead of your day 🏃\n\nThe new Gemini agent works across your Google apps to ...",
       "url": "https://x.com/GeminiApp/status/2133306860241571960",
       "published_at": "2026-12-16T21:02:45Z",
-      "summary": "One conversation. Steps ahead of your day 🏃 The new Gemini agent works across your Google apps to flag what matters and take tasks off your plate, all in one chat. Available free of charge for eligible users in the U.S., Canada, Australia, and South Korea. Try it today!💬100🔄76❤️9…"
+      "summary": "One conversation. Steps ahead of your day 🏃 The new Gemini agent works across your Google apps to flag what matters and take tasks off your plate, all in one chat. Available free of charge for eligible users in the U.S., Canada, Australia, and South Korea. Try it today!💬110🔄83❤️1…"
     },
     {
       "id": "ac69d5a171a447c5a3208c3f817f24b3711a89eb",
@@ -689,117 +711,7 @@
       "title": "Your day, tasks, and chats, all in one place.\n\nThe new Gemini agent is now available for all eligibl...",
       "url": "https://x.com/GeminiApp/status/2133298338791645281",
       "published_at": "2026-12-16T20:28:53Z",
-      "summary": "Your day, tasks, and chats, all in one place. The new Gemini agent is now available for all eligible users, free of charge. It gives you a heads-up before things slip, gets things done for you, and keeps up whether you're typing or talking. Here's everything it can do 🧵💬207🔄177❤️…"
-    },
-    {
-      "id": "abc635af0c85654cb4e3fd64e510bae89529c39c",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google AI(@GoogleAI)",
-      "region": "global",
-      "title": "Ready to get started? Here’s how:\n\n— For everyone: Experience the updated Gemini Live on mobile in t...",
-      "url": "https://x.com/GoogleAI/status/2133292195629105283",
-      "published_at": "2026-12-16T20:04:28Z",
-      "summary": "Ready to get started? Here’s how: — For everyone: Experience the updated Gemini Live on mobile in the @GeminiApp, rolling out now — For developers: Try both models in @GoogleAIStudio, build with Gemini Live Duplex 1 via the Live Interactions API, or upgrade your production voice…"
-    },
-    {
-      "id": "52aa0d45352394d5c6c1bac5442e509032933ab5",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google AI(@GoogleAI)",
-      "region": "global",
-      "title": "Gemini Live 1 is our upgraded voice model built for everyday use around the world. Available today i...",
-      "url": "https://x.com/GoogleAI/status/2133292190625350018",
-      "published_at": "2026-12-16T20:04:27Z",
-      "summary": "Gemini Live 1 is our upgraded voice model built for everyday use around the world. Available today in Google AI Studio and the Gemini API, and rolling out to Gemini Live on mobile in the @GeminiApp, it’s designed to make your daily voice chats smoother and more reliable. Here’s w…"
-    },
-    {
-      "id": "b34cc24f49c53d4b6658e00ca1765dc056f6781d",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google AI(@GoogleAI)",
-      "region": "global",
-      "title": "Today, we’re expanding the Gemini Live family with Gemini Live Duplex 1 — our first full-duplex mode...",
-      "url": "https://x.com/GoogleAI/status/2133292186582315093",
-      "published_at": "2026-12-16T20:04:26Z",
-      "summary": "Today, we’re expanding the Gemini Live family with Gemini Live Duplex 1 — our first full-duplex model that can see, listen, and talk all at the same time — and Gemini Live 1, our upgraded voice experience for everyday use and production voice agents. So, how do both models work?…"
-    },
-    {
-      "id": "68bbc7b18e36bb43d024b94ff7709f42ad2815e1",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google Gemini(@GeminiApp)",
-      "region": "global",
-      "title": "Windows folks, this one's for you.\n\nIn the Gemini app for Windows, you can now press Alt+G to pull u...",
-      "url": "https://x.com/GeminiApp/status/2133248076739661946",
-      "published_at": "2026-12-16T17:09:09Z",
-      "summary": "Windows folks, this one's for you. In the Gemini app for Windows, you can now press Alt+G to pull up mini chat over any app, share a window for help in the moment, and connect local folders to organize and edit files right on your PC. More desktop capabilities will keep rolling o…"
-    },
-    {
-      "id": "2faf5882656d2223c1aab2a670c208df8276a151",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google Gemini(@GeminiApp)",
-      "region": "global",
-      "title": "All three updates are free of charge and are rolling out starting today. Download or update the Gemi...",
-      "url": "https://x.com/GeminiApp/status/2133238901934538994",
-      "published_at": "2026-12-16T16:32:42Z",
-      "summary": "All three updates are free of charge and are rolling out starting today. Download or update the Gemini app for Mac at gemini.google/mac For personal accounts (18+): Computer use is available in English in the US, India, Japan, and South Korea. Native app integrations are in Engli…"
-    },
-    {
-      "id": "3b14f3fb7046580f2330c6e3282ff3d2ae9956b4",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google Gemini(@GeminiApp)",
-      "region": "global",
-      "title": "3) Your files now open right beside your chat, ready to refine.\n\nTurn connected folders, notes, CSVs...",
-      "url": "https://x.com/GeminiApp/status/2133238662083305655",
-      "published_at": "2026-12-16T16:31:45Z",
-      "summary": "3) Your files now open right beside your chat, ready to refine. Turn connected folders, notes, CSVs, or PDFs into a polished doc, deck, spreadsheet, or web app in @GoogleWorkspace or formats like .docx, .pptx, and .xlsx. Review each draft in tabs next to your chat, then save it s…"
-    },
-    {
-      "id": "3ba08a4e87c3d38e9b7652c45118274c31a4dd67",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google Gemini(@GeminiApp)",
-      "region": "global",
-      "title": "2) Now you can connect Apple Mail, Notes, Reminders, Calendar, and Messages to Gemini.\n\nStop digging...",
-      "url": "https://x.com/GeminiApp/status/2133238580235661624",
-      "published_at": "2026-12-16T16:31:25Z",
-      "summary": "2) Now you can connect Apple Mail, Notes, Reminders, Calendar, and Messages to Gemini. Stop digging through texts and emails for follow-ups. Pull them straight into Reminders, turn trip notes into Calendar events, and prep for tomorrow's meetings with your Notes. Nothing gets sen…"
-    },
-    {
-      "id": "14ef8127d5dfcda3f41ee16278678c81bf687d21",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google Gemini(@GeminiApp)",
-      "region": "global",
-      "title": "The Gemini app for Mac just got 3 new updates 🧵\n\n1) Computer use is now free of charge. Hand off cl...",
-      "url": "https://x.com/GeminiApp/status/2133238511910396355",
-      "published_at": "2026-12-16T16:31:09Z",
-      "summary": "The Gemini app for Mac just got 3 new updates 🧵 1) Computer use is now free of charge. Hand off clicking, typing, and form-filling across your files, apps, and the web, like prepping resale listings from a folder of photos. It runs in the background, so your screen stays free.💬30…"
-    },
-    {
-      "id": "5913a994dba21e8bb7045f9ee68efd8ac9840598",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google AI(@GoogleAI)",
-      "region": "global",
-      "title": "Today we’re introducing Gemini Titanium — our most advanced dedicated frontier cybersecurity model, ...",
-      "url": "https://x.com/GoogleAI/status/2133231268032651678",
-      "published_at": "2026-12-16T16:02:22Z",
-      "summary": "Today we’re introducing Gemini Titanium — our most advanced dedicated frontier cybersecurity model, built for the hardest dual-use and defensive security tasks. Titanium helps defenders find and fix critical vulnerabilities faster. We’re starting to roll out the model across sele…"
-    },
-    {
-      "id": "248c9a4d7302b69ccdf0707d2402b725d96f7b56",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google AI(@GoogleAI)",
-      "region": "global",
-      "title": "How Titanium is rolling out: \n\n— Via API: Available now to select Fairwind Beacon partners, a new, s...",
-      "url": "https://x.com/GoogleAI/status/2133231270108762545",
-      "published_at": "2026-12-16T16:02:22Z",
-      "summary": "How Titanium is rolling out: — Via API: Available now to select Fairwind Beacon partners, a new, stricter tier within our Fairwind Program with heightened vetting and security standards, reserved for approved critical infrastructure operators, allied governments, and authorized s…"
+      "summary": "Your day, tasks, and chats, all in one place. The new Gemini agent is now available for all eligible users, free of charge. It gives you a heads-up before things slip, gets things done for you, and keeps up whether you're typing or talking. Here's everything it can do 🧵💬225🔄196❤️…"
     }
   ]
 }
