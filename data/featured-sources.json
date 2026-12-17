@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T22:50:54.309728Z",
+  "generated_at": "2026-12-17T02:56:55.366612Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 16,
+  "total_items": 15,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1353,
+      "duration_ms": 967,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 214,
-      "duration_ms": 107,
+      "duration_ms": 92,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 982,
+      "duration_ms": 864,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1470,
+      "duration_ms": 1544,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1273,
+      "duration_ms": 1047,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 881,
+      "duration_ms": 773,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 803,
+      "duration_ms": 486,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 36,
+      "duration_ms": 59,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 2928,
+      "duration_ms": 2729,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 2383,
+      "duration_ms": 1849,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,7 +184,7 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 2,
+      "total_items": 1,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
@@ -201,17 +201,6 @@
           "url": "https://x.com/op7418/status/2133094652500914408",
           "published_at": "2026-12-16T06:59:30Z",
           "summary": "🍐🎼thijs@thijs6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many!Your bro…"
-        },
-        {
-          "id": "073c251451f2686c93f4a241bc90f49ce0a49fde",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "居然有视频模型能将水墨动画做到如此地步！\n\nKling 4.5 + Carbon，提示词 6500 字",
-          "url": "https://x.com/op7418/status/2133027409624740087",
-          "published_at": "2026-12-16T02:32:18Z",
-          "summary": "居然有视频模型能将水墨动画做到如此地步！ Kling 4.5 + Carbon，提示词 6500 字Your browser does not support the video tag.🔗 View on Twitter💬80🔄14❤️303👀38424📊116⚡ Powered by xgo.ing"
         }
       ]
     },
@@ -234,7 +223,7 @@
           "title": "One conversation. Steps ahead of your day 🏃\n\nThe new Gemini agent works across your Google apps to ...",
           "url": "https://x.com/GeminiApp/status/2133306860241571960",
           "published_at": "2026-12-16T21:02:45Z",
-          "summary": "One conversation. Steps ahead of your day 🏃 The new Gemini agent works across your Google apps to flag what matters and take tasks off your plate, all in one chat. Available free of charge for eligible users in the U.S., Canada, Australia, and South Korea. Try it today!💬41🔄29❤️32…"
+          "summary": "One conversation. Steps ahead of your day 🏃 The new Gemini agent works across your Google apps to flag what matters and take tasks off your plate, all in one chat. Available free of charge for eligible users in the U.S., Canada, Australia, and South Korea. Try it today!💬64🔄51❤️56…"
         },
         {
           "id": "ac69d5a171a447c5a3208c3f817f24b3711a89eb",
@@ -259,6 +248,17 @@
           "summary": "@gmail Your standard chats aren't going anywhere. Start a fresh chat anytime to go deep, code, or dive into Notebooks. Over time, Chat and Tasks will come together into one experience, so you can just ask and Gemini will figure out whether to answer or get to work.Your browser do…"
         },
         {
+          "id": "58965517c00338b0674270efdabfb399bcff06fe",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "Keep everything in one ongoing conversation.\n\nAsk what time a museum opens, hand off getting tickets...",
+          "url": "https://x.com/GeminiApp/status/2133298538528624853",
+          "published_at": "2026-12-16T20:29:41Z",
+          "summary": "Keep everything in one ongoing conversation. Ask what time a museum opens, hand off getting tickets, and move on while Gemini handles the legwork, all in the same chat.Your browser does not support the video tag.🔗 View on Twitter💬2🔄8❤️71👀10572📊12⚡ Powered by xgo.ing"
+        },
+        {
           "id": "ca618389d3a039b352c3b01340832e7eb3ad7f57",
           "site_id": "featuredrss",
           "site_name": "常看博主精选",
@@ -267,7 +267,7 @@
           "title": "Your day, tasks, and chats, all in one place.\n\nThe new Gemini agent is now available for all eligibl...",
           "url": "https://x.com/GeminiApp/status/2133298338791645281",
           "published_at": "2026-12-16T20:28:53Z",
-          "summary": "Your day, tasks, and chats, all in one place. The new Gemini agent is now available for all eligible users, free of charge. It gives you a heads-up before things slip, gets things done for you, and keeps up whether you're typing or talking. Here's everything it can do 🧵💬88🔄63❤️10…"
+          "summary": "Your day, tasks, and chats, all in one place. The new Gemini agent is now available for all eligible users, free of charge. It gives you a heads-up before things slip, gets things done for you, and keeps up whether you're typing or talking. Here's everything it can do 🧵💬127🔄106❤️…"
         },
         {
           "id": "abc635af0c85654cb4e3fd64e510bae89529c39c",
@@ -344,7 +344,7 @@
           "title": "The Gemini app for Mac just got 3 new updates 🧵\n\n1) Computer use is now free of charge. Hand off cl...",
           "url": "https://x.com/GeminiApp/status/2133238511910396355",
           "published_at": "2026-12-16T16:31:09Z",
-          "summary": "The Gemini app for Mac just got 3 new updates 🧵 1) Computer use is now free of charge. Hand off clicking, typing, and form-filling across your files, apps, and the web, like prepping resale listings from a folder of photos. It runs in the background, so your screen stays free.💬18…"
+          "summary": "The Gemini app for Mac just got 3 new updates 🧵 1) Computer use is now free of charge. Hand off clicking, typing, and form-filling across your files, apps, and the web, like prepping resale listings from a folder of photos. It runs in the background, so your screen stays free.💬22…"
         },
         {
           "id": "5913a994dba21e8bb7045f9ee68efd8ac9840598",
@@ -367,17 +367,6 @@
           "url": "https://x.com/GoogleAI/status/2133231270108762545",
           "published_at": "2026-12-16T16:02:22Z",
           "summary": "How Titanium is rolling out: — Via API: Available now to select Fairwind Beacon partners, a new, stricter tier within our Fairwind Program with heightened vetting and security standards, reserved for approved critical infrastructure operators, allied governments, and authorized s…"
-        },
-        {
-          "id": "a9f22b38ef79ad2596046f35d16eec0df5b16bff",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Anthropic News",
-          "region": "global",
-          "title": "Advancing the Model Hardware Standard with Arm",
-          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-          "published_at": "2026-12-16T00:00:00Z",
-          "summary": "For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate p…"
         }
       ]
     }
@@ -392,7 +381,7 @@
       "title": "One conversation. Steps ahead of your day 🏃\n\nThe new Gemini agent works across your Google apps to ...",
       "url": "https://x.com/GeminiApp/status/2133306860241571960",
       "published_at": "2026-12-16T21:02:45Z",
-      "summary": "One conversation. Steps ahead of your day 🏃 The new Gemini agent works across your Google apps to flag what matters and take tasks off your plate, all in one chat. Available free of charge for eligible users in the U.S., Canada, Australia, and South Korea. Try it today!💬41🔄29❤️32…"
+      "summary": "One conversation. Steps ahead of your day 🏃 The new Gemini agent works across your Google apps to flag what matters and take tasks off your plate, all in one chat. Available free of charge for eligible users in the U.S., Canada, Australia, and South Korea. Try it today!💬64🔄51❤️56…"
     },
     {
       "id": "ac69d5a171a447c5a3208c3f817f24b3711a89eb",
@@ -417,6 +406,17 @@
       "summary": "@gmail Your standard chats aren't going anywhere. Start a fresh chat anytime to go deep, code, or dive into Notebooks. Over time, Chat and Tasks will come together into one experience, so you can just ask and Gemini will figure out whether to answer or get to work.Your browser do…"
     },
     {
+      "id": "58965517c00338b0674270efdabfb399bcff06fe",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "Keep everything in one ongoing conversation.\n\nAsk what time a museum opens, hand off getting tickets...",
+      "url": "https://x.com/GeminiApp/status/2133298538528624853",
+      "published_at": "2026-12-16T20:29:41Z",
+      "summary": "Keep everything in one ongoing conversation. Ask what time a museum opens, hand off getting tickets, and move on while Gemini handles the legwork, all in the same chat.Your browser does not support the video tag.🔗 View on Twitter💬2🔄8❤️71👀10572📊12⚡ Powered by xgo.ing"
+    },
+    {
       "id": "ca618389d3a039b352c3b01340832e7eb3ad7f57",
       "site_id": "featuredrss",
       "site_name": "常看博主精选",
@@ -425,7 +425,7 @@
       "title": "Your day, tasks, and chats, all in one place.\n\nThe new Gemini agent is now available for all eligibl...",
       "url": "https://x.com/GeminiApp/status/2133298338791645281",
       "published_at": "2026-12-16T20:28:53Z",
-      "summary": "Your day, tasks, and chats, all in one place. The new Gemini agent is now available for all eligible users, free of charge. It gives you a heads-up before things slip, gets things done for you, and keeps up whether you're typing or talking. Here's everything it can do 🧵💬88🔄63❤️10…"
+      "summary": "Your day, tasks, and chats, all in one place. The new Gemini agent is now available for all eligible users, free of charge. It gives you a heads-up before things slip, gets things done for you, and keeps up whether you're typing or talking. Here's everything it can do 🧵💬127🔄106❤️…"
     },
     {
       "id": "abc635af0c85654cb4e3fd64e510bae89529c39c",
@@ -502,7 +502,7 @@
       "title": "The Gemini app for Mac just got 3 new updates 🧵\n\n1) Computer use is now free of charge. Hand off cl...",
       "url": "https://x.com/GeminiApp/status/2133238511910396355",
       "published_at": "2026-12-16T16:31:09Z",
-      "summary": "The Gemini app for Mac just got 3 new updates 🧵 1) Computer use is now free of charge. Hand off clicking, typing, and form-filling across your files, apps, and the web, like prepping resale listings from a folder of photos. It runs in the background, so your screen stays free.💬18…"
+      "summary": "The Gemini app for Mac just got 3 new updates 🧵 1) Computer use is now free of charge. Hand off clicking, typing, and form-filling across your files, apps, and the web, like prepping resale listings from a folder of photos. It runs in the background, so your screen stays free.💬22…"
     },
     {
       "id": "5913a994dba21e8bb7045f9ee68efd8ac9840598",
@@ -536,28 +536,6 @@
       "url": "https://x.com/op7418/status/2133094652500914408",
       "published_at": "2026-12-16T06:59:30Z",
       "summary": "🍐🎼thijs@thijs6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many!Your bro…"
-    },
-    {
-      "id": "073c251451f2686c93f4a241bc90f49ce0a49fde",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "居然有视频模型能将水墨动画做到如此地步！\n\nKling 4.5 + Carbon，提示词 6500 字",
-      "url": "https://x.com/op7418/status/2133027409624740087",
-      "published_at": "2026-12-16T02:32:18Z",
-      "summary": "居然有视频模型能将水墨动画做到如此地步！ Kling 4.5 + Carbon，提示词 6500 字Your browser does not support the video tag.🔗 View on Twitter💬80🔄14❤️303👀38424📊116⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "a9f22b38ef79ad2596046f35d16eec0df5b16bff",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Anthropic News",
-      "region": "global",
-      "title": "Advancing the Model Hardware Standard with Arm",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "published_at": "2026-12-16T00:00:00Z",
-      "summary": "For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate p…"
     }
   ]
 }
