@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T03:33:48.040767Z",
+  "generated_at": "2026-12-18T10:13:50.150600Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 16,
+  "total_items": 8,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 599,
+      "duration_ms": 186,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 215,
-      "duration_ms": 88,
+      "duration_ms": 113,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 536,
+      "duration_ms": 472,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1461,
+      "duration_ms": 1442,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 937,
+      "duration_ms": 799,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 703,
+      "duration_ms": 375,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 870,
+      "duration_ms": 739,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 56,
+      "duration_ms": 24,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 2982,
+      "duration_ms": 2659,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1561,
+      "duration_ms": 1598,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,13 +184,35 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 12,
+      "total_items": 4,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
         "https://imjuya.github.io/juya-ai-daily/rss.xml"
       ],
       "items": [
+        {
+          "id": "42cbba59fac576fedcdc56b8a2b6df37938335bc",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "一个新的 AI 设计软件 ELYX，核心是创建了一种 .elyx 文件格式，主打设计和开发一体化。\n\n整体交互上类似于之前的 https://t.co/og1PhnxeXr，让 AI 直接操作它并在项...",
+          "url": "https://x.com/op7418/status/2133771919849893918",
+          "published_at": "2026-12-18T03:50:43Z",
+          "summary": "一个新的 AI 设计软件 ELYX，核心是创建了一种 .elyx 文件格式，主打设计和开发一体化。 整体交互上类似于之前的 pen.dev，让 AI 直接操作它并在项目里生成设计稿，直接在客户端画板上实时查看。 它自带了四套核心组件： Render 渲染组件：让 AI 查看自己画出来的效果 CLI：让 AI 操作设计工具并编辑设计稿 Skill：主要起说明书的作用 Diagnostics 让 AI 能检查设计错误并自行修复。 平时其实不需要打开 ELYX 软件，打开它多半只是为了编辑和微调，设计与预览主要在 Codex 和 Claude 中完成。 它支持…"
+        },
+        {
+          "id": "3318aadebc0f04fa2beb792fed17a216dac671b5",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "Grok 4.8 下周要来了，大小是 1.7T，也用了 Loop Transformer。\n\n1.8T 的版本老马说会在 4 周以后用 Grok 4.9 的名义发布。\n\n至于 Grok 3.6T （L...",
+          "url": "https://x.com/op7418/status/2133763387825991914",
+          "published_at": "2026-12-18T03:16:49Z",
+          "summary": "Grok 4.8 下周要来了，大小是 1.7T，也用了 Loop Transformer。 1.8T 的版本老马说会在 4 周以后用 Grok 4.9 的名义发布。 至于 Grok 3.6T （Loop Transformer），会从圣诞节开始训练，感觉还早Elon Musk@elonmuskGrok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model. Grok 1.8T, which…"
+        },
         {
           "id": "b1e90858c06ca4bbf5f40bc78ebd7cdd6466849f",
           "site_id": "featuredrss",
@@ -211,117 +233,7 @@
           "title": "统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的\n\n主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面",
           "url": "https://x.com/op7418/status/2133509929223025145",
           "published_at": "2026-12-17T10:29:40Z",
-          "summary": "统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的 主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面歸藏(guizang.ai)@op7418GPT-6.3 Astra 持续模式运行 6 个小时，做的机甲飞行游戏 可以玩玩试试：changfeng-guizang.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬26🔄1❤️27👀7591📊20…"
-        },
-        {
-          "id": "0bb508738e615a82c39070882e592d8a4cf7ab25",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "一个用法是，如果你用的是谷歌授权登录的话，它可以直接不需要你的账号密码就能登录你的别的应用的账号\n\nhttps://t.co/pLDDuURhHP",
-          "url": "https://x.com/op7418/status/2133491053475066133",
-          "published_at": "2026-12-17T09:14:40Z",
-          "summary": "一个用法是，如果你用的是谷歌授权登录的话，它可以直接不需要你的账号密码就能登录你的别的应用的账号 x.com/mweinbach/stat…Max Weinbach@mweinbachGemini Agent is fantastic and it's really powerful because of Sign In with Google being so universally accepted. It can log into your accounts without your passwords with it, and it's just…"
-        },
-        {
-          "id": "81ca2e1eb51800017845216d9fee38ae3fe31a73",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "主要估计是因为 Leo 被封，很多人转发，然后 Anthropic 的人猜出来澄清的\nhttps://t.co/pOyMCyRDg5",
-          "url": "https://x.com/op7418/status/2133485044132151421",
-          "published_at": "2026-12-17T08:50:47Z",
-          "summary": "主要估计是因为 Leo 被封，很多人转发，然后 Anthropic 的人猜出来澄清的 x.com/synthwavedd/st…leo 🐾@synthwaveddAnthropic banned my Claude account yesterday. I'm an Ultra subscriber and have used their products since the days Claude was available only via Slack. No idea why, given they're extremely opaque and…"
-        },
-        {
-          "id": "6f21bb7963ba0c463550975c0679f1a3ace2bc53",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "随着 Anthropic 越来越严格的风控政策，终于开始波及到一些海外用户。\n\n他们昨天专门发了一条推特来解释，让那些被误封的人找他们申诉，包括比较大的推特大 V 也被封了。\n\n我看评论里面被封的海外...",
-          "url": "https://x.com/op7418/status/2133484705920192951",
-          "published_at": "2026-12-17T08:49:26Z",
-          "summary": "随着 Anthropic 越来越严格的风控政策，终于开始波及到一些海外用户。 他们昨天专门发了一条推特来解释，让那些被误封的人找他们申诉，包括比较大的推特大 V 也被封了。 我看评论里面被封的海外用户其实非常多，很多海外用户也在诟病他们封号不退钱这事Lydia Hallie ✨@lydiahallieWanted to share some context on the recent account bans. Some legit accounts got caught in these, which I know is really frustrat…"
-        },
-        {
-          "id": "cfcdf9fd0492e25a98115541ff0e3cf01fbffb11",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "这个页面自定义可以添加，但作为一个 personal agent，我觉得不应该出现这种东西",
-          "url": "https://x.com/op7418/status/2133468747704988118",
-          "published_at": "2026-12-17T07:46:02Z",
-          "summary": "这个页面自定义可以添加，但作为一个 personal agent，我觉得不应该出现这种东西💬1🔄0❤️2👀2923📊1⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "99e0371164a8683d9421ce5986a96b1d9f988322",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "在网页端有关联应用的页面，但在桌面端没有 Agent 的入口，只有 Agent 的信息。\n\n关联应用这里依旧只有谷歌自家的，没有三方的。\n\n神奇的是，在网页端上其实能看到 Agent 的聊天，只不过被...",
-          "url": "https://x.com/op7418/status/2133467018267676802",
-          "published_at": "2026-12-17T07:39:09Z",
-          "summary": "在网页端有关联应用的页面，但在桌面端没有 Agent 的入口，只有 Agent 的信息。 关联应用这里依旧只有谷歌自家的，没有三方的。 神奇的是，在网页端上其实能看到 Agent 的聊天，只不过被归到了一个聊天历史里 要是让用户通过代码、通过第三方 MCP 那种手动添加的话，那也太麻烦了💬2🔄0❤️2👀725📊2⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "8731473baba052cabe9d06fa6de2422dea9514eb",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "我看有人说有连接器，但我没找着",
-          "url": "https://x.com/op7418/status/2133459980510708181",
-          "published_at": "2026-12-17T07:11:11Z",
-          "summary": "我看有人说有连接器，但我没找着💬0🔄0❤️1👀448⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "51144c1a848b2cec18e4865c0c1f4e05cc22164c",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "牛逼！即使没有键盘，在桌子上虚空打字，6.3 Astra 也可以还原他打的字",
-          "url": "https://x.com/op7418/status/2133437563050541433",
-          "published_at": "2026-12-17T05:42:07Z",
-          "summary": "牛逼！即使没有键盘，在桌子上虚空打字，6.3 Astra 也可以还原他打的字Aaron Ng@localghostAstra 6.3 knows what I want to type even without a keyboard. Even if I hit the wrong keys and my fingers are in the wrong place. Will we see some new computer input methods soon?Your browser does not support the video tag.🔗…"
-        },
-        {
-          "id": "89bca00a0d60de0394651d40b9f40ad24f44390a",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "做成动态壁纸了：https://t.co/Uk6zjooRJp",
-          "url": "https://x.com/op7418/status/2133432395248636322",
-          "published_at": "2026-12-17T05:21:34Z",
-          "summary": "做成动态壁纸了：x.com/op7418/status/…歸藏(guizang.ai)@op7418把几十万人看过的 6.3 Astra 网页做成了 Mac 动态壁纸 - 新增早上、傍晚、夜晚三种场景 - 雨天、雾天、大雪三种天气 - 根据浏览器和本地时间渲染场景 - 跟天气相关的白噪音 优化建模细节，清晰度和效果大幅提升： guizang.ai/isleYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬0🔄0❤️1👀1854⚡ Powered…"
-        },
-        {
-          "id": "fa73a52282e03232d8de16a4ab1951787ba0f47a",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "把几十万人看过的 6.3 Astra 网页做成了 Mac 动态壁纸\n\n- 新增早上、傍晚、夜晚三种场景\n- 雨天、雾天、大雪三种天气\n- 根据浏览器和本地时间渲染场景\n- 跟天气相关的白噪音\n\n优化建...",
-          "url": "https://x.com/op7418/status/2133430276089110748",
-          "published_at": "2026-12-17T05:13:09Z",
-          "summary": "把几十万人看过的 6.3 Astra 网页做成了 Mac 动态壁纸 - 新增早上、傍晚、夜晚三种场景 - 雨天、雾天、大雪三种天气 - 根据浏览器和本地时间渲染场景 - 跟天气相关的白噪音 优化建模细节，清晰度和效果大幅提升： guizang.ai/isleYour browser does not support the video tag.🔗 View on Twitter歸藏(guizang.ai)@op7418GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景 每个元素都可以交互，已震惊瘫坐 guizang-isle.op7418.…"
-        },
-        {
-          "id": "ac62168aa4e01913d119b433277c52caabc9e092",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "它自带的云端虚拟机配置",
-          "url": "https://x.com/op7418/status/2133409107864703303",
-          "published_at": "2026-12-17T03:49:02Z",
-          "summary": "它自带的云端虚拟机配置💬5🔄0❤️5👀2841📊5⚡ Powered by xgo.ing"
+          "summary": "统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的 主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面歸藏(guizang.ai)@op7418GPT-6.3 Astra 持续模式运行 6 个小时，做的机甲飞行游戏 可以玩玩试试：changfeng-guizang.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬26🔄3❤️30👀9480📊20…"
         }
       ]
     },
@@ -377,12 +289,34 @@
           "title": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped ...",
           "url": "https://x.com/GeminiApp/status/2133623342573949182",
           "published_at": "2026-12-17T18:00:20Z",
-          "summary": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped us stay on top of things 👇💬78🔄46❤️1541👀123041📊238⚡ Powered by xgo.ing"
+          "summary": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped us stay on top of things 👇💬117🔄60❤️2015👀166407📊322⚡ Powered by xgo.ing"
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "42cbba59fac576fedcdc56b8a2b6df37938335bc",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "一个新的 AI 设计软件 ELYX，核心是创建了一种 .elyx 文件格式，主打设计和开发一体化。\n\n整体交互上类似于之前的 https://t.co/og1PhnxeXr，让 AI 直接操作它并在项...",
+      "url": "https://x.com/op7418/status/2133771919849893918",
+      "published_at": "2026-12-18T03:50:43Z",
+      "summary": "一个新的 AI 设计软件 ELYX，核心是创建了一种 .elyx 文件格式，主打设计和开发一体化。 整体交互上类似于之前的 pen.dev，让 AI 直接操作它并在项目里生成设计稿，直接在客户端画板上实时查看。 它自带了四套核心组件： Render 渲染组件：让 AI 查看自己画出来的效果 CLI：让 AI 操作设计工具并编辑设计稿 Skill：主要起说明书的作用 Diagnostics 让 AI 能检查设计错误并自行修复。 平时其实不需要打开 ELYX 软件，打开它多半只是为了编辑和微调，设计与预览主要在 Codex 和 Claude 中完成。 它支持…"
+    },
+    {
+      "id": "3318aadebc0f04fa2beb792fed17a216dac671b5",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "Grok 4.8 下周要来了，大小是 1.7T，也用了 Loop Transformer。\n\n1.8T 的版本老马说会在 4 周以后用 Grok 4.9 的名义发布。\n\n至于 Grok 3.6T （L...",
+      "url": "https://x.com/op7418/status/2133763387825991914",
+      "published_at": "2026-12-18T03:16:49Z",
+      "summary": "Grok 4.8 下周要来了，大小是 1.7T，也用了 Loop Transformer。 1.8T 的版本老马说会在 4 周以后用 Grok 4.9 的名义发布。 至于 Grok 3.6T （Loop Transformer），会从圣诞节开始训练，感觉还早Elon Musk@elonmuskGrok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model. Grok 1.8T, which…"
+    },
     {
       "id": "d066d63ed6f3577715435c4bf00648bc58e289e7",
       "site_id": "featuredrss",
@@ -425,7 +359,7 @@
       "title": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped ...",
       "url": "https://x.com/GeminiApp/status/2133623342573949182",
       "published_at": "2026-12-17T18:00:20Z",
-      "summary": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped us stay on top of things 👇💬78🔄46❤️1541👀123041📊238⚡ Powered by xgo.ing"
+      "summary": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped us stay on top of things 👇💬117🔄60❤️2015👀166407📊322⚡ Powered by xgo.ing"
     },
     {
       "id": "b1e90858c06ca4bbf5f40bc78ebd7cdd6466849f",
@@ -447,117 +381,7 @@
       "title": "统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的\n\n主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面",
       "url": "https://x.com/op7418/status/2133509929223025145",
       "published_at": "2026-12-17T10:29:40Z",
-      "summary": "统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的 主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面歸藏(guizang.ai)@op7418GPT-6.3 Astra 持续模式运行 6 个小时，做的机甲飞行游戏 可以玩玩试试：changfeng-guizang.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬26🔄1❤️27👀7591📊20…"
-    },
-    {
-      "id": "0bb508738e615a82c39070882e592d8a4cf7ab25",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "一个用法是，如果你用的是谷歌授权登录的话，它可以直接不需要你的账号密码就能登录你的别的应用的账号\n\nhttps://t.co/pLDDuURhHP",
-      "url": "https://x.com/op7418/status/2133491053475066133",
-      "published_at": "2026-12-17T09:14:40Z",
-      "summary": "一个用法是，如果你用的是谷歌授权登录的话，它可以直接不需要你的账号密码就能登录你的别的应用的账号 x.com/mweinbach/stat…Max Weinbach@mweinbachGemini Agent is fantastic and it's really powerful because of Sign In with Google being so universally accepted. It can log into your accounts without your passwords with it, and it's just…"
-    },
-    {
-      "id": "81ca2e1eb51800017845216d9fee38ae3fe31a73",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "主要估计是因为 Leo 被封，很多人转发，然后 Anthropic 的人猜出来澄清的\nhttps://t.co/pOyMCyRDg5",
-      "url": "https://x.com/op7418/status/2133485044132151421",
-      "published_at": "2026-12-17T08:50:47Z",
-      "summary": "主要估计是因为 Leo 被封，很多人转发，然后 Anthropic 的人猜出来澄清的 x.com/synthwavedd/st…leo 🐾@synthwaveddAnthropic banned my Claude account yesterday. I'm an Ultra subscriber and have used their products since the days Claude was available only via Slack. No idea why, given they're extremely opaque and…"
-    },
-    {
-      "id": "6f21bb7963ba0c463550975c0679f1a3ace2bc53",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "随着 Anthropic 越来越严格的风控政策，终于开始波及到一些海外用户。\n\n他们昨天专门发了一条推特来解释，让那些被误封的人找他们申诉，包括比较大的推特大 V 也被封了。\n\n我看评论里面被封的海外...",
-      "url": "https://x.com/op7418/status/2133484705920192951",
-      "published_at": "2026-12-17T08:49:26Z",
-      "summary": "随着 Anthropic 越来越严格的风控政策，终于开始波及到一些海外用户。 他们昨天专门发了一条推特来解释，让那些被误封的人找他们申诉，包括比较大的推特大 V 也被封了。 我看评论里面被封的海外用户其实非常多，很多海外用户也在诟病他们封号不退钱这事Lydia Hallie ✨@lydiahallieWanted to share some context on the recent account bans. Some legit accounts got caught in these, which I know is really frustrat…"
-    },
-    {
-      "id": "cfcdf9fd0492e25a98115541ff0e3cf01fbffb11",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "这个页面自定义可以添加，但作为一个 personal agent，我觉得不应该出现这种东西",
-      "url": "https://x.com/op7418/status/2133468747704988118",
-      "published_at": "2026-12-17T07:46:02Z",
-      "summary": "这个页面自定义可以添加，但作为一个 personal agent，我觉得不应该出现这种东西💬1🔄0❤️2👀2923📊1⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "99e0371164a8683d9421ce5986a96b1d9f988322",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "在网页端有关联应用的页面，但在桌面端没有 Agent 的入口，只有 Agent 的信息。\n\n关联应用这里依旧只有谷歌自家的，没有三方的。\n\n神奇的是，在网页端上其实能看到 Agent 的聊天，只不过被...",
-      "url": "https://x.com/op7418/status/2133467018267676802",
-      "published_at": "2026-12-17T07:39:09Z",
-      "summary": "在网页端有关联应用的页面，但在桌面端没有 Agent 的入口，只有 Agent 的信息。 关联应用这里依旧只有谷歌自家的，没有三方的。 神奇的是，在网页端上其实能看到 Agent 的聊天，只不过被归到了一个聊天历史里 要是让用户通过代码、通过第三方 MCP 那种手动添加的话，那也太麻烦了💬2🔄0❤️2👀725📊2⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "8731473baba052cabe9d06fa6de2422dea9514eb",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "我看有人说有连接器，但我没找着",
-      "url": "https://x.com/op7418/status/2133459980510708181",
-      "published_at": "2026-12-17T07:11:11Z",
-      "summary": "我看有人说有连接器，但我没找着💬0🔄0❤️1👀448⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "51144c1a848b2cec18e4865c0c1f4e05cc22164c",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "牛逼！即使没有键盘，在桌子上虚空打字，6.3 Astra 也可以还原他打的字",
-      "url": "https://x.com/op7418/status/2133437563050541433",
-      "published_at": "2026-12-17T05:42:07Z",
-      "summary": "牛逼！即使没有键盘，在桌子上虚空打字，6.3 Astra 也可以还原他打的字Aaron Ng@localghostAstra 6.3 knows what I want to type even without a keyboard. Even if I hit the wrong keys and my fingers are in the wrong place. Will we see some new computer input methods soon?Your browser does not support the video tag.🔗…"
-    },
-    {
-      "id": "89bca00a0d60de0394651d40b9f40ad24f44390a",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "做成动态壁纸了：https://t.co/Uk6zjooRJp",
-      "url": "https://x.com/op7418/status/2133432395248636322",
-      "published_at": "2026-12-17T05:21:34Z",
-      "summary": "做成动态壁纸了：x.com/op7418/status/…歸藏(guizang.ai)@op7418把几十万人看过的 6.3 Astra 网页做成了 Mac 动态壁纸 - 新增早上、傍晚、夜晚三种场景 - 雨天、雾天、大雪三种天气 - 根据浏览器和本地时间渲染场景 - 跟天气相关的白噪音 优化建模细节，清晰度和效果大幅提升： guizang.ai/isleYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬0🔄0❤️1👀1854⚡ Powered…"
-    },
-    {
-      "id": "fa73a52282e03232d8de16a4ab1951787ba0f47a",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "把几十万人看过的 6.3 Astra 网页做成了 Mac 动态壁纸\n\n- 新增早上、傍晚、夜晚三种场景\n- 雨天、雾天、大雪三种天气\n- 根据浏览器和本地时间渲染场景\n- 跟天气相关的白噪音\n\n优化建...",
-      "url": "https://x.com/op7418/status/2133430276089110748",
-      "published_at": "2026-12-17T05:13:09Z",
-      "summary": "把几十万人看过的 6.3 Astra 网页做成了 Mac 动态壁纸 - 新增早上、傍晚、夜晚三种场景 - 雨天、雾天、大雪三种天气 - 根据浏览器和本地时间渲染场景 - 跟天气相关的白噪音 优化建模细节，清晰度和效果大幅提升： guizang.ai/isleYour browser does not support the video tag.🔗 View on Twitter歸藏(guizang.ai)@op7418GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景 每个元素都可以交互，已震惊瘫坐 guizang-isle.op7418.…"
-    },
-    {
-      "id": "ac62168aa4e01913d119b433277c52caabc9e092",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "它自带的云端虚拟机配置",
-      "url": "https://x.com/op7418/status/2133409107864703303",
-      "published_at": "2026-12-17T03:49:02Z",
-      "summary": "它自带的云端虚拟机配置💬5🔄0❤️5👀2841📊5⚡ Powered by xgo.ing"
+      "summary": "统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的 主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面歸藏(guizang.ai)@op7418GPT-6.3 Astra 持续模式运行 6 个小时，做的机甲飞行游戏 可以玩玩试试：changfeng-guizang.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬26🔄3❤️30👀9480📊20…"
     }
   ]
 }
