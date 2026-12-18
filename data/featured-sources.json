@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:13:50.150600Z",
+  "generated_at": "2026-12-18T16:24:26.325029Z",
   "enabled": true,
   "window_hours": 24,
   "total_items": 8,
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 186,
+      "duration_ms": 311,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 215,
-      "duration_ms": 113,
+      "duration_ms": 142,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 472,
+      "duration_ms": 882,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1442,
+      "duration_ms": 1605,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 799,
+      "duration_ms": 1120,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 375,
+      "duration_ms": 1081,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 739,
+      "duration_ms": 934,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 24,
+      "duration_ms": 68,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 2659,
+      "duration_ms": 3039,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1598,
+      "duration_ms": 2186,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -191,6 +191,17 @@
         "https://imjuya.github.io/juya-ai-daily/rss.xml"
       ],
       "items": [
+        {
+          "id": "acd155896881cc81166b0f0946f987cef917fbfd",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "牛逼，太需要一个这样的 web 游戏平台了。\n\n其实有非常多 AI 做的好的网页游戏，但是散落在各个地方。\n\n我觉得如果能够用一些虚拟的方式，让大家的素材复用，并把大家的世界连起来就更好了\n\n我把自己...",
+          "url": "https://x.com/op7418/status/2133915728751583584",
+          "published_at": "2026-12-18T13:22:10Z",
+          "summary": "牛逼，太需要一个这样的 web 游戏平台了。 其实有非常多 AI 做的好的网页游戏，但是散落在各个地方。 我觉得如果能够用一些虚拟的方式，让大家的素材复用，并把大家的世界连起来就更好了 我把自己做的提交上去试试Dash@DashHuang向大家介绍我们新做的小玩具——TapTap Play。 完全由 AI 创作，不到一周的时间，就做完了整个平台和首批几百款游戏。 像刷视频一样刷游戏。你看到的每一帧画面都是实时运行的，看到手痒了，随时可以接手开玩。不用下载，甚至连 Loading 都没有。 所有推荐的游戏都没有广告，没有内购。让玩游戏这件事回归纯粹。 手机…"
+        },
         {
           "id": "42cbba59fac576fedcdc56b8a2b6df37938335bc",
           "site_id": "featuredrss",
@@ -223,17 +234,6 @@
           "url": "https://x.com/op7418/status/2133605827869397421",
           "published_at": "2026-12-17T16:50:44Z",
           "summary": "Raycast 也出了一个 Agent 应用，漂亮倒是挺漂亮的，该有的东西也都有 但没有什么特别独特的地方，能连接 Raycast 本身算一个 可以使用 ChatGPT 和 Claude 的额度（如果你买了订阅的话），可以进行一些 Agent 的编排，然后支持手机远程控制。 其他的就没什么了，就是一些该有的常规支持，看起来没有什么非用不可的理由Raycast@raycastIntroducing Raycast Agents A new app, for a new era. Download today for free 👉raycast.com/ag…"
-        },
-        {
-          "id": "bfffb35264ae87a4f7f02d9b80754d0a12b8e2c7",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的\n\n主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面",
-          "url": "https://x.com/op7418/status/2133509929223025145",
-          "published_at": "2026-12-17T10:29:40Z",
-          "summary": "统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的 主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面歸藏(guizang.ai)@op7418GPT-6.3 Astra 持续模式运行 6 个小时，做的机甲飞行游戏 可以玩玩试试：changfeng-guizang.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬26🔄3❤️30👀9480📊20…"
         }
       ]
     },
@@ -289,12 +289,23 @@
           "title": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped ...",
           "url": "https://x.com/GeminiApp/status/2133623342573949182",
           "published_at": "2026-12-17T18:00:20Z",
-          "summary": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped us stay on top of things 👇💬117🔄60❤️2015👀166407📊322⚡ Powered by xgo.ing"
+          "summary": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped us stay on top of things 👇💬136🔄75❤️2402👀207741📊382⚡ Powered by xgo.ing"
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "acd155896881cc81166b0f0946f987cef917fbfd",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "牛逼，太需要一个这样的 web 游戏平台了。\n\n其实有非常多 AI 做的好的网页游戏，但是散落在各个地方。\n\n我觉得如果能够用一些虚拟的方式，让大家的素材复用，并把大家的世界连起来就更好了\n\n我把自己...",
+      "url": "https://x.com/op7418/status/2133915728751583584",
+      "published_at": "2026-12-18T13:22:10Z",
+      "summary": "牛逼，太需要一个这样的 web 游戏平台了。 其实有非常多 AI 做的好的网页游戏，但是散落在各个地方。 我觉得如果能够用一些虚拟的方式，让大家的素材复用，并把大家的世界连起来就更好了 我把自己做的提交上去试试Dash@DashHuang向大家介绍我们新做的小玩具——TapTap Play。 完全由 AI 创作，不到一周的时间，就做完了整个平台和首批几百款游戏。 像刷视频一样刷游戏。你看到的每一帧画面都是实时运行的，看到手痒了，随时可以接手开玩。不用下载，甚至连 Loading 都没有。 所有推荐的游戏都没有广告，没有内购。让玩游戏这件事回归纯粹。 手机…"
+    },
     {
       "id": "42cbba59fac576fedcdc56b8a2b6df37938335bc",
       "site_id": "featuredrss",
@@ -359,7 +370,7 @@
       "title": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped ...",
       "url": "https://x.com/GeminiApp/status/2133623342573949182",
       "published_at": "2026-12-17T18:00:20Z",
-      "summary": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped us stay on top of things 👇💬117🔄60❤️2015👀166407📊322⚡ Powered by xgo.ing"
+      "summary": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped us stay on top of things 👇💬136🔄75❤️2402👀207741📊382⚡ Powered by xgo.ing"
     },
     {
       "id": "b1e90858c06ca4bbf5f40bc78ebd7cdd6466849f",
@@ -371,17 +382,6 @@
       "url": "https://x.com/op7418/status/2133605827869397421",
       "published_at": "2026-12-17T16:50:44Z",
       "summary": "Raycast 也出了一个 Agent 应用，漂亮倒是挺漂亮的，该有的东西也都有 但没有什么特别独特的地方，能连接 Raycast 本身算一个 可以使用 ChatGPT 和 Claude 的额度（如果你买了订阅的话），可以进行一些 Agent 的编排，然后支持手机远程控制。 其他的就没什么了，就是一些该有的常规支持，看起来没有什么非用不可的理由Raycast@raycastIntroducing Raycast Agents A new app, for a new era. Download today for free 👉raycast.com/ag…"
-    },
-    {
-      "id": "bfffb35264ae87a4f7f02d9b80754d0a12b8e2c7",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的\n\n主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面",
-      "url": "https://x.com/op7418/status/2133509929223025145",
-      "published_at": "2026-12-17T10:29:40Z",
-      "summary": "统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的 主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面歸藏(guizang.ai)@op7418GPT-6.3 Astra 持续模式运行 6 个小时，做的机甲飞行游戏 可以玩玩试试：changfeng-guizang.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter🔗 View Quoted Tweet💬26🔄3❤️30👀9480📊20…"
     }
   ]
 }
