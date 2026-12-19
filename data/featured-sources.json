@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:01:24.831732Z",
+  "generated_at": "2026-12-19T05:32:19.452503Z",
   "enabled": true,
   "window_hours": 24,
   "total_items": 18,
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 191,
+      "duration_ms": 217,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 216,
-      "duration_ms": 75,
+      "duration_ms": 118,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1278,
+      "duration_ms": 1503,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1519,
+      "duration_ms": 1534,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1470,
+      "duration_ms": 1306,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 494,
+      "duration_ms": 944,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1342,
+      "duration_ms": 1454,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 22,
+      "duration_ms": 15,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 2839,
+      "duration_ms": 2509,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1423,
+      "duration_ms": 2160,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,13 +184,24 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 7,
+      "total_items": 5,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
         "https://imjuya.github.io/juya-ai-daily/rss.xml"
       ],
       "items": [
+        {
+          "id": "15953f1393fdc8b22077567b65a5866bcfea5baf",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "OpenAI 的 Skydive 上线了 Windows\n\n而且这次 Plus 用户和 Business 基础版的用户每周可以免费体验 Skydive 一个小时。\n\n活动会持续到 1 月 2 号，一直...",
+          "url": "https://x.com/op7418/status/2134150614682923480",
+          "published_at": "2026-12-19T04:55:31Z",
+          "summary": "OpenAI 的 Skydive 上线了 Windows 而且这次 Plus 用户和 Business 基础版的用户每周可以免费体验 Skydive 一个小时。 活动会持续到 1 月 2 号，一直担心额度消耗没有体验的朋友可以试试Your browser does not support the video tag.🔗 View on Twitter💬1🔄0❤️1👀458📊1⚡ Powered by xgo.ing"
+        },
         {
           "id": "40be5247f4daf59a91a0b5a9956713b30dfea368",
           "site_id": "featuredrss",
@@ -211,7 +222,7 @@
           "title": "感觉是替代 Hydrogen 的",
           "url": "https://x.com/op7418/status/2133966032402612426",
           "published_at": "2026-12-18T16:42:03Z",
-          "summary": "感觉是替代 Hydrogen 的💬2🔄0❤️2👀1314📊2⚡ Powered by xgo.ing"
+          "summary": "感觉是替代 Hydrogen 的💬2🔄0❤️3👀1739📊2⚡ Powered by xgo.ing"
         },
         {
           "id": "8aa002ba8622db38701231613fb982c8bca764c3",
@@ -222,7 +233,7 @@
           "title": "谷歌发布了新的模型 Gemini Helium  \n\n主要对标的是 GPT 的 terra 和 Claude sonnet\n\n是一个小模型，主打速度和效率",
           "url": "https://x.com/op7418/status/2133964516430151778",
           "published_at": "2026-12-18T16:36:02Z",
-          "summary": "谷歌发布了新的模型 Gemini Helium 主要对标的是 GPT 的 terra 和 Claude sonnet 是一个小模型，主打速度和效率Google DeepMind@GoogleDeepMindWe’re dropping Gemini Helium. Built for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows.🔗 View Quoted Tweet💬16🔄1❤️27👀6…"
+          "summary": "谷歌发布了新的模型 Gemini Helium 主要对标的是 GPT 的 terra 和 Claude sonnet 是一个小模型，主打速度和效率Google DeepMind@GoogleDeepMindWe’re dropping Gemini Helium. Built for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows.🔗 View Quoted Tweet💬23🔄1❤️34👀8…"
         },
         {
           "id": "acd155896881cc81166b0f0946f987cef917fbfd",
@@ -234,45 +245,12 @@
           "url": "https://x.com/op7418/status/2133915728751583584",
           "published_at": "2026-12-18T13:22:10Z",
           "summary": "牛逼，太需要一个这样的 web 游戏平台了。 其实有非常多 AI 做的好的网页游戏，但是散落在各个地方。 我觉得如果能够用一些虚拟的方式，让大家的素材复用，并把大家的世界连起来就更好了 我把自己做的提交上去试试Dash@DashHuang向大家介绍我们新做的小玩具——TapTap Play。 完全由 AI 创作，不到一周的时间，就做完了整个平台和首批几百款游戏。 像刷视频一样刷游戏。你看到的每一帧画面都是实时运行的，看到手痒了，随时可以接手开玩。不用下载，甚至连 Loading 都没有。 所有推荐的游戏都没有广告，没有内购。让玩游戏这件事回归纯粹。 手机…"
-        },
-        {
-          "id": "42cbba59fac576fedcdc56b8a2b6df37938335bc",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "一个新的 AI 设计软件 ELYX，核心是创建了一种 .elyx 文件格式，主打设计和开发一体化。\n\n整体交互上类似于之前的 https://t.co/og1PhnxeXr，让 AI 直接操作它并在项...",
-          "url": "https://x.com/op7418/status/2133771919849893918",
-          "published_at": "2026-12-18T03:50:43Z",
-          "summary": "一个新的 AI 设计软件 ELYX，核心是创建了一种 .elyx 文件格式，主打设计和开发一体化。 整体交互上类似于之前的 pen.dev，让 AI 直接操作它并在项目里生成设计稿，直接在客户端画板上实时查看。 它自带了四套核心组件： Render 渲染组件：让 AI 查看自己画出来的效果 CLI：让 AI 操作设计工具并编辑设计稿 Skill：主要起说明书的作用 Diagnostics 让 AI 能检查设计错误并自行修复。 平时其实不需要打开 ELYX 软件，打开它多半只是为了编辑和微调，设计与预览主要在 Codex 和 Claude 中完成。 它支持…"
-        },
-        {
-          "id": "3318aadebc0f04fa2beb792fed17a216dac671b5",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "Grok 4.8 下周要来了，大小是 1.7T，也用了 Loop Transformer。\n\n1.8T 的版本老马说会在 4 周以后用 Grok 4.9 的名义发布。\n\n至于 Grok 3.6T （L...",
-          "url": "https://x.com/op7418/status/2133763387825991914",
-          "published_at": "2026-12-18T03:16:49Z",
-          "summary": "Grok 4.8 下周要来了，大小是 1.7T，也用了 Loop Transformer。 1.8T 的版本老马说会在 4 周以后用 Grok 4.9 的名义发布。 至于 Grok 3.6T （Loop Transformer），会从圣诞节开始训练，感觉还早Elon Musk@elonmuskGrok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model. Grok 1.8T, which…"
-        },
-        {
-          "id": "2156be65a520ae19dbb07466aa20efb14161d0a3",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "数字生命卡兹克",
-          "region": "domestic",
-          "title": "毫无保留地分享一下，我用GPT-6.3 Astra复原圆明园的完整工作流。",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689628&idx=1&sn=45cbe05a34a691956bdbeb6e4b18a6bc",
-          "published_at": "2026-12-18T00:03:00Z",
-          "summary": "创造一个世界"
         }
       ]
     },
     "global": {
       "label": "国外精选",
-      "total_items": 11,
+      "total_items": 13,
       "feed_total": 7,
       "ok_feeds": 5,
       "failed_feeds": [
@@ -280,6 +258,28 @@
         "rsshub://bilibili/user/video/385670211"
       ],
       "items": [
+        {
+          "id": "cb1b8508f1a414ed47d15cd0c401b025053dcaef",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "Gemini Helium is rolling out globally to users on web, mobile, and desktop via Auto model selection,...",
+          "url": "https://x.com/GeminiApp/status/2134104112803488137",
+          "published_at": "2026-12-19T01:50:44Z",
+          "summary": "Gemini Helium is rolling out globally to users on web, mobile, and desktop via Auto model selection, and for Google AI Plus, Pro, and Ultra subscribers in the model menu. Try Helium on your next chat or task in Gemini: gemini.google.com💬6🔄2❤️46👀11407📊11⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "58e9777581a9e8b7b114d56073aafda16c1906d4",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "Your cat runs the house. Gemini runs the paperwork 🐈\n\nStart a task with Gemini Helium to pull vet r...",
+          "url": "https://x.com/GeminiApp/status/2134103938714804496",
+          "published_at": "2026-12-19T01:50:03Z",
+          "summary": "Your cat runs the house. Gemini runs the paperwork 🐈 Start a task with Gemini Helium to pull vet records from your inbox, compare pet insurance plans, and, with your permission, fill in the enrollment details in your browser before handing it back to you to finish.💬27🔄18❤️246👀267…"
+        },
         {
           "id": "e02ac9a9799e8d10a7686813226ab892863dbc38",
           "site_id": "featuredrss",
@@ -322,7 +322,7 @@
           "title": "Gemini Helium is rolling out globally to users today on web, mobile and desktop, available via Auto ...",
           "url": "https://x.com/GeminiApp/status/2133964843481006161",
           "published_at": "2026-12-18T16:37:20Z",
-          "summary": "Gemini Helium is rolling out globally to users today on web, mobile and desktop, available via Auto model selection and for Google AI Plus, Pro, and Ultra subscribers in the model menu. Learn more about Gemini Helium in our blog: goo.gle/GeminiHelium💬4🔄7❤️149👀15869📊20⚡ Powered by…"
+          "summary": "Gemini Helium is rolling out globally to users today on web, mobile and desktop, available via Auto model selection and for Google AI Plus, Pro, and Ultra subscribers in the model menu. Learn more about Gemini Helium in our blog: goo.gle/GeminiHelium💬4🔄7❤️163👀18338📊22⚡ Powered by…"
         },
         {
           "id": "709d4552cfc73d5e88c75fa3c22dc826eb64476b",
@@ -366,7 +366,7 @@
           "title": "Everyday help just got a lift. 🎈 Gemini Helium, our newest model, is rolling out globally to users ...",
           "url": "https://x.com/GeminiApp/status/2133964488571547738",
           "published_at": "2026-12-18T16:35:55Z",
-          "summary": "Everyday help just got a lift. 🎈 Gemini Helium, our newest model, is rolling out globally to users today with faster, better-grounded replies, more reliable help with multi-step tasks, and stronger reasoning. Here’s what’s new ↓💬163🔄249❤️2697👀151088📊477⚡ Powered by xgo.ing"
+          "summary": "Everyday help just got a lift. 🎈 Gemini Helium, our newest model, is rolling out globally to users today with faster, better-grounded replies, more reliable help with multi-step tasks, and stronger reasoning. Here’s what’s new ↓💬169🔄278❤️3051👀430381📊529⚡ Powered by xgo.ing"
         },
         {
           "id": "69d8ce37127e41ffca6742f70fc2d6b82a8640e9",
@@ -405,6 +405,39 @@
     }
   },
   "items": [
+    {
+      "id": "15953f1393fdc8b22077567b65a5866bcfea5baf",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "OpenAI 的 Skydive 上线了 Windows\n\n而且这次 Plus 用户和 Business 基础版的用户每周可以免费体验 Skydive 一个小时。\n\n活动会持续到 1 月 2 号，一直...",
+      "url": "https://x.com/op7418/status/2134150614682923480",
+      "published_at": "2026-12-19T04:55:31Z",
+      "summary": "OpenAI 的 Skydive 上线了 Windows 而且这次 Plus 用户和 Business 基础版的用户每周可以免费体验 Skydive 一个小时。 活动会持续到 1 月 2 号，一直担心额度消耗没有体验的朋友可以试试Your browser does not support the video tag.🔗 View on Twitter💬1🔄0❤️1👀458📊1⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "cb1b8508f1a414ed47d15cd0c401b025053dcaef",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "Gemini Helium is rolling out globally to users on web, mobile, and desktop via Auto model selection,...",
+      "url": "https://x.com/GeminiApp/status/2134104112803488137",
+      "published_at": "2026-12-19T01:50:44Z",
+      "summary": "Gemini Helium is rolling out globally to users on web, mobile, and desktop via Auto model selection, and for Google AI Plus, Pro, and Ultra subscribers in the model menu. Try Helium on your next chat or task in Gemini: gemini.google.com💬6🔄2❤️46👀11407📊11⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "58e9777581a9e8b7b114d56073aafda16c1906d4",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "Your cat runs the house. Gemini runs the paperwork 🐈\n\nStart a task with Gemini Helium to pull vet r...",
+      "url": "https://x.com/GeminiApp/status/2134103938714804496",
+      "published_at": "2026-12-19T01:50:03Z",
+      "summary": "Your cat runs the house. Gemini runs the paperwork 🐈 Start a task with Gemini Helium to pull vet records from your inbox, compare pet insurance plans, and, with your permission, fill in the enrollment details in your browser before handing it back to you to finish.💬27🔄18❤️246👀267…"
+    },
     {
       "id": "e02ac9a9799e8d10a7686813226ab892863dbc38",
       "site_id": "featuredrss",
@@ -458,7 +491,7 @@
       "title": "感觉是替代 Hydrogen 的",
       "url": "https://x.com/op7418/status/2133966032402612426",
       "published_at": "2026-12-18T16:42:03Z",
-      "summary": "感觉是替代 Hydrogen 的💬2🔄0❤️2👀1314📊2⚡ Powered by xgo.ing"
+      "summary": "感觉是替代 Hydrogen 的💬2🔄0❤️3👀1739📊2⚡ Powered by xgo.ing"
     },
     {
       "id": "8504aca40b2b2f13ccb3f447fc3c1e2715eeb3eb",
@@ -469,7 +502,7 @@
       "title": "Gemini Helium is rolling out globally to users today on web, mobile and desktop, available via Auto ...",
       "url": "https://x.com/GeminiApp/status/2133964843481006161",
       "published_at": "2026-12-18T16:37:20Z",
-      "summary": "Gemini Helium is rolling out globally to users today on web, mobile and desktop, available via Auto model selection and for Google AI Plus, Pro, and Ultra subscribers in the model menu. Learn more about Gemini Helium in our blog: goo.gle/GeminiHelium💬4🔄7❤️149👀15869📊20⚡ Powered by…"
+      "summary": "Gemini Helium is rolling out globally to users today on web, mobile and desktop, available via Auto model selection and for Google AI Plus, Pro, and Ultra subscribers in the model menu. Learn more about Gemini Helium in our blog: goo.gle/GeminiHelium💬4🔄7❤️163👀18338📊22⚡ Powered by…"
     },
     {
       "id": "709d4552cfc73d5e88c75fa3c22dc826eb64476b",
@@ -513,7 +546,7 @@
       "title": "谷歌发布了新的模型 Gemini Helium  \n\n主要对标的是 GPT 的 terra 和 Claude sonnet\n\n是一个小模型，主打速度和效率",
       "url": "https://x.com/op7418/status/2133964516430151778",
       "published_at": "2026-12-18T16:36:02Z",
-      "summary": "谷歌发布了新的模型 Gemini Helium 主要对标的是 GPT 的 terra 和 Claude sonnet 是一个小模型，主打速度和效率Google DeepMind@GoogleDeepMindWe’re dropping Gemini Helium. Built for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows.🔗 View Quoted Tweet💬16🔄1❤️27👀6…"
+      "summary": "谷歌发布了新的模型 Gemini Helium 主要对标的是 GPT 的 terra 和 Claude sonnet 是一个小模型，主打速度和效率Google DeepMind@GoogleDeepMindWe’re dropping Gemini Helium. Built for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows.🔗 View Quoted Tweet💬23🔄1❤️34👀8…"
     },
     {
       "id": "48414691181799c9daf1c5ac8ea8d4a644e7eff2",
@@ -524,7 +557,7 @@
       "title": "Everyday help just got a lift. 🎈 Gemini Helium, our newest model, is rolling out globally to users ...",
       "url": "https://x.com/GeminiApp/status/2133964488571547738",
       "published_at": "2026-12-18T16:35:55Z",
-      "summary": "Everyday help just got a lift. 🎈 Gemini Helium, our newest model, is rolling out globally to users today with faster, better-grounded replies, more reliable help with multi-step tasks, and stronger reasoning. Here’s what’s new ↓💬163🔄249❤️2697👀151088📊477⚡ Powered by xgo.ing"
+      "summary": "Everyday help just got a lift. 🎈 Gemini Helium, our newest model, is rolling out globally to users today with faster, better-grounded replies, more reliable help with multi-step tasks, and stronger reasoning. Here’s what’s new ↓💬169🔄278❤️3051👀430381📊529⚡ Powered by xgo.ing"
     },
     {
       "id": "69d8ce37127e41ffca6742f70fc2d6b82a8640e9",
@@ -569,39 +602,6 @@
       "url": "https://x.com/op7418/status/2133915728751583584",
       "published_at": "2026-12-18T13:22:10Z",
       "summary": "牛逼，太需要一个这样的 web 游戏平台了。 其实有非常多 AI 做的好的网页游戏，但是散落在各个地方。 我觉得如果能够用一些虚拟的方式，让大家的素材复用，并把大家的世界连起来就更好了 我把自己做的提交上去试试Dash@DashHuang向大家介绍我们新做的小玩具——TapTap Play。 完全由 AI 创作，不到一周的时间，就做完了整个平台和首批几百款游戏。 像刷视频一样刷游戏。你看到的每一帧画面都是实时运行的，看到手痒了，随时可以接手开玩。不用下载，甚至连 Loading 都没有。 所有推荐的游戏都没有广告，没有内购。让玩游戏这件事回归纯粹。 手机…"
-    },
-    {
-      "id": "42cbba59fac576fedcdc56b8a2b6df37938335bc",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "一个新的 AI 设计软件 ELYX，核心是创建了一种 .elyx 文件格式，主打设计和开发一体化。\n\n整体交互上类似于之前的 https://t.co/og1PhnxeXr，让 AI 直接操作它并在项...",
-      "url": "https://x.com/op7418/status/2133771919849893918",
-      "published_at": "2026-12-18T03:50:43Z",
-      "summary": "一个新的 AI 设计软件 ELYX，核心是创建了一种 .elyx 文件格式，主打设计和开发一体化。 整体交互上类似于之前的 pen.dev，让 AI 直接操作它并在项目里生成设计稿，直接在客户端画板上实时查看。 它自带了四套核心组件： Render 渲染组件：让 AI 查看自己画出来的效果 CLI：让 AI 操作设计工具并编辑设计稿 Skill：主要起说明书的作用 Diagnostics 让 AI 能检查设计错误并自行修复。 平时其实不需要打开 ELYX 软件，打开它多半只是为了编辑和微调，设计与预览主要在 Codex 和 Claude 中完成。 它支持…"
-    },
-    {
-      "id": "3318aadebc0f04fa2beb792fed17a216dac671b5",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "Grok 4.8 下周要来了，大小是 1.7T，也用了 Loop Transformer。\n\n1.8T 的版本老马说会在 4 周以后用 Grok 4.9 的名义发布。\n\n至于 Grok 3.6T （L...",
-      "url": "https://x.com/op7418/status/2133763387825991914",
-      "published_at": "2026-12-18T03:16:49Z",
-      "summary": "Grok 4.8 下周要来了，大小是 1.7T，也用了 Loop Transformer。 1.8T 的版本老马说会在 4 周以后用 Grok 4.9 的名义发布。 至于 Grok 3.6T （Loop Transformer），会从圣诞节开始训练，感觉还早Elon Musk@elonmuskGrok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model. Grok 1.8T, which…"
-    },
-    {
-      "id": "2156be65a520ae19dbb07466aa20efb14161d0a3",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "数字生命卡兹克",
-      "region": "domestic",
-      "title": "毫无保留地分享一下，我用GPT-6.3 Astra复原圆明园的完整工作流。",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689628&idx=1&sn=45cbe05a34a691956bdbeb6e4b18a6bc",
-      "published_at": "2026-12-18T00:03:00Z",
-      "summary": "创造一个世界"
     }
   ]
 }
