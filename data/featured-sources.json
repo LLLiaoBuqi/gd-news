@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T15:58:41.513725Z",
+  "generated_at": "2026-12-19T19:36:31.798863Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 21,
+  "total_items": 10,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 184,
+      "duration_ms": 648,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 216,
-      "duration_ms": 113,
+      "duration_ms": 71,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 814,
+      "duration_ms": 996,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 908,
+      "duration_ms": 1345,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 793,
+      "duration_ms": 1143,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1083,
+      "duration_ms": 609,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 628,
+      "duration_ms": 510,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 48,
+      "duration_ms": 26,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 2609,
+      "duration_ms": 3001,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1820,
+      "duration_ms": 1363,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,13 +184,24 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 8,
+      "total_items": 6,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
         "https://imjuya.github.io/juya-ai-daily/rss.xml"
       ],
       "items": [
+        {
+          "id": "ad09d2160f2b21f9540f187432b2cfb7d1756f0e",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "AI 传播与扩散是线性的，能力增长是指数级的，中间有非常大的套利空间",
+          "url": "https://x.com/op7418/status/2134330580338950458",
+          "published_at": "2026-12-19T16:50:38Z",
+          "summary": "AI 传播与扩散是线性的，能力增长是指数级的，中间有非常大的套利空间Elad Gil@eladgilSo much is happening in AI. Some random musings, many probably wrong x.com/i/article/2133…🔗 View Quoted Tweet💬15🔄0❤️23👀3970📊13⚡ Powered by xgo.ing"
+        },
         {
           "id": "cce2e6eda30ff0a06af45a23a36d502a8a0e3563",
           "site_id": "featuredrss",
@@ -200,7 +211,7 @@
           "title": "🐂🐸 orca 增长很猛",
           "url": "https://x.com/op7418/status/2134247836384735469",
           "published_at": "2026-12-19T11:21:51Z",
-          "summary": "🐂🐸 orca 增长很猛Jinjing Liang@JinjingLiang🤯 Orca just bypassed VS Code on GitHub🔗 View Quoted Tweet💬11🔄1❤️5👀3609📊8⚡ Powered by xgo.ing"
+          "summary": "🐂🐸 orca 增长很猛Jinjing Liang@JinjingLiang🤯 Orca just bypassed VS Code on GitHub🔗 View Quoted Tweet💬13🔄1❤️6👀4567📊10⚡ Powered by xgo.ing"
         },
         {
           "id": "acd985c972e01933161a443a1c16d15d999593f7",
@@ -244,46 +255,13 @@
           "title": "OpenAI 的 Skydive 上线了 Windows\n\n而且这次 Plus 用户和 Business 基础版的用户每周可以免费体验 Skydive 一个小时。\n\n活动会持续到 1 月 2 号，一直...",
           "url": "https://x.com/op7418/status/2134150614682923480",
           "published_at": "2026-12-19T04:55:31Z",
-          "summary": "OpenAI 的 Skydive 上线了 Windows 而且这次 Plus 用户和 Business 基础版的用户每周可以免费体验 Skydive 一个小时。 活动会持续到 1 月 2 号，一直担心额度消耗没有体验的朋友可以试试Your browser does not support the video tag.🔗 View on Twitter💬50🔄4❤️47👀15771📊50⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "40be5247f4daf59a91a0b5a9956713b30dfea368",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "谷歌和 OpenAI 都在今天更新了自己的实时语音模型\n\n1. GPT 发布了 GPT Live 1.2：\n\n在 Live 1 的全双工音频基础上加上了实时视频，可以同时听、说、看\n\n用户在语音对话中...",
-          "url": "https://x.com/op7418/status/2133973009597936002",
-          "published_at": "2026-12-18T17:09:47Z",
-          "summary": "谷歌和 OpenAI 都在今天更新了自己的实时语音模型 1. GPT 发布了 GPT Live 1.2： 在 Live 1 的全双工音频基础上加上了实时视频，可以同时听、说、看 用户在语音对话中可以打开摄像头或共享手机屏幕，模型能根据画面实时指导 增加了推理和指令遵循能力，回答过程中的详略和讲话时机更容易控制 新增了 15 种语言，已有的普通话和阿拉伯语口音也更加地道 Codex 和 Dot 中会默认使用 GPT Live 1.2，而且打开实时视频时不会增加消耗，这个还挺好的 2. 谷歌发布了 Gemini Live： 从回答问题的语音助手变成了能办事的…"
-        },
-        {
-          "id": "2624dd6ac587956d3f4c9159771db253fd1f2275",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "感觉是替代 Hydrogen 的",
-          "url": "https://x.com/op7418/status/2133966032402612426",
-          "published_at": "2026-12-18T16:42:03Z",
-          "summary": "感觉是替代 Hydrogen 的💬2🔄0❤️3👀2033📊2⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "8aa002ba8622db38701231613fb982c8bca764c3",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "谷歌发布了新的模型 Gemini Helium  \n\n主要对标的是 GPT 的 terra 和 Claude sonnet\n\n是一个小模型，主打速度和效率",
-          "url": "https://x.com/op7418/status/2133964516430151778",
-          "published_at": "2026-12-18T16:36:02Z",
-          "summary": "谷歌发布了新的模型 Gemini Helium 主要对标的是 GPT 的 terra 和 Claude sonnet 是一个小模型，主打速度和效率Google DeepMind@GoogleDeepMindWe’re dropping Gemini Helium. Built for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows.🔗 View Quoted Tweet💬26🔄2❤️36👀9…"
+          "summary": "OpenAI 的 Skydive 上线了 Windows 而且这次 Plus 用户和 Business 基础版的用户每周可以免费体验 Skydive 一个小时。 活动会持续到 1 月 2 号，一直担心额度消耗没有体验的朋友可以试试Your browser does not support the video tag.🔗 View on Twitter💬51🔄4❤️51👀17831📊52⚡ Powered by xgo.ing"
         }
       ]
     },
     "global": {
       "label": "国外精选",
-      "total_items": 13,
+      "total_items": 4,
       "feed_total": 7,
       "ok_feeds": 5,
       "failed_feeds": [
@@ -300,7 +278,7 @@
           "title": "Gemini Helium is rolling out globally to users on web, mobile, and desktop via Auto model selection,...",
           "url": "https://x.com/GeminiApp/status/2134104112803488137",
           "published_at": "2026-12-19T01:50:44Z",
-          "summary": "Gemini Helium is rolling out globally to users on web, mobile, and desktop via Auto model selection, and for Google AI Plus, Pro, and Ultra subscribers in the model menu. Try Helium on your next chat or task in Gemini: gemini.google.com💬10🔄2❤️67👀20833📊17⚡ Powered by xgo.ing"
+          "summary": "Gemini Helium is rolling out globally to users on web, mobile, and desktop via Auto model selection, and for Google AI Plus, Pro, and Ultra subscribers in the model menu. Try Helium on your next chat or task in Gemini: gemini.google.com💬14🔄2❤️78👀22480📊21⚡ Powered by xgo.ing"
         },
         {
           "id": "58e9777581a9e8b7b114d56073aafda16c1906d4",
@@ -334,110 +312,22 @@
           "url": "https://x.com/OpenAI/status/2134016302587035725",
           "published_at": "2026-12-18T20:01:49Z",
           "summary": "We believe in the importance of preserving human understanding as we develop frontier AI. Even today, it's not always easy for researchers to determine what choices Codex made. We're sharing early findings on human oversight of AI-assisted research at OpenAI, drawing on internal…"
-        },
-        {
-          "id": "5c9420cea01d29f6edba2bdd8a38209599efae0d",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google AI(@GoogleAI)",
-          "region": "global",
-          "title": "We’ve been busy 🚢🚢🚢 Check out the recap ↓\n\n— Gemini Helium: our latest model in the Gemini family...",
-          "url": "https://x.com/GoogleAI/status/2134004771342168358",
-          "published_at": "2026-12-18T19:16:00Z",
-          "summary": "We’ve been busy 🚢🚢🚢 Check out the recap ↓ — Gemini Helium: our latest model in the Gemini family, bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks — Gemini Titanium: our most advanced dedicated…"
-        },
-        {
-          "id": "8504aca40b2b2f13ccb3f447fc3c1e2715eeb3eb",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google Gemini(@GeminiApp)",
-          "region": "global",
-          "title": "Gemini Helium is rolling out globally to users today on web, mobile and desktop, available via Auto ...",
-          "url": "https://x.com/GeminiApp/status/2133964843481006161",
-          "published_at": "2026-12-18T16:37:20Z",
-          "summary": "Gemini Helium is rolling out globally to users today on web, mobile and desktop, available via Auto model selection and for Google AI Plus, Pro, and Ultra subscribers in the model menu. Learn more about Gemini Helium in our blog: goo.gle/GeminiHelium💬4🔄7❤️175👀19737📊23⚡ Powered by…"
-        },
-        {
-          "id": "709d4552cfc73d5e88c75fa3c22dc826eb64476b",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google Gemini(@GeminiApp)",
-          "region": "global",
-          "title": "Stronger, more thorough reasoning.\n\nOn harder questions, like untangling competing arguments for a r...",
-          "url": "https://x.com/GeminiApp/status/2133964710110433703",
-          "published_at": "2026-12-18T16:36:48Z",
-          "summary": "Stronger, more thorough reasoning. On harder questions, like untangling competing arguments for a research paper or thinking through trade-offs for a career decision, Gemini Helium breaks down dense information into key details and reasons through the pros and cons for a more com…"
-        },
-        {
-          "id": "30c7efeb53cc34994992503b967e1ae879793041",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google AI(@GoogleAI)",
-          "region": "global",
-          "title": "Meet Gemini Helium — our latest model in the Gemini family, bringing best-in-class intelligence with...",
-          "url": "https://x.com/GoogleAI/status/2133964671229026316",
-          "published_at": "2026-12-18T16:36:39Z",
-          "summary": "Meet Gemini Helium — our latest model in the Gemini family, bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks. Building on Gemini Hydrogen with stronger performance at lower latency and cost, He…"
-        },
-        {
-          "id": "6c08d91ec7653895e7f4fe11d9696d6a3594bd05",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google AI(@GoogleAI)",
-          "region": "global",
-          "title": "Gemini Helium is rolling out globally today:\n\n— For everyone: Try it in @GeminiApp for all users, in...",
-          "url": "https://x.com/GoogleAI/status/2133964673212895362",
-          "published_at": "2026-12-18T16:36:39Z",
-          "summary": "Gemini Helium is rolling out globally today: — For everyone: Try it in @GeminiApp for all users, in AI Mode in Google Search for Google AI Pro and Ultra subscribers, and in select @GoogleWorkspace features rolling out for Google AI Pro and Ultra subscribers — For developers: Buil…"
-        },
-        {
-          "id": "48414691181799c9daf1c5ac8ea8d4a644e7eff2",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google Gemini(@GeminiApp)",
-          "region": "global",
-          "title": "Everyday help just got a lift. 🎈 Gemini Helium, our newest model, is rolling out globally to users ...",
-          "url": "https://x.com/GeminiApp/status/2133964488571547738",
-          "published_at": "2026-12-18T16:35:55Z",
-          "summary": "Everyday help just got a lift. 🎈 Gemini Helium, our newest model, is rolling out globally to users today with faster, better-grounded replies, more reliable help with multi-step tasks, and stronger reasoning. Here’s what’s new ↓Your browser does not support the video tag.💬190🔄308…"
-        },
-        {
-          "id": "69d8ce37127e41ffca6742f70fc2d6b82a8640e9",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "OpenAI(@OpenAI)",
-          "region": "global",
-          "title": "For Plus, Pro, Business, and Enterprise users, GPT-Live-1.2 is now the default model for voice conve...",
-          "url": "https://x.com/OpenAI/status/2133960987606991335",
-          "published_at": "2026-12-18T16:22:01Z",
-          "summary": "For Plus, Pro, Business, and Enterprise users, GPT-Live-1.2 is now the default model for voice conversations in ChatGPT and Codex, and powers voice calls with your dot. Free and Go users get GPT-Live-1.2 Quip in ChatGPT. Live video and screen sharing are available to Plus, Pro, B…"
-        },
-        {
-          "id": "7ca3cef30953999a5bb8efeaa5b1d0718c234dba",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "OpenAI(@OpenAI)",
-          "region": "global",
-          "title": "To use live video, start a voice conversation in ChatGPT on iOS or Android and tap the video icon in...",
-          "url": "https://x.com/OpenAI/status/2133960985832759588",
-          "published_at": "2026-12-18T16:22:00Z",
-          "summary": "To use live video, start a voice conversation in ChatGPT on iOS or Android and tap the video icon in the top right. Once the session has started, you can have a conversation with ChatGPT about anything your camera sees. Turning on video won’t use up your allowance any faster for…"
-        },
-        {
-          "id": "d4f70596df2a0c5aedfe577424352e3182ddae16",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "OpenAI(@OpenAI)",
-          "region": "global",
-          "title": "A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings:\n\n- Live vid...",
-          "url": "https://x.com/OpenAI/status/2133960979360985268",
-          "published_at": "2026-12-18T16:21:59Z",
-          "summary": "A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings: - Live video to talk about what you’re seeing - Better reasoning and instruction following - Screen sharing to show what’s happening on your phone - 15 new voices in ChatGPT and more natural…"
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "ad09d2160f2b21f9540f187432b2cfb7d1756f0e",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "AI 传播与扩散是线性的，能力增长是指数级的，中间有非常大的套利空间",
+      "url": "https://x.com/op7418/status/2134330580338950458",
+      "published_at": "2026-12-19T16:50:38Z",
+      "summary": "AI 传播与扩散是线性的，能力增长是指数级的，中间有非常大的套利空间Elad Gil@eladgilSo much is happening in AI. Some random musings, many probably wrong x.com/i/article/2133…🔗 View Quoted Tweet💬15🔄0❤️23👀3970📊13⚡ Powered by xgo.ing"
+    },
     {
       "id": "cce2e6eda30ff0a06af45a23a36d502a8a0e3563",
       "site_id": "featuredrss",
@@ -447,7 +337,7 @@
       "title": "🐂🐸 orca 增长很猛",
       "url": "https://x.com/op7418/status/2134247836384735469",
       "published_at": "2026-12-19T11:21:51Z",
-      "summary": "🐂🐸 orca 增长很猛Jinjing Liang@JinjingLiang🤯 Orca just bypassed VS Code on GitHub🔗 View Quoted Tweet💬11🔄1❤️5👀3609📊8⚡ Powered by xgo.ing"
+      "summary": "🐂🐸 orca 增长很猛Jinjing Liang@JinjingLiang🤯 Orca just bypassed VS Code on GitHub🔗 View Quoted Tweet💬13🔄1❤️6👀4567📊10⚡ Powered by xgo.ing"
     },
     {
       "id": "acd985c972e01933161a443a1c16d15d999593f7",
@@ -491,7 +381,7 @@
       "title": "OpenAI 的 Skydive 上线了 Windows\n\n而且这次 Plus 用户和 Business 基础版的用户每周可以免费体验 Skydive 一个小时。\n\n活动会持续到 1 月 2 号，一直...",
       "url": "https://x.com/op7418/status/2134150614682923480",
       "published_at": "2026-12-19T04:55:31Z",
-      "summary": "OpenAI 的 Skydive 上线了 Windows 而且这次 Plus 用户和 Business 基础版的用户每周可以免费体验 Skydive 一个小时。 活动会持续到 1 月 2 号，一直担心额度消耗没有体验的朋友可以试试Your browser does not support the video tag.🔗 View on Twitter💬50🔄4❤️47👀15771📊50⚡ Powered by xgo.ing"
+      "summary": "OpenAI 的 Skydive 上线了 Windows 而且这次 Plus 用户和 Business 基础版的用户每周可以免费体验 Skydive 一个小时。 活动会持续到 1 月 2 号，一直担心额度消耗没有体验的朋友可以试试Your browser does not support the video tag.🔗 View on Twitter💬51🔄4❤️51👀17831📊52⚡ Powered by xgo.ing"
     },
     {
       "id": "cb1b8508f1a414ed47d15cd0c401b025053dcaef",
@@ -502,7 +392,7 @@
       "title": "Gemini Helium is rolling out globally to users on web, mobile, and desktop via Auto model selection,...",
       "url": "https://x.com/GeminiApp/status/2134104112803488137",
       "published_at": "2026-12-19T01:50:44Z",
-      "summary": "Gemini Helium is rolling out globally to users on web, mobile, and desktop via Auto model selection, and for Google AI Plus, Pro, and Ultra subscribers in the model menu. Try Helium on your next chat or task in Gemini: gemini.google.com💬10🔄2❤️67👀20833📊17⚡ Powered by xgo.ing"
+      "summary": "Gemini Helium is rolling out globally to users on web, mobile, and desktop via Auto model selection, and for Google AI Plus, Pro, and Ultra subscribers in the model menu. Try Helium on your next chat or task in Gemini: gemini.google.com💬14🔄2❤️78👀22480📊21⚡ Powered by xgo.ing"
     },
     {
       "id": "58e9777581a9e8b7b114d56073aafda16c1906d4",
@@ -536,138 +426,6 @@
       "url": "https://x.com/OpenAI/status/2134016302587035725",
       "published_at": "2026-12-18T20:01:49Z",
       "summary": "We believe in the importance of preserving human understanding as we develop frontier AI. Even today, it's not always easy for researchers to determine what choices Codex made. We're sharing early findings on human oversight of AI-assisted research at OpenAI, drawing on internal…"
-    },
-    {
-      "id": "5c9420cea01d29f6edba2bdd8a38209599efae0d",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google AI(@GoogleAI)",
-      "region": "global",
-      "title": "We’ve been busy 🚢🚢🚢 Check out the recap ↓\n\n— Gemini Helium: our latest model in the Gemini family...",
-      "url": "https://x.com/GoogleAI/status/2134004771342168358",
-      "published_at": "2026-12-18T19:16:00Z",
-      "summary": "We’ve been busy 🚢🚢🚢 Check out the recap ↓ — Gemini Helium: our latest model in the Gemini family, bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks — Gemini Titanium: our most advanced dedicated…"
-    },
-    {
-      "id": "40be5247f4daf59a91a0b5a9956713b30dfea368",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "谷歌和 OpenAI 都在今天更新了自己的实时语音模型\n\n1. GPT 发布了 GPT Live 1.2：\n\n在 Live 1 的全双工音频基础上加上了实时视频，可以同时听、说、看\n\n用户在语音对话中...",
-      "url": "https://x.com/op7418/status/2133973009597936002",
-      "published_at": "2026-12-18T17:09:47Z",
-      "summary": "谷歌和 OpenAI 都在今天更新了自己的实时语音模型 1. GPT 发布了 GPT Live 1.2： 在 Live 1 的全双工音频基础上加上了实时视频，可以同时听、说、看 用户在语音对话中可以打开摄像头或共享手机屏幕，模型能根据画面实时指导 增加了推理和指令遵循能力，回答过程中的详略和讲话时机更容易控制 新增了 15 种语言，已有的普通话和阿拉伯语口音也更加地道 Codex 和 Dot 中会默认使用 GPT Live 1.2，而且打开实时视频时不会增加消耗，这个还挺好的 2. 谷歌发布了 Gemini Live： 从回答问题的语音助手变成了能办事的…"
-    },
-    {
-      "id": "2624dd6ac587956d3f4c9159771db253fd1f2275",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "感觉是替代 Hydrogen 的",
-      "url": "https://x.com/op7418/status/2133966032402612426",
-      "published_at": "2026-12-18T16:42:03Z",
-      "summary": "感觉是替代 Hydrogen 的💬2🔄0❤️3👀2033📊2⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "8504aca40b2b2f13ccb3f447fc3c1e2715eeb3eb",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google Gemini(@GeminiApp)",
-      "region": "global",
-      "title": "Gemini Helium is rolling out globally to users today on web, mobile and desktop, available via Auto ...",
-      "url": "https://x.com/GeminiApp/status/2133964843481006161",
-      "published_at": "2026-12-18T16:37:20Z",
-      "summary": "Gemini Helium is rolling out globally to users today on web, mobile and desktop, available via Auto model selection and for Google AI Plus, Pro, and Ultra subscribers in the model menu. Learn more about Gemini Helium in our blog: goo.gle/GeminiHelium💬4🔄7❤️175👀19737📊23⚡ Powered by…"
-    },
-    {
-      "id": "709d4552cfc73d5e88c75fa3c22dc826eb64476b",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google Gemini(@GeminiApp)",
-      "region": "global",
-      "title": "Stronger, more thorough reasoning.\n\nOn harder questions, like untangling competing arguments for a r...",
-      "url": "https://x.com/GeminiApp/status/2133964710110433703",
-      "published_at": "2026-12-18T16:36:48Z",
-      "summary": "Stronger, more thorough reasoning. On harder questions, like untangling competing arguments for a research paper or thinking through trade-offs for a career decision, Gemini Helium breaks down dense information into key details and reasons through the pros and cons for a more com…"
-    },
-    {
-      "id": "30c7efeb53cc34994992503b967e1ae879793041",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google AI(@GoogleAI)",
-      "region": "global",
-      "title": "Meet Gemini Helium — our latest model in the Gemini family, bringing best-in-class intelligence with...",
-      "url": "https://x.com/GoogleAI/status/2133964671229026316",
-      "published_at": "2026-12-18T16:36:39Z",
-      "summary": "Meet Gemini Helium — our latest model in the Gemini family, bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks. Building on Gemini Hydrogen with stronger performance at lower latency and cost, He…"
-    },
-    {
-      "id": "6c08d91ec7653895e7f4fe11d9696d6a3594bd05",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google AI(@GoogleAI)",
-      "region": "global",
-      "title": "Gemini Helium is rolling out globally today:\n\n— For everyone: Try it in @GeminiApp for all users, in...",
-      "url": "https://x.com/GoogleAI/status/2133964673212895362",
-      "published_at": "2026-12-18T16:36:39Z",
-      "summary": "Gemini Helium is rolling out globally today: — For everyone: Try it in @GeminiApp for all users, in AI Mode in Google Search for Google AI Pro and Ultra subscribers, and in select @GoogleWorkspace features rolling out for Google AI Pro and Ultra subscribers — For developers: Buil…"
-    },
-    {
-      "id": "8aa002ba8622db38701231613fb982c8bca764c3",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "谷歌发布了新的模型 Gemini Helium  \n\n主要对标的是 GPT 的 terra 和 Claude sonnet\n\n是一个小模型，主打速度和效率",
-      "url": "https://x.com/op7418/status/2133964516430151778",
-      "published_at": "2026-12-18T16:36:02Z",
-      "summary": "谷歌发布了新的模型 Gemini Helium 主要对标的是 GPT 的 terra 和 Claude sonnet 是一个小模型，主打速度和效率Google DeepMind@GoogleDeepMindWe’re dropping Gemini Helium. Built for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows.🔗 View Quoted Tweet💬26🔄2❤️36👀9…"
-    },
-    {
-      "id": "48414691181799c9daf1c5ac8ea8d4a644e7eff2",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google Gemini(@GeminiApp)",
-      "region": "global",
-      "title": "Everyday help just got a lift. 🎈 Gemini Helium, our newest model, is rolling out globally to users ...",
-      "url": "https://x.com/GeminiApp/status/2133964488571547738",
-      "published_at": "2026-12-18T16:35:55Z",
-      "summary": "Everyday help just got a lift. 🎈 Gemini Helium, our newest model, is rolling out globally to users today with faster, better-grounded replies, more reliable help with multi-step tasks, and stronger reasoning. Here’s what’s new ↓Your browser does not support the video tag.💬190🔄308…"
-    },
-    {
-      "id": "69d8ce37127e41ffca6742f70fc2d6b82a8640e9",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "OpenAI(@OpenAI)",
-      "region": "global",
-      "title": "For Plus, Pro, Business, and Enterprise users, GPT-Live-1.2 is now the default model for voice conve...",
-      "url": "https://x.com/OpenAI/status/2133960987606991335",
-      "published_at": "2026-12-18T16:22:01Z",
-      "summary": "For Plus, Pro, Business, and Enterprise users, GPT-Live-1.2 is now the default model for voice conversations in ChatGPT and Codex, and powers voice calls with your dot. Free and Go users get GPT-Live-1.2 Quip in ChatGPT. Live video and screen sharing are available to Plus, Pro, B…"
-    },
-    {
-      "id": "7ca3cef30953999a5bb8efeaa5b1d0718c234dba",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "OpenAI(@OpenAI)",
-      "region": "global",
-      "title": "To use live video, start a voice conversation in ChatGPT on iOS or Android and tap the video icon in...",
-      "url": "https://x.com/OpenAI/status/2133960985832759588",
-      "published_at": "2026-12-18T16:22:00Z",
-      "summary": "To use live video, start a voice conversation in ChatGPT on iOS or Android and tap the video icon in the top right. Once the session has started, you can have a conversation with ChatGPT about anything your camera sees. Turning on video won’t use up your allowance any faster for…"
-    },
-    {
-      "id": "d4f70596df2a0c5aedfe577424352e3182ddae16",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "OpenAI(@OpenAI)",
-      "region": "global",
-      "title": "A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings:\n\n- Live vid...",
-      "url": "https://x.com/OpenAI/status/2133960979360985268",
-      "published_at": "2026-12-18T16:21:59Z",
-      "summary": "A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings: - Live video to talk about what you’re seeing - Better reasoning and instruction following - Screen sharing to show what’s happening on your phone - 15 new voices in ChatGPT and more natural…"
     }
   ]
 }
