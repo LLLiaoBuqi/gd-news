@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T00:51:54.642330Z",
+  "generated_at": "2026-12-21T06:43:01.840487Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 2,
+  "total_items": 11,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 440,
+      "duration_ms": 423,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 216,
-      "duration_ms": 109,
+      "duration_ms": 55,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 878,
+      "duration_ms": 808,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1113,
+      "duration_ms": 1046,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1049,
+      "duration_ms": 982,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 374,
+      "duration_ms": 406,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 879,
+      "duration_ms": 288,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 67,
+      "duration_ms": 57,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 2833,
+      "duration_ms": 2859,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 2018,
+      "duration_ms": 997,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,13 +184,90 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 2,
+      "total_items": 8,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
         "https://imjuya.github.io/juya-ai-daily/rss.xml"
       ],
       "items": [
+        {
+          "id": "6d9addd3e9aa5194887dd9eb343509cf5f13353c",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "文章版本在这里：https://t.co/ubsIUQv41P",
+          "url": "https://x.com/op7418/status/2134867677437198793",
+          "published_at": "2026-12-21T04:24:52Z",
+          "summary": "文章版本在这里：x.com/nexttokentv/st…Next Token｜词元之外@nexttokentvx.com/i/article/2134…🔗 View Quoted Tweet💬1🔄0❤️3👀1595📊1⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "401fdebdd8fc6ecd49859c354e27bcaf149cf573",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "这一期的 Next Token 播客更新了\n\n我们聊了非常多关于 6.3 Astra 以及它带来的变化，还有我们几个人在实践过程中发现的一些小技巧\n\n还有就是如何迎接大许愿时代的到来",
+          "url": "https://x.com/op7418/status/2134867621145370883",
+          "published_at": "2026-12-21T04:24:39Z",
+          "summary": "这一期的 Next Token 播客更新了 我们聊了非常多关于 6.3 Astra 以及它带来的变化，还有我们几个人在实践过程中发现的一些小技巧 还有就是如何迎接大许愿时代的到来Next Token｜词元之外@nexttokentv世界已经进入许愿式编程的新时代了 什么是许愿式编程以及如何迎接这种新范式呢？ 这期我们聊了2个小时 给你一个全面的回答 youtube.com/watch?v=ux5dMC…🔗 View Quoted Tweet💬9🔄0❤️10👀3013📊7⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "1db2fb16afd256596dcfe5db5096471154c3a39c",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "很多人说 Codex 降智了，我自己感觉还好。\n\n我看都用 SVG 测试有没有降质，让他用 SVG 画了一张东京夜景\n\n提示词：用 SVG 画一个非常真实细节丰富的东京夜景",
+          "url": "https://x.com/op7418/status/2134857355749908751",
+          "published_at": "2026-12-21T03:43:51Z",
+          "summary": "很多人说 Codex 降智了，我自己感觉还好。 我看都用 SVG 测试有没有降质，让他用 SVG 画了一张东京夜景 提示词：用 SVG 画一个非常真实细节丰富的东京夜景💬27🔄1❤️29👀9164📊26⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "2ca6f622d8ce264258d6036e9dc0fe1128d48210",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "6.3 Astra 持续模式确实牛逼！\n\n总共这么长时间的持续模式，花了 200 刀周额度的 70%，缓存命中率是 99.8%",
+          "url": "https://x.com/op7418/status/2134847076857205227",
+          "published_at": "2026-12-21T03:03:01Z",
+          "summary": "6.3 Astra 持续模式确实牛逼！ 总共这么长时间的持续模式，花了 200 刀周额度的 70%，缓存命中率是 99.8%歸藏(guizang.ai)@op74186.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》 包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss Three.js + WebGL 2 + 手写 GLSL + Web Audio，整包 57M wuyin-shanmen.op7418.chatgpt.siteYour browser does n…"
+        },
+        {
+          "id": "05e5a88216e016b00b0b7c9c5b82c678048f97cb",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "@PlayOnTapTap 使用的其他 AI 产品包括 tripo 3D CLI、 即梦 CLI、Midjourney V9，以及 Suno",
+          "url": "https://x.com/op7418/status/2134845188027945201",
+          "published_at": "2026-12-21T02:55:30Z",
+          "summary": "@PlayOnTapTap 使用的其他 AI 产品包括 tripo 3D CLI、 即梦 CLI、Midjourney V9，以及 Suno💬0🔄0❤️8👀3411📊1⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "60fe6ab3bdc4b5f5c743c7335eb02e55b6974e58",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "也已经上线 @PlayOnTapTap 可以在这里体验：\n\nhttps://t.co/oohJICpBoi",
+          "url": "https://x.com/op7418/status/2134841723029434410",
+          "published_at": "2026-12-21T02:41:44Z",
+          "summary": "也已经上线 @PlayOnTapTap 可以在这里体验： play.taptap.com/p/6m4xjs-gate-…💬1🔄0❤️5👀4384📊2⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "6b2cd0c0733a21bd3dcd7d827786a7d796cc0840",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》\n\n包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss\n\nT...",
+          "url": "https://x.com/op7418/status/2134840940666003521",
+          "published_at": "2026-12-21T02:38:38Z",
+          "summary": "6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》 包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss Three.js + WebGL 2 + 手写 GLSL + Web Audio，整包 57M wuyin-shanmen.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter💬110🔄25❤️414👀53394📊186⚡ Powered by xgo.in…"
+        },
         {
           "id": "1613431ba1416c69975af51efcb7172a4f9bcea4",
           "site_id": "featuredrss",
@@ -201,33 +278,166 @@
           "url": "https://x.com/op7418/status/2134579582925991951",
           "published_at": "2026-12-20T09:20:05Z",
           "summary": "Antigravity 可以换主题了，用我前几天做的网页场景给 Antigravity 做了个主题，包含四套颜色和对应的场景Google Antigravity@antigravityBuild your own themes in the Antigravity app. Type /theme to turn a prompt, mood board, or screenshot into a shareable theme: light and dark palettes, syntax highlighting, and animated Hom…"
-        },
-        {
-          "id": "045a3c74c7340d11253946d2e187539e31ec1afe",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "十九个小时了",
-          "url": "https://x.com/op7418/status/2134484227244851574",
-          "published_at": "2026-12-20T03:01:11Z",
-          "summary": "十九个小时了歸藏(guizang.ai)@op7418GPT-6.3 Astra 做游戏这块还是太强了！ 刚才让它用持续模式，把我用 Fable 5.2 做的《雾锁山门》做成完整的游戏 基本上一个现代的 Roguelike 俯视角游戏该有的东西，它都给做了，而且对这些工具的调用非常合理，整个表现力也强了超级多🔗 View Quoted Tweet💬26🔄1❤️24👀14812📊20⚡ Powered by xgo.ing"
         }
       ]
     },
     "global": {
       "label": "国外精选",
-      "total_items": 0,
+      "total_items": 3,
       "feed_total": 7,
       "ok_feeds": 5,
       "failed_feeds": [
         "rsshub://bilibili/user/video/302188068",
         "rsshub://bilibili/user/video/385670211"
       ],
-      "items": []
+      "items": [
+        {
+          "id": "3efb9990ffc6ec40861fc865b9a5cb36e2976399",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "Move your memories and chats over and see what you've been missing: https://t.co/rsyK98mAwo",
+          "url": "https://x.com/GeminiApp/status/2134855404450623688",
+          "published_at": "2026-12-21T03:36:06Z",
+          "summary": "Move your memories and chats over and see what you've been missing: gemini.google/import-memory💬1🔄0❤️14👀9534📊4⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "8155d65e55883bfaacd84675baa97cc673515fc1",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "Bring your chat history so you can keep building on past conversations.\n\n1. Request a data export fr...",
+          "url": "https://x.com/GeminiApp/status/2134855310074683501",
+          "published_at": "2026-12-21T03:35:44Z",
+          "summary": "Bring your chat history so you can keep building on past conversations. 1. Request a data export from your other AI app (usually under Data controls or Privacy) and they'll email a link to download a .zip. This can take several hours up to a day. 2. In Gemini, go to Settings → Im…"
+        },
+        {
+          "id": "7ce82c49c28800df90c75cc684a4cbd020982ec6",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google Gemini(@GeminiApp)",
+          "region": "global",
+          "title": "Moving to Gemini? You can bring your memories and chat history from another AI app with you. Here's ...",
+          "url": "https://x.com/GeminiApp/status/2134855153945903390",
+          "published_at": "2026-12-21T03:35:07Z",
+          "summary": "Moving to Gemini? You can bring your memories and chat history from another AI app with you. Here's how:Your browser does not support the video tag.💬101🔄84❤️1256👀77854📊278⚡ Powered by xgo.ing"
+        }
+      ]
     }
   },
   "items": [
+    {
+      "id": "6d9addd3e9aa5194887dd9eb343509cf5f13353c",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "文章版本在这里：https://t.co/ubsIUQv41P",
+      "url": "https://x.com/op7418/status/2134867677437198793",
+      "published_at": "2026-12-21T04:24:52Z",
+      "summary": "文章版本在这里：x.com/nexttokentv/st…Next Token｜词元之外@nexttokentvx.com/i/article/2134…🔗 View Quoted Tweet💬1🔄0❤️3👀1595📊1⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "401fdebdd8fc6ecd49859c354e27bcaf149cf573",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "这一期的 Next Token 播客更新了\n\n我们聊了非常多关于 6.3 Astra 以及它带来的变化，还有我们几个人在实践过程中发现的一些小技巧\n\n还有就是如何迎接大许愿时代的到来",
+      "url": "https://x.com/op7418/status/2134867621145370883",
+      "published_at": "2026-12-21T04:24:39Z",
+      "summary": "这一期的 Next Token 播客更新了 我们聊了非常多关于 6.3 Astra 以及它带来的变化，还有我们几个人在实践过程中发现的一些小技巧 还有就是如何迎接大许愿时代的到来Next Token｜词元之外@nexttokentv世界已经进入许愿式编程的新时代了 什么是许愿式编程以及如何迎接这种新范式呢？ 这期我们聊了2个小时 给你一个全面的回答 youtube.com/watch?v=ux5dMC…🔗 View Quoted Tweet💬9🔄0❤️10👀3013📊7⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "1db2fb16afd256596dcfe5db5096471154c3a39c",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "很多人说 Codex 降智了，我自己感觉还好。\n\n我看都用 SVG 测试有没有降质，让他用 SVG 画了一张东京夜景\n\n提示词：用 SVG 画一个非常真实细节丰富的东京夜景",
+      "url": "https://x.com/op7418/status/2134857355749908751",
+      "published_at": "2026-12-21T03:43:51Z",
+      "summary": "很多人说 Codex 降智了，我自己感觉还好。 我看都用 SVG 测试有没有降质，让他用 SVG 画了一张东京夜景 提示词：用 SVG 画一个非常真实细节丰富的东京夜景💬27🔄1❤️29👀9164📊26⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "3efb9990ffc6ec40861fc865b9a5cb36e2976399",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "Move your memories and chats over and see what you've been missing: https://t.co/rsyK98mAwo",
+      "url": "https://x.com/GeminiApp/status/2134855404450623688",
+      "published_at": "2026-12-21T03:36:06Z",
+      "summary": "Move your memories and chats over and see what you've been missing: gemini.google/import-memory💬1🔄0❤️14👀9534📊4⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "8155d65e55883bfaacd84675baa97cc673515fc1",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "Bring your chat history so you can keep building on past conversations.\n\n1. Request a data export fr...",
+      "url": "https://x.com/GeminiApp/status/2134855310074683501",
+      "published_at": "2026-12-21T03:35:44Z",
+      "summary": "Bring your chat history so you can keep building on past conversations. 1. Request a data export from your other AI app (usually under Data controls or Privacy) and they'll email a link to download a .zip. This can take several hours up to a day. 2. In Gemini, go to Settings → Im…"
+    },
+    {
+      "id": "7ce82c49c28800df90c75cc684a4cbd020982ec6",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google Gemini(@GeminiApp)",
+      "region": "global",
+      "title": "Moving to Gemini? You can bring your memories and chat history from another AI app with you. Here's ...",
+      "url": "https://x.com/GeminiApp/status/2134855153945903390",
+      "published_at": "2026-12-21T03:35:07Z",
+      "summary": "Moving to Gemini? You can bring your memories and chat history from another AI app with you. Here's how:Your browser does not support the video tag.💬101🔄84❤️1256👀77854📊278⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "2ca6f622d8ce264258d6036e9dc0fe1128d48210",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "6.3 Astra 持续模式确实牛逼！\n\n总共这么长时间的持续模式，花了 200 刀周额度的 70%，缓存命中率是 99.8%",
+      "url": "https://x.com/op7418/status/2134847076857205227",
+      "published_at": "2026-12-21T03:03:01Z",
+      "summary": "6.3 Astra 持续模式确实牛逼！ 总共这么长时间的持续模式，花了 200 刀周额度的 70%，缓存命中率是 99.8%歸藏(guizang.ai)@op74186.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》 包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss Three.js + WebGL 2 + 手写 GLSL + Web Audio，整包 57M wuyin-shanmen.op7418.chatgpt.siteYour browser does n…"
+    },
+    {
+      "id": "05e5a88216e016b00b0b7c9c5b82c678048f97cb",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "@PlayOnTapTap 使用的其他 AI 产品包括 tripo 3D CLI、 即梦 CLI、Midjourney V9，以及 Suno",
+      "url": "https://x.com/op7418/status/2134845188027945201",
+      "published_at": "2026-12-21T02:55:30Z",
+      "summary": "@PlayOnTapTap 使用的其他 AI 产品包括 tripo 3D CLI、 即梦 CLI、Midjourney V9，以及 Suno💬0🔄0❤️8👀3411📊1⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "60fe6ab3bdc4b5f5c743c7335eb02e55b6974e58",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "也已经上线 @PlayOnTapTap 可以在这里体验：\n\nhttps://t.co/oohJICpBoi",
+      "url": "https://x.com/op7418/status/2134841723029434410",
+      "published_at": "2026-12-21T02:41:44Z",
+      "summary": "也已经上线 @PlayOnTapTap 可以在这里体验： play.taptap.com/p/6m4xjs-gate-…💬1🔄0❤️5👀4384📊2⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "6b2cd0c0733a21bd3dcd7d827786a7d796cc0840",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》\n\n包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss\n\nT...",
+      "url": "https://x.com/op7418/status/2134840940666003521",
+      "published_at": "2026-12-21T02:38:38Z",
+      "summary": "6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》 包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss Three.js + WebGL 2 + 手写 GLSL + Web Audio，整包 57M wuyin-shanmen.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter💬110🔄25❤️414👀53394📊186⚡ Powered by xgo.in…"
+    },
     {
       "id": "1613431ba1416c69975af51efcb7172a4f9bcea4",
       "site_id": "featuredrss",
@@ -238,17 +448,6 @@
       "url": "https://x.com/op7418/status/2134579582925991951",
       "published_at": "2026-12-20T09:20:05Z",
       "summary": "Antigravity 可以换主题了，用我前几天做的网页场景给 Antigravity 做了个主题，包含四套颜色和对应的场景Google Antigravity@antigravityBuild your own themes in the Antigravity app. Type /theme to turn a prompt, mood board, or screenshot into a shareable theme: light and dark palettes, syntax highlighting, and animated Hom…"
-    },
-    {
-      "id": "045a3c74c7340d11253946d2e187539e31ec1afe",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "十九个小时了",
-      "url": "https://x.com/op7418/status/2134484227244851574",
-      "published_at": "2026-12-20T03:01:11Z",
-      "summary": "十九个小时了歸藏(guizang.ai)@op7418GPT-6.3 Astra 做游戏这块还是太强了！ 刚才让它用持续模式，把我用 Fable 5.2 做的《雾锁山门》做成完整的游戏 基本上一个现代的 Roguelike 俯视角游戏该有的东西，它都给做了，而且对这些工具的调用非常合理，整个表现力也强了超级多🔗 View Quoted Tweet💬26🔄1❤️24👀14812📊20⚡ Powered by xgo.ing"
     }
   ]
 }
