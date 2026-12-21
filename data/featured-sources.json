@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T16:29:52.999832Z",
+  "generated_at": "2026-12-21T23:12:08.451023Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 20,
+  "total_items": 32,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 233,
+      "duration_ms": 491,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -33,8 +33,8 @@
       "feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
-      "item_count": 216,
-      "duration_ms": 100,
+      "item_count": 217,
+      "duration_ms": 67,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 609,
+      "duration_ms": 952,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 883,
+      "duration_ms": 1296,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 793,
+      "duration_ms": 1106,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 2297,
+      "duration_ms": 609,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 2061,
+      "duration_ms": 316,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 14,
+      "duration_ms": 59,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 3184,
+      "duration_ms": 3000,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 3158,
+      "duration_ms": 1504,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,13 +184,35 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 13,
+      "total_items": 17,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
         "https://imjuya.github.io/juya-ai-daily/rss.xml"
       ],
       "items": [
+        {
+          "id": "6fd4ce402f27cddeb67eaa685e5f55388cb2b260",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "GPT-Ada 的介绍：https://t.co/h2OtOm6UPF",
+          "url": "https://x.com/op7418/status/2135049330910499119",
+          "published_at": "2026-12-21T16:26:42Z",
+          "summary": "GPT-Ada 的介绍：x.com/op7418/status/…歸藏(guizang.ai)@op7418OpenAI 掀桌子了！ 发布了新模型 GPT-Ada ，看他们公布的案例，这模型太牛了，但是会先对合作伙伴开放，我们用不上。 按照当前模型开放的时间来看，明年不管是上半年还是下半年，这个级别的模型是一定会向公众开放的。 当然它在某些层面可能会有阉割，但即便如此也已经很离谱了。 大家可以通过这个模型，畅想一下明年模型的能力。 看完这些案例感觉我现在做的都没意义，要贯彻大睡理论了。 物理或者是科学上的看不明白，但是他做那个游戏的精细程度真的很离谱。…"
+        },
+        {
+          "id": "4b67f8a13c12d374d8ed3ecfebc166afca12d6ab",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "Higgsfield 用 OpenAI 新发布的 GPT Ada  模型，4 小时就做了一个这样的游戏",
+          "url": "https://x.com/op7418/status/2135044586003419622",
+          "published_at": "2026-12-21T16:07:51Z",
+          "summary": "Higgsfield 用 OpenAI 新发布的 GPT Ada 模型，4 小时就做了一个这样的游戏Your browser does not support the video tag.🔗 View on Twitter💬35🔄11❤️208👀33259📊63⚡ Powered by xgo.ing"
+        },
         {
           "id": "2797511f18eebabbe38067c7c25357982e771503",
           "site_id": "featuredrss",
@@ -247,6 +269,28 @@
           "summary": "感谢 B站，上他们的 AI 玩法平台 TOY 的每周必玩了歸藏(guizang.ai)@op74186.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》 包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss Three.js + WebGL 2 + 手写 GLSL + Web Audio，整包 57M wuyin-shanmen.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View o…"
         },
         {
+          "id": "7b49242dcd6fd6557d40bb94ae316bee5e2dd615",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "阿真Irene",
+          "region": "domestic",
+          "title": "不用手动拉节点，我在TapNow客户端一口气测完三大热门模型！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzYzODgwNw%3D%3D&mid=2247499440&idx=1&sn=83d7c2119caf15d7dcb3a567ed3f0c91",
+          "published_at": "2026-12-21T09:21:00Z",
+          "summary": "新模型沉浸式体验。"
+        },
+        {
+          "id": "253ad7f265fb977c7b3e624155fac07810bc742b",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "卡尔的AI沃茨",
+          "region": "domestic",
+          "title": "完整解读斯坦福和Anthropic同天发的两份报告，AI进入大算账时代。",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247515045&idx=1&sn=86745604c123d8f9d0e1b81ebe993b13",
+          "published_at": "2026-12-21T06:17:00Z",
+          "summary": "别再纠结选哪个AI了"
+        },
+        {
           "id": "6d9addd3e9aa5194887dd9eb343509cf5f13353c",
           "site_id": "featuredrss",
           "site_name": "常看博主精选",
@@ -255,7 +299,7 @@
           "title": "文章版本在这里：https://t.co/ubsIUQv41P",
           "url": "https://x.com/op7418/status/2134867677437198793",
           "published_at": "2026-12-21T04:24:52Z",
-          "summary": "文章版本在这里：x.com/nexttokentv/st…Next Token｜词元之外@nexttokentvx.com/i/article/2134…🔗 View Quoted Tweet💬1🔄1❤️6👀2884📊2⚡ Powered by xgo.ing"
+          "summary": "文章版本在这里：x.com/nexttokentv/st…Next Token｜词元之外@nexttokentvx.com/i/article/2134…🔗 View Quoted Tweet💬1🔄1❤️6👀3073📊2⚡ Powered by xgo.ing"
         },
         {
           "id": "401fdebdd8fc6ecd49859c354e27bcaf149cf573",
@@ -266,7 +310,7 @@
           "title": "这一期的 Next Token 播客更新了\n\n我们聊了非常多关于 6.3 Astra 以及它带来的变化，还有我们几个人在实践过程中发现的一些小技巧\n\n还有就是如何迎接大许愿时代的到来",
           "url": "https://x.com/op7418/status/2134867621145370883",
           "published_at": "2026-12-21T04:24:39Z",
-          "summary": "这一期的 Next Token 播客更新了 我们聊了非常多关于 6.3 Astra 以及它带来的变化，还有我们几个人在实践过程中发现的一些小技巧 还有就是如何迎接大许愿时代的到来Next Token｜词元之外@nexttokentv世界已经进入许愿式编程的新时代了 什么是许愿式编程以及如何迎接这种新范式呢？ 这期我们聊了2个小时 给你一个全面的回答 youtube.com/watch?v=ux5dMC…🔗 View Quoted Tweet💬16🔄1❤️16👀5812📊13⚡ Powered by xgo.ing"
+          "summary": "这一期的 Next Token 播客更新了 我们聊了非常多关于 6.3 Astra 以及它带来的变化，还有我们几个人在实践过程中发现的一些小技巧 还有就是如何迎接大许愿时代的到来Next Token｜词元之外@nexttokentv世界已经进入许愿式编程的新时代了 什么是许愿式编程以及如何迎接这种新范式呢？ 这期我们聊了2个小时 给你一个全面的回答 youtube.com/watch?v=ux5dMC…🔗 View Quoted Tweet💬16🔄1❤️18👀6275📊13⚡ Powered by xgo.ing"
         },
         {
           "id": "1db2fb16afd256596dcfe5db5096471154c3a39c",
@@ -277,7 +321,7 @@
           "title": "很多人说 Codex 降智了，我自己感觉还好。\n\n我看都用 SVG 测试有没有降质，让他用 SVG 画了一张东京夜景\n\n提示词：用 SVG 画一个非常真实细节丰富的东京夜景",
           "url": "https://x.com/op7418/status/2134857355749908751",
           "published_at": "2026-12-21T03:43:51Z",
-          "summary": "很多人说 Codex 降智了，我自己感觉还好。 我看都用 SVG 测试有没有降质，让他用 SVG 画了一张东京夜景 提示词：用 SVG 画一个非常真实细节丰富的东京夜景💬56🔄2❤️58👀20297📊54⚡ Powered by xgo.ing"
+          "summary": "很多人说 Codex 降智了，我自己感觉还好。 我看都用 SVG 测试有没有降质，让他用 SVG 画了一张东京夜景 提示词：用 SVG 画一个非常真实细节丰富的东京夜景💬58🔄2❤️65👀22137📊56⚡ Powered by xgo.ing"
         },
         {
           "id": "2ca6f622d8ce264258d6036e9dc0fe1128d48210",
@@ -299,7 +343,7 @@
           "title": "@PlayOnTapTap 使用的其他 AI 产品包括 tripo 3D CLI、 即梦 CLI、Midjourney V9，以及 Suno",
           "url": "https://x.com/op7418/status/2134845188027945201",
           "published_at": "2026-12-21T02:55:30Z",
-          "summary": "@PlayOnTapTap 使用的其他 AI 产品包括 tripo 3D CLI、 即梦 CLI、Midjourney V9，以及 Suno💬2🔄0❤️11👀6673📊4⚡ Powered by xgo.ing"
+          "summary": "@PlayOnTapTap 使用的其他 AI 产品包括 tripo 3D CLI、 即梦 CLI、Midjourney V9，以及 Suno💬2🔄0❤️14👀7999📊5⚡ Powered by xgo.ing"
         },
         {
           "id": "60fe6ab3bdc4b5f5c743c7335eb02e55b6974e58",
@@ -310,7 +354,7 @@
           "title": "也已经上线 @PlayOnTapTap 可以在这里体验：\n\nhttps://t.co/oohJICpBoi",
           "url": "https://x.com/op7418/status/2134841723029434410",
           "published_at": "2026-12-21T02:41:44Z",
-          "summary": "也已经上线 @PlayOnTapTap 可以在这里体验： play.taptap.com/p/6m4xjs-gate-…💬2🔄0❤️8👀8253📊4⚡ Powered by xgo.ing"
+          "summary": "也已经上线 @PlayOnTapTap 可以在这里体验： play.taptap.com/p/6m4xjs-gate-…💬2🔄0❤️14👀10735📊6⚡ Powered by xgo.ing"
         },
         {
           "id": "6b2cd0c0733a21bd3dcd7d827786a7d796cc0840",
@@ -321,7 +365,7 @@
           "title": "6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》\n\n包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss\n\nT...",
           "url": "https://x.com/op7418/status/2134840940666003521",
           "published_at": "2026-12-21T02:38:38Z",
-          "summary": "6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》 包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss Three.js + WebGL 2 + 手写 GLSL + Web Audio，整包 57M wuyin-shanmen.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter💬190🔄74❤️847👀143912📊361⚡ Powered by xgo.i…"
+          "summary": "6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》 包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss Three.js + WebGL 2 + 手写 GLSL + Web Audio，整包 57M wuyin-shanmen.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter💬206🔄92❤️1018👀180542📊412⚡ Powered by xgo.…"
         },
         {
           "id": "3fcad216736550eb0387783d38ecc6d42bb03d27",
@@ -338,7 +382,7 @@
     },
     "global": {
       "label": "国外精选",
-      "total_items": 7,
+      "total_items": 15,
       "feed_total": 7,
       "ok_feeds": 5,
       "failed_feeds": [
@@ -346,6 +390,50 @@
         "rsshub://bilibili/user/video/385670211"
       ],
       "items": [
+        {
+          "id": "5fd837e1595a3c1c7d5913bc60eb47360cfd4e92",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google AI(@GoogleAI)",
+          "region": "global",
+          "title": "AI is often framed in future terms, but the advances our teams made in 2026 show how this technology...",
+          "url": "https://x.com/GoogleAI/status/2135124030265098310",
+          "published_at": "2026-12-21T21:23:32Z",
+          "summary": "AI is often framed in future terms, but the advances our teams made in 2026 show how this technology is already improving lives and accelerating progress. Our year in review — from frontier models, to scientific discovery, to a TPU in space, and beyond: blog.google/innovation-and…"
+        },
+        {
+          "id": "7f7b3a66db4cc651390bcff831f4719940e05954",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "OpenAI(@OpenAI)",
+          "region": "global",
+          "title": "During initial testing of GPT-6.2 Cyber, @gdb prompted the model to find an exploit in a popular dev...",
+          "url": "https://x.com/OpenAI/status/2135114765362180551",
+          "published_at": "2026-12-21T20:46:43Z",
+          "summary": "During initial testing of GPT-6.2 Cyber, @gdb prompted the model to find an exploit in a popular device running up-to-date software. The model wrote, tested, and installed a firmware patch, then verified the fix on device and drafted a report for disclosure to the vendor. That’s…"
+        },
+        {
+          "id": "d7551ca211486f37ee7441c97a30280d0bf516ec",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "OpenAI(@OpenAI)",
+          "region": "global",
+          "title": "Scan → Patch → Test → Ship\n\nAttackers can analyze a firmware update the moment it goes live. Securit...",
+          "url": "https://x.com/OpenAI/status/2135114767421653372",
+          "published_at": "2026-12-21T20:46:43Z",
+          "summary": "Scan → Patch → Test → Ship Attackers can analyze a firmware update the moment it goes live. Security teams can use GPT-6.2 Cyber through Daybreak Red and other models through Daybreak Blue to stay ahead of potential vulnerabilities before they’re released.Your browser does not su…"
+        },
+        {
+          "id": "e16edaa584571c31d836a3985646d63bdb933fcf",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "OpenAI(@OpenAI)",
+          "region": "global",
+          "title": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming thos...",
+          "url": "https://x.com/OpenAI/status/2135114759423078503",
+          "published_at": "2026-12-21T20:46:41Z",
+          "summary": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release. Working with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported. That’s…"
+        },
         {
           "id": "5ddc64f5609ac64d1e549c3442e0b24f9c759d16",
           "site_id": "featuredrss",
@@ -355,7 +443,7 @@
           "title": "GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with t...",
           "url": "https://x.com/OpenAI/status/2135014462595944703",
           "published_at": "2026-12-21T14:08:09Z",
-          "summary": "GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models. deploymentsafety.openai.com/gpt-ada💬9🔄10❤️465👀90410📊46⚡ Powered by xgo.ing"
+          "summary": "GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models. deploymentsafety.openai.com/gpt-ada💬11🔄41❤️1171👀302788📊115⚡ Powered by xgo.ing"
         },
         {
           "id": "c6bcaa3da1f6874867209db57b4ee7366fe793be",
@@ -377,7 +465,18 @@
           "title": "Starting with a written description, a Voyager model built this rally car scene in Blender, down to ...",
           "url": "https://x.com/OpenAI/status/2135014455620846027",
           "published_at": "2026-12-21T14:08:07Z",
-          "summary": "Starting with a written description, a Voyager model built this rally car scene in Blender, down to the way reflections shift as the driver turns their head.Your browser does not support the video tag.🔗 View on Twitter💬129🔄425❤️4930👀511296📊821⚡ Powered by xgo.ing"
+          "summary": "Starting with a written description, a Voyager model built this rally car scene in Blender, down to the way reflections shift as the driver turns their head.Your browser does not support the video tag.🔗 View on Twitter💬408🔄1229❤️14778👀3161699📊2590⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "76fbe072dcb3a0871167d4f2d4b9ea13c815b031",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "OpenAI(@OpenAI)",
+          "region": "global",
+          "title": "Partners will be able to use GPT-Ada in Codex, the API, and through our partner platforms. They can ...",
+          "url": "https://x.com/OpenAI/status/2135014450201866431",
+          "published_at": "2026-12-21T14:08:06Z",
+          "summary": "Partners will be able to use GPT-Ada in Codex, the API, and through our partner platforms. They can also work with our researchers on experiments using models still in development. GPT-Ada has already been expanding our understanding of the world and the universe. It’s helped phy…"
         },
         {
           "id": "1ba39a35c95b2f6921cee09ca6e8af5a8059fc14",
@@ -399,7 +498,7 @@
           "title": "Move your memories and chats over and see what you've been missing: https://t.co/rsyK98mAwo",
           "url": "https://x.com/GeminiApp/status/2134855404450623688",
           "published_at": "2026-12-21T03:36:06Z",
-          "summary": "Move your memories and chats over and see what you've been missing: gemini.google/import-memory💬3🔄3❤️69👀42320📊13⚡ Powered by xgo.ing"
+          "summary": "Move your memories and chats over and see what you've been missing: gemini.google/import-memory💬4🔄4❤️111👀64088📊19⚡ Powered by xgo.ing"
         },
         {
           "id": "8155d65e55883bfaacd84675baa97cc673515fc1",
@@ -421,12 +520,111 @@
           "title": "Moving to Gemini? You can bring your memories and chat history from another AI app with you. Here's ...",
           "url": "https://x.com/GeminiApp/status/2134855153945903390",
           "published_at": "2026-12-21T03:35:07Z",
-          "summary": "Moving to Gemini? You can bring your memories and chat history from another AI app with you. Here's how:Your browser does not support the video tag.💬291🔄457❤️5958👀593370📊1335⚡ Powered by xgo.ing"
+          "summary": "Moving to Gemini? You can bring your memories and chat history from another AI app with you. Here's how:Your browser does not support the video tag.💬379🔄753❤️9345👀1135197📊2211⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "dda1ead530f6423aad8acb3fbbd97dd64e95c257",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Anthropic Research",
+          "region": "global",
+          "title": "Sharing our current approach to aligning Claude",
+          "url": "https://www.anthropic.com/research/aligning-claude",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations."
+        },
+        {
+          "id": "96d0f45d87824c152f21bcb24bf77cfb7166c545",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Anthropic News",
+          "region": "global",
+          "title": "Updating Claude’s constitution",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude. Claude is becoming more capable and working with more autonomy, including in situations we can’t anticipate and on tasks humans may…"
+        },
+        {
+          "id": "7540a5ff15c356507ad12eb94191719da4a7aa1a",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Anthropic News",
+          "region": "global",
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "Claude Opus 5.6 and Claude Sonnet 5.6Skip introScroll down01Introduction02Benchmarks03Working with the models04Safety05AvailabilityPublishedDec 21, 2026CategoryAnnouncementsTopicsClaude OpusClaude Sonnet We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models fo…"
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "5fd837e1595a3c1c7d5913bc60eb47360cfd4e92",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google AI(@GoogleAI)",
+      "region": "global",
+      "title": "AI is often framed in future terms, but the advances our teams made in 2026 show how this technology...",
+      "url": "https://x.com/GoogleAI/status/2135124030265098310",
+      "published_at": "2026-12-21T21:23:32Z",
+      "summary": "AI is often framed in future terms, but the advances our teams made in 2026 show how this technology is already improving lives and accelerating progress. Our year in review — from frontier models, to scientific discovery, to a TPU in space, and beyond: blog.google/innovation-and…"
+    },
+    {
+      "id": "7f7b3a66db4cc651390bcff831f4719940e05954",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "OpenAI(@OpenAI)",
+      "region": "global",
+      "title": "During initial testing of GPT-6.2 Cyber, @gdb prompted the model to find an exploit in a popular dev...",
+      "url": "https://x.com/OpenAI/status/2135114765362180551",
+      "published_at": "2026-12-21T20:46:43Z",
+      "summary": "During initial testing of GPT-6.2 Cyber, @gdb prompted the model to find an exploit in a popular device running up-to-date software. The model wrote, tested, and installed a firmware patch, then verified the fix on device and drafted a report for disclosure to the vendor. That’s…"
+    },
+    {
+      "id": "d7551ca211486f37ee7441c97a30280d0bf516ec",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "OpenAI(@OpenAI)",
+      "region": "global",
+      "title": "Scan → Patch → Test → Ship\n\nAttackers can analyze a firmware update the moment it goes live. Securit...",
+      "url": "https://x.com/OpenAI/status/2135114767421653372",
+      "published_at": "2026-12-21T20:46:43Z",
+      "summary": "Scan → Patch → Test → Ship Attackers can analyze a firmware update the moment it goes live. Security teams can use GPT-6.2 Cyber through Daybreak Red and other models through Daybreak Blue to stay ahead of potential vulnerabilities before they’re released.Your browser does not su…"
+    },
+    {
+      "id": "e16edaa584571c31d836a3985646d63bdb933fcf",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "OpenAI(@OpenAI)",
+      "region": "global",
+      "title": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming thos...",
+      "url": "https://x.com/OpenAI/status/2135114759423078503",
+      "published_at": "2026-12-21T20:46:41Z",
+      "summary": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release. Working with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported. That’s…"
+    },
+    {
+      "id": "6fd4ce402f27cddeb67eaa685e5f55388cb2b260",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "GPT-Ada 的介绍：https://t.co/h2OtOm6UPF",
+      "url": "https://x.com/op7418/status/2135049330910499119",
+      "published_at": "2026-12-21T16:26:42Z",
+      "summary": "GPT-Ada 的介绍：x.com/op7418/status/…歸藏(guizang.ai)@op7418OpenAI 掀桌子了！ 发布了新模型 GPT-Ada ，看他们公布的案例，这模型太牛了，但是会先对合作伙伴开放，我们用不上。 按照当前模型开放的时间来看，明年不管是上半年还是下半年，这个级别的模型是一定会向公众开放的。 当然它在某些层面可能会有阉割，但即便如此也已经很离谱了。 大家可以通过这个模型，畅想一下明年模型的能力。 看完这些案例感觉我现在做的都没意义，要贯彻大睡理论了。 物理或者是科学上的看不明白，但是他做那个游戏的精细程度真的很离谱。…"
+    },
+    {
+      "id": "4b67f8a13c12d374d8ed3ecfebc166afca12d6ab",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "Higgsfield 用 OpenAI 新发布的 GPT Ada  模型，4 小时就做了一个这样的游戏",
+      "url": "https://x.com/op7418/status/2135044586003419622",
+      "published_at": "2026-12-21T16:07:51Z",
+      "summary": "Higgsfield 用 OpenAI 新发布的 GPT Ada 模型，4 小时就做了一个这样的游戏Your browser does not support the video tag.🔗 View on Twitter💬35🔄11❤️208👀33259📊63⚡ Powered by xgo.ing"
+    },
     {
       "id": "2797511f18eebabbe38067c7c25357982e771503",
       "site_id": "featuredrss",
@@ -469,7 +667,7 @@
       "title": "GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with t...",
       "url": "https://x.com/OpenAI/status/2135014462595944703",
       "published_at": "2026-12-21T14:08:09Z",
-      "summary": "GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models. deploymentsafety.openai.com/gpt-ada💬9🔄10❤️465👀90410📊46⚡ Powered by xgo.ing"
+      "summary": "GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models. deploymentsafety.openai.com/gpt-ada💬11🔄41❤️1171👀302788📊115⚡ Powered by xgo.ing"
     },
     {
       "id": "c6bcaa3da1f6874867209db57b4ee7366fe793be",
@@ -491,7 +689,18 @@
       "title": "Starting with a written description, a Voyager model built this rally car scene in Blender, down to ...",
       "url": "https://x.com/OpenAI/status/2135014455620846027",
       "published_at": "2026-12-21T14:08:07Z",
-      "summary": "Starting with a written description, a Voyager model built this rally car scene in Blender, down to the way reflections shift as the driver turns their head.Your browser does not support the video tag.🔗 View on Twitter💬129🔄425❤️4930👀511296📊821⚡ Powered by xgo.ing"
+      "summary": "Starting with a written description, a Voyager model built this rally car scene in Blender, down to the way reflections shift as the driver turns their head.Your browser does not support the video tag.🔗 View on Twitter💬408🔄1229❤️14778👀3161699📊2590⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "76fbe072dcb3a0871167d4f2d4b9ea13c815b031",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "OpenAI(@OpenAI)",
+      "region": "global",
+      "title": "Partners will be able to use GPT-Ada in Codex, the API, and through our partner platforms. They can ...",
+      "url": "https://x.com/OpenAI/status/2135014450201866431",
+      "published_at": "2026-12-21T14:08:06Z",
+      "summary": "Partners will be able to use GPT-Ada in Codex, the API, and through our partner platforms. They can also work with our researchers on experiments using models still in development. GPT-Ada has already been expanding our understanding of the world and the universe. It’s helped phy…"
     },
     {
       "id": "1ba39a35c95b2f6921cee09ca6e8af5a8059fc14",
@@ -527,6 +736,28 @@
       "summary": "感谢 B站，上他们的 AI 玩法平台 TOY 的每周必玩了歸藏(guizang.ai)@op74186.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》 包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss Three.js + WebGL 2 + 手写 GLSL + Web Audio，整包 57M wuyin-shanmen.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View o…"
     },
     {
+      "id": "7b49242dcd6fd6557d40bb94ae316bee5e2dd615",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "阿真Irene",
+      "region": "domestic",
+      "title": "不用手动拉节点，我在TapNow客户端一口气测完三大热门模型！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzYzODgwNw%3D%3D&mid=2247499440&idx=1&sn=83d7c2119caf15d7dcb3a567ed3f0c91",
+      "published_at": "2026-12-21T09:21:00Z",
+      "summary": "新模型沉浸式体验。"
+    },
+    {
+      "id": "253ad7f265fb977c7b3e624155fac07810bc742b",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "卡尔的AI沃茨",
+      "region": "domestic",
+      "title": "完整解读斯坦福和Anthropic同天发的两份报告，AI进入大算账时代。",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247515045&idx=1&sn=86745604c123d8f9d0e1b81ebe993b13",
+      "published_at": "2026-12-21T06:17:00Z",
+      "summary": "别再纠结选哪个AI了"
+    },
+    {
       "id": "6d9addd3e9aa5194887dd9eb343509cf5f13353c",
       "site_id": "featuredrss",
       "site_name": "常看博主精选",
@@ -535,7 +766,7 @@
       "title": "文章版本在这里：https://t.co/ubsIUQv41P",
       "url": "https://x.com/op7418/status/2134867677437198793",
       "published_at": "2026-12-21T04:24:52Z",
-      "summary": "文章版本在这里：x.com/nexttokentv/st…Next Token｜词元之外@nexttokentvx.com/i/article/2134…🔗 View Quoted Tweet💬1🔄1❤️6👀2884📊2⚡ Powered by xgo.ing"
+      "summary": "文章版本在这里：x.com/nexttokentv/st…Next Token｜词元之外@nexttokentvx.com/i/article/2134…🔗 View Quoted Tweet💬1🔄1❤️6👀3073📊2⚡ Powered by xgo.ing"
     },
     {
       "id": "401fdebdd8fc6ecd49859c354e27bcaf149cf573",
@@ -546,7 +777,7 @@
       "title": "这一期的 Next Token 播客更新了\n\n我们聊了非常多关于 6.3 Astra 以及它带来的变化，还有我们几个人在实践过程中发现的一些小技巧\n\n还有就是如何迎接大许愿时代的到来",
       "url": "https://x.com/op7418/status/2134867621145370883",
       "published_at": "2026-12-21T04:24:39Z",
-      "summary": "这一期的 Next Token 播客更新了 我们聊了非常多关于 6.3 Astra 以及它带来的变化，还有我们几个人在实践过程中发现的一些小技巧 还有就是如何迎接大许愿时代的到来Next Token｜词元之外@nexttokentv世界已经进入许愿式编程的新时代了 什么是许愿式编程以及如何迎接这种新范式呢？ 这期我们聊了2个小时 给你一个全面的回答 youtube.com/watch?v=ux5dMC…🔗 View Quoted Tweet💬16🔄1❤️16👀5812📊13⚡ Powered by xgo.ing"
+      "summary": "这一期的 Next Token 播客更新了 我们聊了非常多关于 6.3 Astra 以及它带来的变化，还有我们几个人在实践过程中发现的一些小技巧 还有就是如何迎接大许愿时代的到来Next Token｜词元之外@nexttokentv世界已经进入许愿式编程的新时代了 什么是许愿式编程以及如何迎接这种新范式呢？ 这期我们聊了2个小时 给你一个全面的回答 youtube.com/watch?v=ux5dMC…🔗 View Quoted Tweet💬16🔄1❤️18👀6275📊13⚡ Powered by xgo.ing"
     },
     {
       "id": "1db2fb16afd256596dcfe5db5096471154c3a39c",
@@ -557,7 +788,7 @@
       "title": "很多人说 Codex 降智了，我自己感觉还好。\n\n我看都用 SVG 测试有没有降质，让他用 SVG 画了一张东京夜景\n\n提示词：用 SVG 画一个非常真实细节丰富的东京夜景",
       "url": "https://x.com/op7418/status/2134857355749908751",
       "published_at": "2026-12-21T03:43:51Z",
-      "summary": "很多人说 Codex 降智了，我自己感觉还好。 我看都用 SVG 测试有没有降质，让他用 SVG 画了一张东京夜景 提示词：用 SVG 画一个非常真实细节丰富的东京夜景💬56🔄2❤️58👀20297📊54⚡ Powered by xgo.ing"
+      "summary": "很多人说 Codex 降智了，我自己感觉还好。 我看都用 SVG 测试有没有降质，让他用 SVG 画了一张东京夜景 提示词：用 SVG 画一个非常真实细节丰富的东京夜景💬58🔄2❤️65👀22137📊56⚡ Powered by xgo.ing"
     },
     {
       "id": "3efb9990ffc6ec40861fc865b9a5cb36e2976399",
@@ -568,7 +799,7 @@
       "title": "Move your memories and chats over and see what you've been missing: https://t.co/rsyK98mAwo",
       "url": "https://x.com/GeminiApp/status/2134855404450623688",
       "published_at": "2026-12-21T03:36:06Z",
-      "summary": "Move your memories and chats over and see what you've been missing: gemini.google/import-memory💬3🔄3❤️69👀42320📊13⚡ Powered by xgo.ing"
+      "summary": "Move your memories and chats over and see what you've been missing: gemini.google/import-memory💬4🔄4❤️111👀64088📊19⚡ Powered by xgo.ing"
     },
     {
       "id": "8155d65e55883bfaacd84675baa97cc673515fc1",
@@ -590,7 +821,7 @@
       "title": "Moving to Gemini? You can bring your memories and chat history from another AI app with you. Here's ...",
       "url": "https://x.com/GeminiApp/status/2134855153945903390",
       "published_at": "2026-12-21T03:35:07Z",
-      "summary": "Moving to Gemini? You can bring your memories and chat history from another AI app with you. Here's how:Your browser does not support the video tag.💬291🔄457❤️5958👀593370📊1335⚡ Powered by xgo.ing"
+      "summary": "Moving to Gemini? You can bring your memories and chat history from another AI app with you. Here's how:Your browser does not support the video tag.💬379🔄753❤️9345👀1135197📊2211⚡ Powered by xgo.ing"
     },
     {
       "id": "2ca6f622d8ce264258d6036e9dc0fe1128d48210",
@@ -612,7 +843,7 @@
       "title": "@PlayOnTapTap 使用的其他 AI 产品包括 tripo 3D CLI、 即梦 CLI、Midjourney V9，以及 Suno",
       "url": "https://x.com/op7418/status/2134845188027945201",
       "published_at": "2026-12-21T02:55:30Z",
-      "summary": "@PlayOnTapTap 使用的其他 AI 产品包括 tripo 3D CLI、 即梦 CLI、Midjourney V9，以及 Suno💬2🔄0❤️11👀6673📊4⚡ Powered by xgo.ing"
+      "summary": "@PlayOnTapTap 使用的其他 AI 产品包括 tripo 3D CLI、 即梦 CLI、Midjourney V9，以及 Suno💬2🔄0❤️14👀7999📊5⚡ Powered by xgo.ing"
     },
     {
       "id": "60fe6ab3bdc4b5f5c743c7335eb02e55b6974e58",
@@ -623,7 +854,7 @@
       "title": "也已经上线 @PlayOnTapTap 可以在这里体验：\n\nhttps://t.co/oohJICpBoi",
       "url": "https://x.com/op7418/status/2134841723029434410",
       "published_at": "2026-12-21T02:41:44Z",
-      "summary": "也已经上线 @PlayOnTapTap 可以在这里体验： play.taptap.com/p/6m4xjs-gate-…💬2🔄0❤️8👀8253📊4⚡ Powered by xgo.ing"
+      "summary": "也已经上线 @PlayOnTapTap 可以在这里体验： play.taptap.com/p/6m4xjs-gate-…💬2🔄0❤️14👀10735📊6⚡ Powered by xgo.ing"
     },
     {
       "id": "6b2cd0c0733a21bd3dcd7d827786a7d796cc0840",
@@ -634,7 +865,40 @@
       "title": "6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》\n\n包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss\n\nT...",
       "url": "https://x.com/op7418/status/2134840940666003521",
       "published_at": "2026-12-21T02:38:38Z",
-      "summary": "6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》 包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss Three.js + WebGL 2 + 手写 GLSL + Web Audio，整包 57M wuyin-shanmen.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter💬190🔄74❤️847👀143912📊361⚡ Powered by xgo.i…"
+      "summary": "6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》 包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss Three.js + WebGL 2 + 手写 GLSL + Web Audio，整包 57M wuyin-shanmen.op7418.chatgpt.siteYour browser does not support the video tag.🔗 View on Twitter💬206🔄92❤️1018👀180542📊412⚡ Powered by xgo.…"
+    },
+    {
+      "id": "dda1ead530f6423aad8acb3fbbd97dd64e95c257",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Anthropic Research",
+      "region": "global",
+      "title": "Sharing our current approach to aligning Claude",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations."
+    },
+    {
+      "id": "96d0f45d87824c152f21bcb24bf77cfb7166c545",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Anthropic News",
+      "region": "global",
+      "title": "Updating Claude’s constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude. Claude is becoming more capable and working with more autonomy, including in situations we can’t anticipate and on tasks humans may…"
+    },
+    {
+      "id": "7540a5ff15c356507ad12eb94191719da4a7aa1a",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Anthropic News",
+      "region": "global",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "Claude Opus 5.6 and Claude Sonnet 5.6Skip introScroll down01Introduction02Benchmarks03Working with the models04Safety05AvailabilityPublishedDec 21, 2026CategoryAnnouncementsTopicsClaude OpusClaude Sonnet We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models fo…"
     },
     {
       "id": "3fcad216736550eb0387783d38ecc6d42bb03d27",
