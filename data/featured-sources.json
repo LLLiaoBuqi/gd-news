@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T11:42:40.449879Z",
+  "generated_at": "2026-12-23T18:31:18.971462Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 10,
+  "total_items": 17,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1231,
+      "duration_ms": 851,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 219,
-      "duration_ms": 76,
+      "duration_ms": 146,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 714,
+      "duration_ms": 1132,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1237,
+      "duration_ms": 1318,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 712,
+      "duration_ms": 969,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 559,
+      "duration_ms": 396,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 435,
+      "duration_ms": 856,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 77,
+      "duration_ms": 128,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 3012,
+      "duration_ms": 3006,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1754,
+      "duration_ms": 1377,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,13 +184,35 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 3,
+      "total_items": 4,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
         "https://imjuya.github.io/juya-ai-daily/rss.xml"
       ],
       "items": [
+        {
+          "id": "01dcfea2cb7f48002e4d6dff27dddd1ab9205e75",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "卡尔的AI沃茨",
+          "region": "domestic",
+          "title": "实测Claude Opus 5.6和Sonnet 5.6，无法复刻的GPT-6.3 Astra奇迹。",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247515177&idx=1&sn=7a909178b1c50b7bf4e094e3b45cf09d",
+          "published_at": "2026-12-23T07:29:00Z",
+          "summary": "A社要不尝试申请一下GPT Ada的使用权限吧"
+        },
+        {
+          "id": "e3e2fefdbaa51ccd267f1673456437f06e27b671",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "阿真Irene",
+          "region": "domestic",
+          "title": "写完提示词自动匹配视频模型？这可能是年底最实用的功能了。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzYzODgwNw%3D%3D&mid=2247499491&idx=1&sn=a5938145a9982476e59a10b737da66d4",
+          "published_at": "2026-12-23T06:50:00Z",
+          "summary": "专治AI视频模型选择困难症。"
+        },
         {
           "id": "3855b80841e53fbba0d0c7cd7fbbfe9947b8410c",
           "site_id": "featuredrss",
@@ -212,23 +234,12 @@
           "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689723&idx=1&sn=8f641be54163559cd36b9cc6c6b68ef8",
           "published_at": "2026-12-22T23:56:00Z",
           "summary": "未知的未知"
-        },
-        {
-          "id": "86378826f25ea3fbf9bed33a93e81ed00f3378d6",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "用了一下这几天很火的提示词，AI 可能比我们自己还要了解我们\n\n多一个视角看自己挺好的，它举的下面这个例子确实可以更好的体现今年的 AI 和我自己的发展\n\n看完确实没忍住，眼睛尿尿了\n\n尤其最后一句确...",
-          "url": "https://x.com/op7418/status/2135417868393340992",
-          "published_at": "2026-12-22T16:51:08Z",
-          "summary": "用了一下这几天很火的提示词，AI 可能比我们自己还要了解我们 多一个视角看自己挺好的，它举的下面这个例子确实可以更好的体现今年的 AI 和我自己的发展 看完确实没忍住，眼睛尿尿了 尤其最后一句确实让我想起了，十几年前那个在宿舍临摹别人拟物图标的那个人，他如果知道十几年后的自己，已经能一个人做这么多事情应该也会很意外吧 如果你常用的是 Codex 而不是 ChatGPT 可以试试图二的提示词💬77🔄22❤️217👀43463📊137⚡ Powered by xgo.ing"
         }
       ]
     },
     "global": {
       "label": "国外精选",
-      "total_items": 7,
+      "total_items": 13,
       "feed_total": 7,
       "ok_feeds": 5,
       "failed_feeds": [
@@ -236,6 +247,72 @@
         "rsshub://bilibili/user/video/385670211"
       ],
       "items": [
+        {
+          "id": "7fe23b8bfe6a926e3f3a8dc6084747a02cc7a39d",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "OpenAI(@OpenAI)",
+          "region": "global",
+          "title": "There may be a few seconds of your film you’d happily spend a month on. Those few seconds may be why...",
+          "url": "https://x.com/OpenAI/status/2135793251282260248",
+          "published_at": "2026-12-23T17:42:46Z",
+          "summary": "There may be a few seconds of your film you’d happily spend a month on. Those few seconds may be why you wanted to make it. We want artists to be able to ask for help with the work surrounding those moments and still make every frame by hand if they choose. As we continue this re…"
+        },
+        {
+          "id": "eb995d8e06405360e58607833891119521d4d834",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "OpenAI(@OpenAI)",
+          "region": "global",
+          "title": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everythi...",
+          "url": "https://x.com/OpenAI/status/2135793213541896601",
+          "published_at": "2026-12-23T17:42:37Z",
+          "summary": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh.Your browser does not support the video tag.🔗 View on Twitter💬1🔄4❤️85👀13397📊9⚡ Powered…"
+        },
+        {
+          "id": "0ebb4bd30541202b33eb492a018e01f9e03eb433",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "OpenAI(@OpenAI)",
+          "region": "global",
+          "title": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager...",
+          "url": "https://x.com/OpenAI/status/2135793003688288338",
+          "published_at": "2026-12-23T17:41:47Z",
+          "summary": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models. openai.com/index/animatin…Your browser does not support the video tag.🔗 View on Twitter💬492🔄319❤️4424👀224156📊918⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "4ef1051dd0cc0d7f43cc217ac47d9897877ee5c4",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google AI(@GoogleAI)",
+          "region": "global",
+          "title": "What does this actually mean for researchers? \n\nBy speeding up widely used open-source simulators (c...",
+          "url": "https://x.com/GoogleAI/status/2135783417468039168",
+          "published_at": "2026-12-23T17:03:42Z",
+          "summary": "What does this actually mean for researchers? By speeding up widely used open-source simulators (cutting run times by up to 54% on average), these updates free up ~2.5 billion hours of computing time a year. In practice, that opens the door to work that used to be too slow or exp…"
+        },
+        {
+          "id": "7281e79ef4469c65ad5c06d8f48abc850bebccb6",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google AI(@GoogleAI)",
+          "region": "global",
+          "title": "Here's a closer look at the simulators getting a boost:\n\n— Adaptive Poisson-Boltzmann Solver (APBS):...",
+          "url": "https://x.com/GoogleAI/status/2135783419682398416",
+          "published_at": "2026-12-23T17:03:42Z",
+          "summary": "Here's a closer look at the simulators getting a boost: — Adaptive Poisson-Boltzmann Solver (APBS): Used to map how molecules interact in medicine design — Weather Research and Forecasting Model (WRF): Used to predict storms, winds, and local weather — Community Earth System Mode…"
+        },
+        {
+          "id": "299d9cabb0dbd3cc6eb407e24b1fc7bcd1099209",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "Google AI(@GoogleAI)",
+          "region": "global",
+          "title": "Scientists are using Gemini models in @Antigravity to speed up everyday research across quantum phys...",
+          "url": "https://x.com/GoogleAI/status/2135783414573801548",
+          "published_at": "2026-12-23T17:03:41Z",
+          "summary": "Scientists are using Gemini models in @Antigravity to speed up everyday research across quantum physics, scientific software, and biology. So, what do those advancements actually look like? — Protein mapping: Helping @GoogleDeepMind's AlphaFold 3 get better at mapping the tricky,…"
+        },
         {
           "id": "48c7c4f61b70a69ec0651d30dac1fbb26ea2b3e8",
           "site_id": "featuredrss",
@@ -289,7 +366,7 @@
           "title": "We’ve added two new datasets to ChatGPT for Financial Services.\n\nCompare earnings with LSEG I/B/E/S ...",
           "url": "https://x.com/OpenAI/status/2135466171248025862",
           "published_at": "2026-12-22T20:03:04Z",
-          "summary": "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations. Use Grata Intelligence to compare potential acquisition targets by ownership and estimated revenue.💬8🔄16❤️293👀10216…"
+          "summary": "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations. Use Grata Intelligence to compare potential acquisition targets by ownership and estimated revenue.💬9🔄18❤️343👀11969…"
         },
         {
           "id": "b4e88c29723b784fc63c88c27364a822d79f7c76",
@@ -317,6 +394,94 @@
     }
   },
   "items": [
+    {
+      "id": "7fe23b8bfe6a926e3f3a8dc6084747a02cc7a39d",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "OpenAI(@OpenAI)",
+      "region": "global",
+      "title": "There may be a few seconds of your film you’d happily spend a month on. Those few seconds may be why...",
+      "url": "https://x.com/OpenAI/status/2135793251282260248",
+      "published_at": "2026-12-23T17:42:46Z",
+      "summary": "There may be a few seconds of your film you’d happily spend a month on. Those few seconds may be why you wanted to make it. We want artists to be able to ask for help with the work surrounding those moments and still make every frame by hand if they choose. As we continue this re…"
+    },
+    {
+      "id": "eb995d8e06405360e58607833891119521d4d834",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "OpenAI(@OpenAI)",
+      "region": "global",
+      "title": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everythi...",
+      "url": "https://x.com/OpenAI/status/2135793213541896601",
+      "published_at": "2026-12-23T17:42:37Z",
+      "summary": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh.Your browser does not support the video tag.🔗 View on Twitter💬1🔄4❤️85👀13397📊9⚡ Powered…"
+    },
+    {
+      "id": "0ebb4bd30541202b33eb492a018e01f9e03eb433",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "OpenAI(@OpenAI)",
+      "region": "global",
+      "title": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager...",
+      "url": "https://x.com/OpenAI/status/2135793003688288338",
+      "published_at": "2026-12-23T17:41:47Z",
+      "summary": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models. openai.com/index/animatin…Your browser does not support the video tag.🔗 View on Twitter💬492🔄319❤️4424👀224156📊918⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "4ef1051dd0cc0d7f43cc217ac47d9897877ee5c4",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google AI(@GoogleAI)",
+      "region": "global",
+      "title": "What does this actually mean for researchers? \n\nBy speeding up widely used open-source simulators (c...",
+      "url": "https://x.com/GoogleAI/status/2135783417468039168",
+      "published_at": "2026-12-23T17:03:42Z",
+      "summary": "What does this actually mean for researchers? By speeding up widely used open-source simulators (cutting run times by up to 54% on average), these updates free up ~2.5 billion hours of computing time a year. In practice, that opens the door to work that used to be too slow or exp…"
+    },
+    {
+      "id": "7281e79ef4469c65ad5c06d8f48abc850bebccb6",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google AI(@GoogleAI)",
+      "region": "global",
+      "title": "Here's a closer look at the simulators getting a boost:\n\n— Adaptive Poisson-Boltzmann Solver (APBS):...",
+      "url": "https://x.com/GoogleAI/status/2135783419682398416",
+      "published_at": "2026-12-23T17:03:42Z",
+      "summary": "Here's a closer look at the simulators getting a boost: — Adaptive Poisson-Boltzmann Solver (APBS): Used to map how molecules interact in medicine design — Weather Research and Forecasting Model (WRF): Used to predict storms, winds, and local weather — Community Earth System Mode…"
+    },
+    {
+      "id": "299d9cabb0dbd3cc6eb407e24b1fc7bcd1099209",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "Google AI(@GoogleAI)",
+      "region": "global",
+      "title": "Scientists are using Gemini models in @Antigravity to speed up everyday research across quantum phys...",
+      "url": "https://x.com/GoogleAI/status/2135783414573801548",
+      "published_at": "2026-12-23T17:03:41Z",
+      "summary": "Scientists are using Gemini models in @Antigravity to speed up everyday research across quantum physics, scientific software, and biology. So, what do those advancements actually look like? — Protein mapping: Helping @GoogleDeepMind's AlphaFold 3 get better at mapping the tricky,…"
+    },
+    {
+      "id": "01dcfea2cb7f48002e4d6dff27dddd1ab9205e75",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "卡尔的AI沃茨",
+      "region": "domestic",
+      "title": "实测Claude Opus 5.6和Sonnet 5.6，无法复刻的GPT-6.3 Astra奇迹。",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247515177&idx=1&sn=7a909178b1c50b7bf4e094e3b45cf09d",
+      "published_at": "2026-12-23T07:29:00Z",
+      "summary": "A社要不尝试申请一下GPT Ada的使用权限吧"
+    },
+    {
+      "id": "e3e2fefdbaa51ccd267f1673456437f06e27b671",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "阿真Irene",
+      "region": "domestic",
+      "title": "写完提示词自动匹配视频模型？这可能是年底最实用的功能了。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzYzODgwNw%3D%3D&mid=2247499491&idx=1&sn=a5938145a9982476e59a10b737da66d4",
+      "published_at": "2026-12-23T06:50:00Z",
+      "summary": "专治AI视频模型选择困难症。"
+    },
     {
       "id": "3855b80841e53fbba0d0c7cd7fbbfe9947b8410c",
       "site_id": "featuredrss",
@@ -392,7 +557,7 @@
       "title": "We’ve added two new datasets to ChatGPT for Financial Services.\n\nCompare earnings with LSEG I/B/E/S ...",
       "url": "https://x.com/OpenAI/status/2135466171248025862",
       "published_at": "2026-12-22T20:03:04Z",
-      "summary": "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations. Use Grata Intelligence to compare potential acquisition targets by ownership and estimated revenue.💬8🔄16❤️293👀10216…"
+      "summary": "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations. Use Grata Intelligence to compare potential acquisition targets by ownership and estimated revenue.💬9🔄18❤️343👀11969…"
     },
     {
       "id": "b4e88c29723b784fc63c88c27364a822d79f7c76",
@@ -415,17 +580,6 @@
       "url": "https://x.com/OpenAI/status/2135455971493441626",
       "published_at": "2026-12-22T19:22:33Z",
       "summary": "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities. This update describes how our process has evolved, along with a redacted safety case from our mo…"
-    },
-    {
-      "id": "86378826f25ea3fbf9bed33a93e81ed00f3378d6",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "用了一下这几天很火的提示词，AI 可能比我们自己还要了解我们\n\n多一个视角看自己挺好的，它举的下面这个例子确实可以更好的体现今年的 AI 和我自己的发展\n\n看完确实没忍住，眼睛尿尿了\n\n尤其最后一句确...",
-      "url": "https://x.com/op7418/status/2135417868393340992",
-      "published_at": "2026-12-22T16:51:08Z",
-      "summary": "用了一下这几天很火的提示词，AI 可能比我们自己还要了解我们 多一个视角看自己挺好的，它举的下面这个例子确实可以更好的体现今年的 AI 和我自己的发展 看完确实没忍住，眼睛尿尿了 尤其最后一句确实让我想起了，十几年前那个在宿舍临摹别人拟物图标的那个人，他如果知道十几年后的自己，已经能一个人做这么多事情应该也会很意外吧 如果你常用的是 Codex 而不是 ChatGPT 可以试试图二的提示词💬77🔄22❤️217👀43463📊137⚡ Powered by xgo.ing"
     }
   ]
 }
