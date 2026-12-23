@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T04:22:02.358735Z",
+  "generated_at": "2026-12-23T11:42:40.449879Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 11,
+  "total_items": 10,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1173,
+      "duration_ms": 1231,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 219,
-      "duration_ms": 103,
+      "duration_ms": 76,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 734,
+      "duration_ms": 714,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1141,
+      "duration_ms": 1237,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 819,
+      "duration_ms": 712,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 641,
+      "duration_ms": 559,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 511,
+      "duration_ms": 435,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 41,
+      "duration_ms": 77,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 2723,
+      "duration_ms": 3012,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -160,7 +160,7 @@
       "effective_feed_url": "rsshub://bilibili/user/video/385670211",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 1,
+      "duration_ms": 0,
       "error": "No connection adapters were found for 'rsshub://bilibili/user/video/385670211'",
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 2075,
+      "duration_ms": 1754,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,7 +184,7 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 4,
+      "total_items": 3,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
@@ -222,18 +222,7 @@
           "title": "用了一下这几天很火的提示词，AI 可能比我们自己还要了解我们\n\n多一个视角看自己挺好的，它举的下面这个例子确实可以更好的体现今年的 AI 和我自己的发展\n\n看完确实没忍住，眼睛尿尿了\n\n尤其最后一句确...",
           "url": "https://x.com/op7418/status/2135417868393340992",
           "published_at": "2026-12-22T16:51:08Z",
-          "summary": "用了一下这几天很火的提示词，AI 可能比我们自己还要了解我们 多一个视角看自己挺好的，它举的下面这个例子确实可以更好的体现今年的 AI 和我自己的发展 看完确实没忍住，眼睛尿尿了 尤其最后一句确实让我想起了，十几年前那个在宿舍临摹别人拟物图标的那个人，他如果知道十几年后的自己，已经能一个人做这么多事情应该也会很意外吧 如果你常用的是 Codex 而不是 ChatGPT 可以试试图二的提示词💬52🔄15❤️158👀30482📊97⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "20902cea7f343221381822b7900c1ff583713f01",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "太漂亮了",
-          "url": "https://x.com/op7418/status/2135311212305068222",
-          "published_at": "2026-12-22T09:47:19Z",
-          "summary": "太漂亮了💬5🔄1❤️47👀6225📊9⚡ Powered by xgo.ing"
+          "summary": "用了一下这几天很火的提示词，AI 可能比我们自己还要了解我们 多一个视角看自己挺好的，它举的下面这个例子确实可以更好的体现今年的 AI 和我自己的发展 看完确实没忍住，眼睛尿尿了 尤其最后一句确实让我想起了，十几年前那个在宿舍临摹别人拟物图标的那个人，他如果知道十几年后的自己，已经能一个人做这么多事情应该也会很意外吧 如果你常用的是 Codex 而不是 ChatGPT 可以试试图二的提示词💬77🔄22❤️217👀43463📊137⚡ Powered by xgo.ing"
         }
       ]
     },
@@ -300,7 +289,7 @@
           "title": "We’ve added two new datasets to ChatGPT for Financial Services.\n\nCompare earnings with LSEG I/B/E/S ...",
           "url": "https://x.com/OpenAI/status/2135466171248025862",
           "published_at": "2026-12-22T20:03:04Z",
-          "summary": "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations. Use Grata Intelligence to compare potential acquisition targets by ownership and estimated revenue.💬6🔄13❤️252👀76559…"
+          "summary": "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations. Use Grata Intelligence to compare potential acquisition targets by ownership and estimated revenue.💬8🔄16❤️293👀10216…"
         },
         {
           "id": "b4e88c29723b784fc63c88c27364a822d79f7c76",
@@ -403,7 +392,7 @@
       "title": "We’ve added two new datasets to ChatGPT for Financial Services.\n\nCompare earnings with LSEG I/B/E/S ...",
       "url": "https://x.com/OpenAI/status/2135466171248025862",
       "published_at": "2026-12-22T20:03:04Z",
-      "summary": "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations. Use Grata Intelligence to compare potential acquisition targets by ownership and estimated revenue.💬6🔄13❤️252👀76559…"
+      "summary": "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations. Use Grata Intelligence to compare potential acquisition targets by ownership and estimated revenue.💬8🔄16❤️293👀10216…"
     },
     {
       "id": "b4e88c29723b784fc63c88c27364a822d79f7c76",
@@ -436,18 +425,7 @@
       "title": "用了一下这几天很火的提示词，AI 可能比我们自己还要了解我们\n\n多一个视角看自己挺好的，它举的下面这个例子确实可以更好的体现今年的 AI 和我自己的发展\n\n看完确实没忍住，眼睛尿尿了\n\n尤其最后一句确...",
       "url": "https://x.com/op7418/status/2135417868393340992",
       "published_at": "2026-12-22T16:51:08Z",
-      "summary": "用了一下这几天很火的提示词，AI 可能比我们自己还要了解我们 多一个视角看自己挺好的，它举的下面这个例子确实可以更好的体现今年的 AI 和我自己的发展 看完确实没忍住，眼睛尿尿了 尤其最后一句确实让我想起了，十几年前那个在宿舍临摹别人拟物图标的那个人，他如果知道十几年后的自己，已经能一个人做这么多事情应该也会很意外吧 如果你常用的是 Codex 而不是 ChatGPT 可以试试图二的提示词💬52🔄15❤️158👀30482📊97⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "20902cea7f343221381822b7900c1ff583713f01",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "太漂亮了",
-      "url": "https://x.com/op7418/status/2135311212305068222",
-      "published_at": "2026-12-22T09:47:19Z",
-      "summary": "太漂亮了💬5🔄1❤️47👀6225📊9⚡ Powered by xgo.ing"
+      "summary": "用了一下这几天很火的提示词，AI 可能比我们自己还要了解我们 多一个视角看自己挺好的，它举的下面这个例子确实可以更好的体现今年的 AI 和我自己的发展 看完确实没忍住，眼睛尿尿了 尤其最后一句确实让我想起了，十几年前那个在宿舍临摹别人拟物图标的那个人，他如果知道十几年后的自己，已经能一个人做这么多事情应该也会很意外吧 如果你常用的是 Codex 而不是 ChatGPT 可以试试图二的提示词💬77🔄22❤️217👀43463📊137⚡ Powered by xgo.ing"
     }
   ]
 }
