@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T23:37:32.173626Z",
+  "generated_at": "2026-12-24T04:29:44.174567Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 11,
+  "total_items": 8,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 348,
+      "duration_ms": 1281,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 220,
-      "duration_ms": 86,
+      "duration_ms": 73,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1206,
+      "duration_ms": 1018,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1340,
+      "duration_ms": 978,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1052,
+      "duration_ms": 862,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 566,
+      "duration_ms": 1217,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 772,
+      "duration_ms": 905,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 29,
+      "duration_ms": 75,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 3013,
+      "duration_ms": 2927,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1627,
+      "duration_ms": 778,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,7 +184,7 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 4,
+      "total_items": 2,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
@@ -212,34 +212,12 @@
           "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzYzODgwNw%3D%3D&mid=2247499491&idx=1&sn=a5938145a9982476e59a10b737da66d4",
           "published_at": "2026-12-23T06:50:00Z",
           "summary": "专治AI视频模型选择困难症。"
-        },
-        {
-          "id": "3855b80841e53fbba0d0c7cd7fbbfe9947b8410c",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "这些天感觉整个科技一下跃进了好多倍，星舰首次实现了一二级整体回收",
-          "url": "https://x.com/op7418/status/2135562464381247700",
-          "published_at": "2026-12-23T02:25:42Z",
-          "summary": "这些天感觉整个科技一下跃进了好多倍，星舰首次实现了一二级整体回收Elon Musk@elonmuskToday marks the first time in history that an orbital rocket has been recovered in its entirety!! Both ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multipl…"
-        },
-        {
-          "id": "ca52dd3f79e33a6d997979fb355525e99340a06b",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "数字生命卡兹克",
-          "region": "domestic",
-          "title": "分享一个我连用了20天的Prompt，让AI每天主动帮你打破认知盲区。",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689723&idx=1&sn=8f641be54163559cd36b9cc6c6b68ef8",
-          "published_at": "2026-12-22T23:56:00Z",
-          "summary": "未知的未知"
         }
       ]
     },
     "global": {
       "label": "国外精选",
-      "total_items": 7,
+      "total_items": 6,
       "feed_total": 7,
       "ok_feeds": 5,
       "failed_feeds": [
@@ -267,7 +245,7 @@
           "title": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everythi...",
           "url": "https://x.com/OpenAI/status/2135793213541896601",
           "published_at": "2026-12-23T17:42:37Z",
-          "summary": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh.Your browser does not support the video tag.🔗 View on Twitter💬4🔄15❤️422👀61961📊44⚡ Powe…"
+          "summary": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh.Your browser does not support the video tag.🔗 View on Twitter💬6🔄21❤️507👀83164📊54⚡ Powe…"
         },
         {
           "id": "0ebb4bd30541202b33eb492a018e01f9e03eb433",
@@ -278,7 +256,7 @@
           "title": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager...",
           "url": "https://x.com/OpenAI/status/2135793003688288338",
           "published_at": "2026-12-23T17:41:47Z",
-          "summary": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models. openai.com/index/animatin…Your browser does not support the video tag.🔗 View on Twitter💬930🔄807❤️11247👀1161196📊2159⚡ Powered by xgo.ing"
+          "summary": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models. openai.com/index/animatin…Your browser does not support the video tag.🔗 View on Twitter💬1056🔄1025❤️13714👀1731996📊2606⚡ Powered by xgo.ing"
         },
         {
           "id": "4ef1051dd0cc0d7f43cc217ac47d9897877ee5c4",
@@ -312,17 +290,6 @@
           "url": "https://x.com/GoogleAI/status/2135783414573801548",
           "published_at": "2026-12-23T17:03:41Z",
           "summary": "Scientists are using Gemini models in @Antigravity to speed up everyday research across quantum physics, scientific software, and biology. So, what do those advancements actually look like? — Protein mapping: Helping @GoogleDeepMind's AlphaFold 3 get better at mapping the tricky,…"
-        },
-        {
-          "id": "48eab8f5d31e8c72b530117e8cb3d65bb4546de2",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Anthropic Research",
-          "region": "global",
-          "title": "Tools for building a golden library for all of mathematics",
-          "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
-          "published_at": "2026-12-23T00:00:00Z",
-          "summary": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians."
         }
       ]
     }
@@ -348,7 +315,7 @@
       "title": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everythi...",
       "url": "https://x.com/OpenAI/status/2135793213541896601",
       "published_at": "2026-12-23T17:42:37Z",
-      "summary": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh.Your browser does not support the video tag.🔗 View on Twitter💬4🔄15❤️422👀61961📊44⚡ Powe…"
+      "summary": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh.Your browser does not support the video tag.🔗 View on Twitter💬6🔄21❤️507👀83164📊54⚡ Powe…"
     },
     {
       "id": "0ebb4bd30541202b33eb492a018e01f9e03eb433",
@@ -359,7 +326,7 @@
       "title": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager...",
       "url": "https://x.com/OpenAI/status/2135793003688288338",
       "published_at": "2026-12-23T17:41:47Z",
-      "summary": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models. openai.com/index/animatin…Your browser does not support the video tag.🔗 View on Twitter💬930🔄807❤️11247👀1161196📊2159⚡ Powered by xgo.ing"
+      "summary": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models. openai.com/index/animatin…Your browser does not support the video tag.🔗 View on Twitter💬1056🔄1025❤️13714👀1731996📊2606⚡ Powered by xgo.ing"
     },
     {
       "id": "4ef1051dd0cc0d7f43cc217ac47d9897877ee5c4",
@@ -415,39 +382,6 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzYzODgwNw%3D%3D&mid=2247499491&idx=1&sn=a5938145a9982476e59a10b737da66d4",
       "published_at": "2026-12-23T06:50:00Z",
       "summary": "专治AI视频模型选择困难症。"
-    },
-    {
-      "id": "3855b80841e53fbba0d0c7cd7fbbfe9947b8410c",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "这些天感觉整个科技一下跃进了好多倍，星舰首次实现了一二级整体回收",
-      "url": "https://x.com/op7418/status/2135562464381247700",
-      "published_at": "2026-12-23T02:25:42Z",
-      "summary": "这些天感觉整个科技一下跃进了好多倍，星舰首次实现了一二级整体回收Elon Musk@elonmuskToday marks the first time in history that an orbital rocket has been recovered in its entirety!! Both ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multipl…"
-    },
-    {
-      "id": "48eab8f5d31e8c72b530117e8cb3d65bb4546de2",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Anthropic Research",
-      "region": "global",
-      "title": "Tools for building a golden library for all of mathematics",
-      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
-      "published_at": "2026-12-23T00:00:00Z",
-      "summary": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians."
-    },
-    {
-      "id": "ca52dd3f79e33a6d997979fb355525e99340a06b",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "数字生命卡兹克",
-      "region": "domestic",
-      "title": "分享一个我连用了20天的Prompt，让AI每天主动帮你打破认知盲区。",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689723&idx=1&sn=8f641be54163559cd36b9cc6c6b68ef8",
-      "published_at": "2026-12-22T23:56:00Z",
-      "summary": "未知的未知"
     }
   ]
 }
