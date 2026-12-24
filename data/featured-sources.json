@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T11:51:32.374809Z",
+  "generated_at": "2026-12-24T18:10:10.923518Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 7,
+  "total_items": 3,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1396,
+      "duration_ms": 940,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 220,
-      "duration_ms": 172,
+      "duration_ms": 141,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 971,
+      "duration_ms": 694,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1085,
+      "duration_ms": 1159,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 825,
+      "duration_ms": 970,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 916,
+      "duration_ms": 513,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 522,
+      "duration_ms": 1286,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 26,
+      "duration_ms": 13,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 3103,
+      "duration_ms": 2806,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 2464,
+      "duration_ms": 2063,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,13 +184,35 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 1,
+      "total_items": 3,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
         "https://imjuya.github.io/juya-ai-daily/rss.xml"
       ],
       "items": [
+        {
+          "id": "2187ac5a7fc3d07f1ae3368e7bad839ba8b76ae5",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "某一天，你的 ChatGPT 给你来一句话：“你看我像人吗？”",
+          "url": "https://x.com/op7418/status/2136139798985515126",
+          "published_at": "2026-12-24T16:39:50Z",
+          "summary": "某一天，你的 ChatGPT 给你来一句话：“你看我像人吗？”Gone Scholarknighting@promptandearlyActually makes a lot of sense that AIs are into Chinese mythology, where the general principle is that anyone can become a guy if they try hard enough. A rock can be a guy. A fox. A flower. A snake. Earthly limits…"
+        },
+        {
+          "id": "190447a37fce338d734196faa1c5d1d1aab454fc",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "Merry Christmas",
+          "url": "https://x.com/op7418/status/2136120861262491696",
+          "published_at": "2026-12-24T15:24:35Z",
+          "summary": "Merry ChristmasYour browser does not support the video tag.🔗 View on Twitter💬4🔄3❤️18👀2740📊6⚡ Powered by xgo.ing"
+        },
         {
           "id": "b502051589be23c87480844a613e91ca97d2fc72",
           "site_id": "featuredrss",
@@ -200,90 +222,45 @@
           "title": "OpenAI 公布了一批用 GPT-Ada 做的 3D 内容的视频，质量非常好",
           "url": "https://x.com/op7418/status/2135991930563764303",
           "published_at": "2026-12-24T06:52:15Z",
-          "summary": "OpenAI 公布了一批用 GPT-Ada 做的 3D 内容的视频，质量非常好Your browser does not support the video tag.🔗 View on Twitter💬36🔄6❤️60👀13153📊40⚡ Powered by xgo.ing"
+          "summary": "OpenAI 公布了一批用 GPT-Ada 做的 3D 内容的视频，质量非常好Your browser does not support the video tag.🔗 View on Twitter💬48🔄8❤️87👀18552📊54⚡ Powered by xgo.ing"
         }
       ]
     },
     "global": {
       "label": "国外精选",
-      "total_items": 6,
+      "total_items": 0,
       "feed_total": 7,
       "ok_feeds": 5,
       "failed_feeds": [
         "rsshub://bilibili/user/video/302188068",
         "rsshub://bilibili/user/video/385670211"
       ],
-      "items": [
-        {
-          "id": "7fe23b8bfe6a926e3f3a8dc6084747a02cc7a39d",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "OpenAI(@OpenAI)",
-          "region": "global",
-          "title": "There may be a few seconds of your film you’d happily spend a month on. Those few seconds may be why...",
-          "url": "https://x.com/OpenAI/status/2135793251282260248",
-          "published_at": "2026-12-23T17:42:46Z",
-          "summary": "There may be a few seconds of your film you’d happily spend a month on. Those few seconds may be why you wanted to make it. We want artists to be able to ask for help with the work surrounding those moments and still make every frame by hand if they choose. As we continue this re…"
-        },
-        {
-          "id": "eb995d8e06405360e58607833891119521d4d834",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "OpenAI(@OpenAI)",
-          "region": "global",
-          "title": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everythi...",
-          "url": "https://x.com/OpenAI/status/2135793213541896601",
-          "published_at": "2026-12-23T17:42:37Z",
-          "summary": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh.Your browser does not support the video tag.🔗 View on Twitter💬9🔄22❤️560👀96862📊62⚡ Powe…"
-        },
-        {
-          "id": "0ebb4bd30541202b33eb492a018e01f9e03eb433",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "OpenAI(@OpenAI)",
-          "region": "global",
-          "title": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager...",
-          "url": "https://x.com/OpenAI/status/2135793003688288338",
-          "published_at": "2026-12-23T17:41:47Z",
-          "summary": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models. openai.com/index/animatin…Your browser does not support the video tag.🔗 View on Twitter💬1173🔄1171❤️15416👀2233435📊2942⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "4ef1051dd0cc0d7f43cc217ac47d9897877ee5c4",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google AI(@GoogleAI)",
-          "region": "global",
-          "title": "What does this actually mean for researchers? \n\nBy speeding up widely used open-source simulators (c...",
-          "url": "https://x.com/GoogleAI/status/2135783417468039168",
-          "published_at": "2026-12-23T17:03:42Z",
-          "summary": "What does this actually mean for researchers? By speeding up widely used open-source simulators (cutting run times by up to 54% on average), these updates free up ~2.5 billion hours of computing time a year. In practice, that opens the door to work that used to be too slow or exp…"
-        },
-        {
-          "id": "7281e79ef4469c65ad5c06d8f48abc850bebccb6",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google AI(@GoogleAI)",
-          "region": "global",
-          "title": "Here's a closer look at the simulators getting a boost:\n\n— Adaptive Poisson-Boltzmann Solver (APBS):...",
-          "url": "https://x.com/GoogleAI/status/2135783419682398416",
-          "published_at": "2026-12-23T17:03:42Z",
-          "summary": "Here's a closer look at the simulators getting a boost: — Adaptive Poisson-Boltzmann Solver (APBS): Used to map how molecules interact in medicine design — Weather Research and Forecasting Model (WRF): Used to predict storms, winds, and local weather — Community Earth System Mode…"
-        },
-        {
-          "id": "299d9cabb0dbd3cc6eb407e24b1fc7bcd1099209",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google AI(@GoogleAI)",
-          "region": "global",
-          "title": "Scientists are using Gemini models in @Antigravity to speed up everyday research across quantum phys...",
-          "url": "https://x.com/GoogleAI/status/2135783414573801548",
-          "published_at": "2026-12-23T17:03:41Z",
-          "summary": "Scientists are using Gemini models in @Antigravity to speed up everyday research across quantum physics, scientific software, and biology. So, what do those advancements actually look like? — Protein mapping: Helping @GoogleDeepMind's AlphaFold 3 get better at mapping the tricky,…"
-        }
-      ]
+      "items": []
     }
   },
   "items": [
+    {
+      "id": "2187ac5a7fc3d07f1ae3368e7bad839ba8b76ae5",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "某一天，你的 ChatGPT 给你来一句话：“你看我像人吗？”",
+      "url": "https://x.com/op7418/status/2136139798985515126",
+      "published_at": "2026-12-24T16:39:50Z",
+      "summary": "某一天，你的 ChatGPT 给你来一句话：“你看我像人吗？”Gone Scholarknighting@promptandearlyActually makes a lot of sense that AIs are into Chinese mythology, where the general principle is that anyone can become a guy if they try hard enough. A rock can be a guy. A fox. A flower. A snake. Earthly limits…"
+    },
+    {
+      "id": "190447a37fce338d734196faa1c5d1d1aab454fc",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "Merry Christmas",
+      "url": "https://x.com/op7418/status/2136120861262491696",
+      "published_at": "2026-12-24T15:24:35Z",
+      "summary": "Merry ChristmasYour browser does not support the video tag.🔗 View on Twitter💬4🔄3❤️18👀2740📊6⚡ Powered by xgo.ing"
+    },
     {
       "id": "b502051589be23c87480844a613e91ca97d2fc72",
       "site_id": "featuredrss",
@@ -293,73 +270,7 @@
       "title": "OpenAI 公布了一批用 GPT-Ada 做的 3D 内容的视频，质量非常好",
       "url": "https://x.com/op7418/status/2135991930563764303",
       "published_at": "2026-12-24T06:52:15Z",
-      "summary": "OpenAI 公布了一批用 GPT-Ada 做的 3D 内容的视频，质量非常好Your browser does not support the video tag.🔗 View on Twitter💬36🔄6❤️60👀13153📊40⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "7fe23b8bfe6a926e3f3a8dc6084747a02cc7a39d",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "OpenAI(@OpenAI)",
-      "region": "global",
-      "title": "There may be a few seconds of your film you’d happily spend a month on. Those few seconds may be why...",
-      "url": "https://x.com/OpenAI/status/2135793251282260248",
-      "published_at": "2026-12-23T17:42:46Z",
-      "summary": "There may be a few seconds of your film you’d happily spend a month on. Those few seconds may be why you wanted to make it. We want artists to be able to ask for help with the work surrounding those moments and still make every frame by hand if they choose. As we continue this re…"
-    },
-    {
-      "id": "eb995d8e06405360e58607833891119521d4d834",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "OpenAI(@OpenAI)",
-      "region": "global",
-      "title": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everythi...",
-      "url": "https://x.com/OpenAI/status/2135793213541896601",
-      "published_at": "2026-12-23T17:42:37Z",
-      "summary": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh.Your browser does not support the video tag.🔗 View on Twitter💬9🔄22❤️560👀96862📊62⚡ Powe…"
-    },
-    {
-      "id": "0ebb4bd30541202b33eb492a018e01f9e03eb433",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "OpenAI(@OpenAI)",
-      "region": "global",
-      "title": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager...",
-      "url": "https://x.com/OpenAI/status/2135793003688288338",
-      "published_at": "2026-12-23T17:41:47Z",
-      "summary": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models. openai.com/index/animatin…Your browser does not support the video tag.🔗 View on Twitter💬1173🔄1171❤️15416👀2233435📊2942⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "4ef1051dd0cc0d7f43cc217ac47d9897877ee5c4",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google AI(@GoogleAI)",
-      "region": "global",
-      "title": "What does this actually mean for researchers? \n\nBy speeding up widely used open-source simulators (c...",
-      "url": "https://x.com/GoogleAI/status/2135783417468039168",
-      "published_at": "2026-12-23T17:03:42Z",
-      "summary": "What does this actually mean for researchers? By speeding up widely used open-source simulators (cutting run times by up to 54% on average), these updates free up ~2.5 billion hours of computing time a year. In practice, that opens the door to work that used to be too slow or exp…"
-    },
-    {
-      "id": "7281e79ef4469c65ad5c06d8f48abc850bebccb6",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google AI(@GoogleAI)",
-      "region": "global",
-      "title": "Here's a closer look at the simulators getting a boost:\n\n— Adaptive Poisson-Boltzmann Solver (APBS):...",
-      "url": "https://x.com/GoogleAI/status/2135783419682398416",
-      "published_at": "2026-12-23T17:03:42Z",
-      "summary": "Here's a closer look at the simulators getting a boost: — Adaptive Poisson-Boltzmann Solver (APBS): Used to map how molecules interact in medicine design — Weather Research and Forecasting Model (WRF): Used to predict storms, winds, and local weather — Community Earth System Mode…"
-    },
-    {
-      "id": "299d9cabb0dbd3cc6eb407e24b1fc7bcd1099209",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google AI(@GoogleAI)",
-      "region": "global",
-      "title": "Scientists are using Gemini models in @Antigravity to speed up everyday research across quantum phys...",
-      "url": "https://x.com/GoogleAI/status/2135783414573801548",
-      "published_at": "2026-12-23T17:03:41Z",
-      "summary": "Scientists are using Gemini models in @Antigravity to speed up everyday research across quantum physics, scientific software, and biology. So, what do those advancements actually look like? — Protein mapping: Helping @GoogleDeepMind's AlphaFold 3 get better at mapping the tricky,…"
+      "summary": "OpenAI 公布了一批用 GPT-Ada 做的 3D 内容的视频，质量非常好Your browser does not support the video tag.🔗 View on Twitter💬48🔄8❤️87👀18552📊54⚡ Powered by xgo.ing"
     }
   ]
 }
