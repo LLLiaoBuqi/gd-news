@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T03:16:01.576090Z",
+  "generated_at": "2026-12-25T10:55:05.496254Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 4,
+  "total_items": 7,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 553,
+      "duration_ms": 432,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 220,
-      "duration_ms": 120,
+      "duration_ms": 115,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1319,
+      "duration_ms": 921,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1626,
+      "duration_ms": 1193,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1019,
+      "duration_ms": 959,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1980,
+      "duration_ms": 788,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1247,
+      "duration_ms": 591,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 58,
+      "duration_ms": 71,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 3103,
+      "duration_ms": 2880,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -160,7 +160,7 @@
       "effective_feed_url": "rsshub://bilibili/user/video/385670211",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 1,
+      "duration_ms": 0,
       "error": "No connection adapters were found for 'rsshub://bilibili/user/video/385670211'",
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 2301,
+      "duration_ms": 1611,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,13 +184,57 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 4,
+      "total_items": 7,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
         "https://imjuya.github.io/juya-ai-daily/rss.xml"
       ],
       "items": [
+        {
+          "id": "a62553c9d5ddc608b14b1718f0a7ebd8722939f2",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "🐂🐸 antigravity 终于支持简体中文了，现在一共支持 30 种语言的界面",
+          "url": "https://x.com/op7418/status/2136359269536874540",
+          "published_at": "2026-12-25T07:11:56Z",
+          "summary": "🐂🐸 antigravity 终于支持简体中文了，现在一共支持 30 种语言的界面Google Antigravity@antigravityThe Antigravity app is now localized in 30 languages. On startup, the Antigravity desktop app automatically matches your system language, including Japanese, Korean, Spanish, Portuguese, Simplified and Traditi…"
+        },
+        {
+          "id": "332afe211c61f1a642bcf07362f381a4815c3519",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "https://t.co/AAWf7LEt0r\n\n把这个模型部署到线上了，谨慎打开极致模式",
+          "url": "https://x.com/op7418/status/2136331322117537895",
+          "published_at": "2026-12-25T05:20:52Z",
+          "summary": "…izang-robot-fight.op7418.chatgpt.site 把这个模型部署到线上了，谨慎打开极致模式💬1🔄0❤️2👀2652📊1⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "5d35a6a07a30d7507ff93ac947080f40938fdd4c",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "我的设备是 M4 Max 的 Mac Studio，感觉渲染 1080P 的视频压力不大，你也可以用谷歌送的 Colab 进行渲染",
+          "url": "https://x.com/op7418/status/2136317161077633218",
+          "published_at": "2026-12-25T04:24:36Z",
+          "summary": "我的设备是 M4 Max 的 Mac Studio，感觉渲染 1080P 的视频压力不大，你也可以用谷歌送的 Colab 进行渲染💬2🔄0❤️4👀4191📊3⚡ Powered by xgo.ing"
+        },
+        {
+          "id": "7d7a395d124b6d18b8885a674cbb116e2a4da807",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "尝试用 6.3 Astra 做人形精细建模和动作绑定，没想到真的可以！\n\n每个部件都是可动的，所以做动作捕捉和动作模拟就会非常真实，不容易穿帮。\n\n整个流程大致是：\n\n1. 生成参考图，基于参考图生成...",
+          "url": "https://x.com/op7418/status/2136314128528740462",
+          "published_at": "2026-12-25T04:12:33Z",
+          "summary": "尝试用 6.3 Astra 做人形精细建模和动作绑定，没想到真的可以！ 每个部件都是可动的，所以做动作捕捉和动作模拟就会非常真实，不容易穿帮。 整个流程大致是： 1. 生成参考图，基于参考图生成 360 度视频，再基于视频拆帧进行 3D 建模 2. GPT-Image 重绘材质，展开 UV 进行贴图，有两套 UV 3. 骨骼绑定，2968 个可编辑对象、131 万个三角面，167 根骨骼 4. 根据视频绑定动作，调整重心、步伐、关节轨迹 5. 物理模拟，主要是优化靶子的受击效果 6. 特效优化，使用体积散射模拟打击产生的浮尘 7. 用 Codex 昨天新…"
+        },
         {
           "id": "3ac834d17426e222c09f0218f858227bc75303c0",
           "site_id": "featuredrss",
@@ -222,18 +266,7 @@
           "title": "Merry Christmas",
           "url": "https://x.com/op7418/status/2136120861262491696",
           "published_at": "2026-12-24T15:24:35Z",
-          "summary": "Merry ChristmasYour browser does not support the video tag.🔗 View on Twitter💬6🔄3❤️27👀4726📊8⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "b502051589be23c87480844a613e91ca97d2fc72",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "OpenAI 公布了一批用 GPT-Ada 做的 3D 内容的视频，质量非常好",
-          "url": "https://x.com/op7418/status/2135991930563764303",
-          "published_at": "2026-12-24T06:52:15Z",
-          "summary": "OpenAI 公布了一批用 GPT-Ada 做的 3D 内容的视频，质量非常好Your browser does not support the video tag.🔗 View on Twitter💬52🔄8❤️92👀20748📊58⚡ Powered by xgo.ing"
+          "summary": "Merry ChristmasYour browser does not support the video tag.🔗 View on Twitter💬10🔄3❤️34👀6033📊13⚡ Powered by xgo.ing"
         }
       ]
     },
@@ -250,6 +283,50 @@
     }
   },
   "items": [
+    {
+      "id": "a62553c9d5ddc608b14b1718f0a7ebd8722939f2",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "🐂🐸 antigravity 终于支持简体中文了，现在一共支持 30 种语言的界面",
+      "url": "https://x.com/op7418/status/2136359269536874540",
+      "published_at": "2026-12-25T07:11:56Z",
+      "summary": "🐂🐸 antigravity 终于支持简体中文了，现在一共支持 30 种语言的界面Google Antigravity@antigravityThe Antigravity app is now localized in 30 languages. On startup, the Antigravity desktop app automatically matches your system language, including Japanese, Korean, Spanish, Portuguese, Simplified and Traditi…"
+    },
+    {
+      "id": "332afe211c61f1a642bcf07362f381a4815c3519",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "https://t.co/AAWf7LEt0r\n\n把这个模型部署到线上了，谨慎打开极致模式",
+      "url": "https://x.com/op7418/status/2136331322117537895",
+      "published_at": "2026-12-25T05:20:52Z",
+      "summary": "…izang-robot-fight.op7418.chatgpt.site 把这个模型部署到线上了，谨慎打开极致模式💬1🔄0❤️2👀2652📊1⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "5d35a6a07a30d7507ff93ac947080f40938fdd4c",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "我的设备是 M4 Max 的 Mac Studio，感觉渲染 1080P 的视频压力不大，你也可以用谷歌送的 Colab 进行渲染",
+      "url": "https://x.com/op7418/status/2136317161077633218",
+      "published_at": "2026-12-25T04:24:36Z",
+      "summary": "我的设备是 M4 Max 的 Mac Studio，感觉渲染 1080P 的视频压力不大，你也可以用谷歌送的 Colab 进行渲染💬2🔄0❤️4👀4191📊3⚡ Powered by xgo.ing"
+    },
+    {
+      "id": "7d7a395d124b6d18b8885a674cbb116e2a4da807",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "尝试用 6.3 Astra 做人形精细建模和动作绑定，没想到真的可以！\n\n每个部件都是可动的，所以做动作捕捉和动作模拟就会非常真实，不容易穿帮。\n\n整个流程大致是：\n\n1. 生成参考图，基于参考图生成...",
+      "url": "https://x.com/op7418/status/2136314128528740462",
+      "published_at": "2026-12-25T04:12:33Z",
+      "summary": "尝试用 6.3 Astra 做人形精细建模和动作绑定，没想到真的可以！ 每个部件都是可动的，所以做动作捕捉和动作模拟就会非常真实，不容易穿帮。 整个流程大致是： 1. 生成参考图，基于参考图生成 360 度视频，再基于视频拆帧进行 3D 建模 2. GPT-Image 重绘材质，展开 UV 进行贴图，有两套 UV 3. 骨骼绑定，2968 个可编辑对象、131 万个三角面，167 根骨骼 4. 根据视频绑定动作，调整重心、步伐、关节轨迹 5. 物理模拟，主要是优化靶子的受击效果 6. 特效优化，使用体积散射模拟打击产生的浮尘 7. 用 Codex 昨天新…"
+    },
     {
       "id": "3ac834d17426e222c09f0218f858227bc75303c0",
       "site_id": "featuredrss",
@@ -281,18 +358,7 @@
       "title": "Merry Christmas",
       "url": "https://x.com/op7418/status/2136120861262491696",
       "published_at": "2026-12-24T15:24:35Z",
-      "summary": "Merry ChristmasYour browser does not support the video tag.🔗 View on Twitter💬6🔄3❤️27👀4726📊8⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "b502051589be23c87480844a613e91ca97d2fc72",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "OpenAI 公布了一批用 GPT-Ada 做的 3D 内容的视频，质量非常好",
-      "url": "https://x.com/op7418/status/2135991930563764303",
-      "published_at": "2026-12-24T06:52:15Z",
-      "summary": "OpenAI 公布了一批用 GPT-Ada 做的 3D 内容的视频，质量非常好Your browser does not support the video tag.🔗 View on Twitter💬52🔄8❤️92👀20748📊58⚡ Powered by xgo.ing"
+      "summary": "Merry ChristmasYour browser does not support the video tag.🔗 View on Twitter💬10🔄3❤️34👀6033📊13⚡ Powered by xgo.ing"
     }
   ]
 }
