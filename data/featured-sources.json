@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T01:27:16.757892Z",
+  "generated_at": "2026-12-28T08:36:43.841914Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 1,
+  "total_items": 2,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 421,
+      "duration_ms": 587,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 220,
-      "duration_ms": 90,
+      "duration_ms": 55,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1291,
+      "duration_ms": 955,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1646,
+      "duration_ms": 1278,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1394,
+      "duration_ms": 1043,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 624,
+      "duration_ms": 602,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 784,
+      "duration_ms": 287,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 29,
+      "duration_ms": 11,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 3340,
+      "duration_ms": 3079,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1884,
+      "duration_ms": 1357,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,7 +184,7 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 1,
+      "total_items": 2,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
@@ -192,15 +192,26 @@
       ],
       "items": [
         {
-          "id": "9ad6c5f06d60650d0b0e356f24ca52de4eafca10",
+          "id": "93b7ac4dc0c2f35af56de218483cb8c332bead01",
           "site_id": "featuredrss",
           "site_name": "常看博主精选",
           "source": "歸藏(guizang.ai)(@op7418)",
           "region": "domestic",
-          "title": "又重置了，刚才充值 plus 用户没有完成，他们修复了一下\n\n估计不少人昨晚都开着持续模式死命蹬呢",
-          "url": "https://x.com/op7418/status/2136999080434008348",
-          "published_at": "2026-12-27T01:34:18Z",
-          "summary": "又重置了，刚才充值 plus 用户没有完成，他们修复了一下 估计不少人昨晚都开着持续模式死命蹬呢Tibo@thsottiauxPlus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.🔗 View Quoted Tweet💬71🔄1❤️33👀16940📊48⚡ Powered by xgo.ing"
+          "title": "Next Token 年终播客上线了，这一期足足有 6 个多小时！\n\n我们找来了 AI 领域各个垂类比较有代表性的人物，跟他们聊了一下他们和 AI 的 2026.\n\n如果你觉得去年 AI 的一些东西你...",
+          "url": "https://x.com/op7418/status/2137384620060823777",
+          "published_at": "2026-12-28T03:06:18Z",
+          "summary": "Next Token 年终播客上线了，这一期足足有 6 个多小时！ 我们找来了 AI 领域各个垂类比较有代表性的人物，跟他们聊了一下他们和 AI 的 2026. 如果你觉得去年 AI 的一些东西你看不懂，明年又不知道该怎么办的话，推荐你在元旦放假前这几天听一听 我聊完之后焦虑少了很多Next Token｜词元之外@nexttokentv2026 年马上就要过去了 我们邀请好朋友们，AJ 、汗青、庄明浩、汤威、阴明 来到北京，来到线下，一起回顾整个 2026 年 NEXT TOKEN 年度巨制，6 小时的时长，让你一次听够，听到元旦 我们 2027 再见👋…"
+        },
+        {
+          "id": "646e8d423af008195e26c8576cffd4267c58b202",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "🐂🍺 果然又重置了",
+          "url": "https://x.com/op7418/status/2137366336552718404",
+          "published_at": "2026-12-28T01:53:39Z",
+          "summary": "🐂🍺 果然又重置了Tibo@thsottiauxAt 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.🔗 View Quoted Tweet💬26🔄0❤️15👀7727📊18⚡ Powered by xgo.ing"
         }
       ]
     },
@@ -218,15 +229,26 @@
   },
   "items": [
     {
-      "id": "9ad6c5f06d60650d0b0e356f24ca52de4eafca10",
+      "id": "93b7ac4dc0c2f35af56de218483cb8c332bead01",
       "site_id": "featuredrss",
       "site_name": "常看博主精选",
       "source": "歸藏(guizang.ai)(@op7418)",
       "region": "domestic",
-      "title": "又重置了，刚才充值 plus 用户没有完成，他们修复了一下\n\n估计不少人昨晚都开着持续模式死命蹬呢",
-      "url": "https://x.com/op7418/status/2136999080434008348",
-      "published_at": "2026-12-27T01:34:18Z",
-      "summary": "又重置了，刚才充值 plus 用户没有完成，他们修复了一下 估计不少人昨晚都开着持续模式死命蹬呢Tibo@thsottiauxPlus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.🔗 View Quoted Tweet💬71🔄1❤️33👀16940📊48⚡ Powered by xgo.ing"
+      "title": "Next Token 年终播客上线了，这一期足足有 6 个多小时！\n\n我们找来了 AI 领域各个垂类比较有代表性的人物，跟他们聊了一下他们和 AI 的 2026.\n\n如果你觉得去年 AI 的一些东西你...",
+      "url": "https://x.com/op7418/status/2137384620060823777",
+      "published_at": "2026-12-28T03:06:18Z",
+      "summary": "Next Token 年终播客上线了，这一期足足有 6 个多小时！ 我们找来了 AI 领域各个垂类比较有代表性的人物，跟他们聊了一下他们和 AI 的 2026. 如果你觉得去年 AI 的一些东西你看不懂，明年又不知道该怎么办的话，推荐你在元旦放假前这几天听一听 我聊完之后焦虑少了很多Next Token｜词元之外@nexttokentv2026 年马上就要过去了 我们邀请好朋友们，AJ 、汗青、庄明浩、汤威、阴明 来到北京，来到线下，一起回顾整个 2026 年 NEXT TOKEN 年度巨制，6 小时的时长，让你一次听够，听到元旦 我们 2027 再见👋…"
+    },
+    {
+      "id": "646e8d423af008195e26c8576cffd4267c58b202",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "🐂🍺 果然又重置了",
+      "url": "https://x.com/op7418/status/2137366336552718404",
+      "published_at": "2026-12-28T01:53:39Z",
+      "summary": "🐂🍺 果然又重置了Tibo@thsottiauxAt 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.🔗 View Quoted Tweet💬26🔄0❤️15👀7727📊18⚡ Powered by xgo.ing"
     }
   ]
 }
