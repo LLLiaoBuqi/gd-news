@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T12:28:34.193717Z",
+  "generated_at": "2026-12-30T19:49:40.481777Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 6,
+  "total_items": 5,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 443,
+      "duration_ms": 453,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 220,
-      "duration_ms": 111,
+      "duration_ms": 72,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 749,
+      "duration_ms": 675,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 811,
+      "duration_ms": 594,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 806,
+      "duration_ms": 594,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1524,
+      "duration_ms": 1542,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1228,
+      "duration_ms": 1565,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 14,
+      "duration_ms": 67,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 1084,
+      "duration_ms": 1086,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 2569,
+      "duration_ms": 1834,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,13 +184,24 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 4,
+      "total_items": 5,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
         "https://imjuya.github.io/juya-ai-daily/rss.xml"
       ],
       "items": [
+        {
+          "id": "343033b4956cca6b21c65a977695e29ea8a6d32b",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "刚在微博刷到字节公关刘星辟谣说他们拿升腾 950 主要用来跑 Seedance 推理这个事情。\n\n昇腾 950  有 144G 的 HBM 显存和 4.0T 的显存带宽，支持 8192 卡的直连，所以...",
+          "url": "https://x.com/op7418/status/2138276777273483394",
+          "published_at": "2026-12-30T14:11:25Z",
+          "summary": "刚在微博刷到字节公关刘星辟谣说他们拿升腾 950 主要用来跑 Seedance 推理这个事情。 昇腾 950 有 144G 的 HBM 显存和 4.0T 的显存带宽，支持 8192 卡的直连，所以它拿出来就是为了做非常需要高显存吞吐的 LLM 大规模训练和高并发的 LLM 推理的。 而 DiT 视频模型生成一次并行处理海量时空块，它不像大语言模型那样每一个字都要放到 KV Cache 里、对显存要求极高。 用专家并行和序列并行切分到多张卡，再把吃算力的 DiT 和吃显存的 VAE 模型分开部署在不同的卡上，再加上量化，其实一些比较低端的卡也能完成视频模型…"
+        },
         {
           "id": "35f1fe34fc6989db2a04f20f5d5248849afdfc2d",
           "site_id": "featuredrss",
@@ -200,7 +211,7 @@
           "title": "刚开始的眼镜部分有点问题，应该是后面处理的时候出的问题，第一版预渲染没问题，我眼镜度数太高了，不太好搞",
           "url": "https://x.com/op7418/status/2138127023721865526",
           "published_at": "2026-12-30T04:16:21Z",
-          "summary": "刚开始的眼镜部分有点问题，应该是后面处理的时候出的问题，第一版预渲染没问题，我眼镜度数太高了，不太好搞💬1🔄0❤️11👀5424📊3⚡ Powered by xgo.ing"
+          "summary": "刚开始的眼镜部分有点问题，应该是后面处理的时候出的问题，第一版预渲染没问题，我眼镜度数太高了，不太好搞💬1🔄0❤️15👀6663📊3⚡ Powered by xgo.ing"
         },
         {
           "id": "6bca4a0d0763ba20e6fdc9a7500b0bf319757adb",
@@ -211,7 +222,7 @@
           "title": "技术栈和流程：\n\nPython + C++17 + Blender 5.2 + Cycles + Metal + OpenCV + NumPy + SciPy + FFmpeg\n\nMediaPipe ...",
           "url": "https://x.com/op7418/status/2138120707167141918",
           "published_at": "2026-12-30T03:51:15Z",
-          "summary": "技术栈和流程： Python + C++17 + Blender 5.2 + Cycles + Metal + OpenCV + NumPy + SciPy + FFmpeg MediaPipe 人脸追踪 + RVM 视频抠像 + DAViD 单目深度估计与表面法线重建 + ONNX Runtime 模型推理 光流运动补偿、三维空间反投影、自研 C++ 点云渲染器、程序化植被生长、HDR 环境光照重建、人物重打光、眼镜反射、景深与运动模糊💬10🔄3❤️84👀7569📊31⚡ Powered by xgo.ing"
+          "summary": "技术栈和流程： Python + C++17 + Blender 5.2 + Cycles + Metal + OpenCV + NumPy + SciPy + FFmpeg MediaPipe 人脸追踪 + RVM 视频抠像 + DAViD 单目深度估计与表面法线重建 + ONNX Runtime 模型推理 光流运动补偿、三维空间反投影、自研 C++ 点云渲染器、程序化植被生长、HDR 环境光照重建、人物重打光、眼镜反射、景深与运动模糊💬11🔄5❤️113👀9101📊41⚡ Powered by xgo.ing"
         },
         {
           "id": "07750f2df29313b26a61d57f2dcd7bb6e956c820",
@@ -222,7 +233,7 @@
           "title": "6.3 Astra 做的视频背景更换和 MR 特效\n\n零绿幕、零动作捕捉设备、零激光雷达，纯单目手机视频制作\n\n本来就是随便试试，没想到做的这么牛批！",
           "url": "https://x.com/op7418/status/2138120583703646329",
           "published_at": "2026-12-30T03:50:46Z",
-          "summary": "6.3 Astra 做的视频背景更换和 MR 特效 零绿幕、零动作捕捉设备、零激光雷达，纯单目手机视频制作 本来就是随便试试，没想到做的这么牛批！Your browser does not support the video tag.🔗 View on Twitter💬144🔄46❤️606👀58516📊282⚡ Powered by xgo.ing"
+          "summary": "6.3 Astra 做的视频背景更换和 MR 特效 零绿幕、零动作捕捉设备、零激光雷达，纯单目手机视频制作 本来就是随便试试，没想到做的这么牛批！Your browser does not support the video tag.🔗 View on Twitter💬168🔄65❤️826👀79607📊361⚡ Powered by xgo.ing"
         },
         {
           "id": "4fa6204e7c410d26c23213009eef8911e5df2ef7",
@@ -239,40 +250,28 @@
     },
     "global": {
       "label": "国外精选",
-      "total_items": 2,
+      "total_items": 0,
       "feed_total": 7,
       "ok_feeds": 5,
       "failed_feeds": [
         "rsshub://bilibili/user/video/302188068",
         "rsshub://bilibili/user/video/385670211"
       ],
-      "items": [
-        {
-          "id": "d9b9061795d19d9f4c31fd3a2325965dc74c92c8",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google AI(@GoogleAI)",
-          "region": "global",
-          "title": "Check out how it works:\n\n1️⃣ You start broad: Give the system a rough baseline, and it guides you to...",
-          "url": "https://x.com/GoogleAI/status/2137940659055087652",
-          "published_at": "2026-12-29T15:55:48Z",
-          "summary": "Check out how it works: 1️⃣ You start broad: Give the system a rough baseline, and it guides you to break it into clear categories and exclusions (e.g., \"Healthy food includes salads and lean proteins, but excludes processed junk\"). 2️⃣ The AI system probes for the gray areas: Th…"
-        },
-        {
-          "id": "6b9f728027cb24ced222f64be009917c5147c23d",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "Google AI(@GoogleAI)",
-          "region": "global",
-          "title": "How can you train a model to understand subjective concepts like \"healthy food\" or \"inspiring art\"?\n...",
-          "url": "https://x.com/GoogleAI/status/2137940655716356180",
-          "published_at": "2026-12-29T15:55:47Z",
-          "summary": "How can you train a model to understand subjective concepts like \"healthy food\" or \"inspiring art\"? Traditional machine learning requires humans to give rigid labels and clear definitions right from the beginning. But the world is full of gray areas, and we often don't know our o…"
-        }
-      ]
+      "items": []
     }
   },
   "items": [
+    {
+      "id": "343033b4956cca6b21c65a977695e29ea8a6d32b",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "刚在微博刷到字节公关刘星辟谣说他们拿升腾 950 主要用来跑 Seedance 推理这个事情。\n\n昇腾 950  有 144G 的 HBM 显存和 4.0T 的显存带宽，支持 8192 卡的直连，所以...",
+      "url": "https://x.com/op7418/status/2138276777273483394",
+      "published_at": "2026-12-30T14:11:25Z",
+      "summary": "刚在微博刷到字节公关刘星辟谣说他们拿升腾 950 主要用来跑 Seedance 推理这个事情。 昇腾 950 有 144G 的 HBM 显存和 4.0T 的显存带宽，支持 8192 卡的直连，所以它拿出来就是为了做非常需要高显存吞吐的 LLM 大规模训练和高并发的 LLM 推理的。 而 DiT 视频模型生成一次并行处理海量时空块，它不像大语言模型那样每一个字都要放到 KV Cache 里、对显存要求极高。 用专家并行和序列并行切分到多张卡，再把吃算力的 DiT 和吃显存的 VAE 模型分开部署在不同的卡上，再加上量化，其实一些比较低端的卡也能完成视频模型…"
+    },
     {
       "id": "35f1fe34fc6989db2a04f20f5d5248849afdfc2d",
       "site_id": "featuredrss",
@@ -282,7 +281,7 @@
       "title": "刚开始的眼镜部分有点问题，应该是后面处理的时候出的问题，第一版预渲染没问题，我眼镜度数太高了，不太好搞",
       "url": "https://x.com/op7418/status/2138127023721865526",
       "published_at": "2026-12-30T04:16:21Z",
-      "summary": "刚开始的眼镜部分有点问题，应该是后面处理的时候出的问题，第一版预渲染没问题，我眼镜度数太高了，不太好搞💬1🔄0❤️11👀5424📊3⚡ Powered by xgo.ing"
+      "summary": "刚开始的眼镜部分有点问题，应该是后面处理的时候出的问题，第一版预渲染没问题，我眼镜度数太高了，不太好搞💬1🔄0❤️15👀6663📊3⚡ Powered by xgo.ing"
     },
     {
       "id": "6bca4a0d0763ba20e6fdc9a7500b0bf319757adb",
@@ -293,7 +292,7 @@
       "title": "技术栈和流程：\n\nPython + C++17 + Blender 5.2 + Cycles + Metal + OpenCV + NumPy + SciPy + FFmpeg\n\nMediaPipe ...",
       "url": "https://x.com/op7418/status/2138120707167141918",
       "published_at": "2026-12-30T03:51:15Z",
-      "summary": "技术栈和流程： Python + C++17 + Blender 5.2 + Cycles + Metal + OpenCV + NumPy + SciPy + FFmpeg MediaPipe 人脸追踪 + RVM 视频抠像 + DAViD 单目深度估计与表面法线重建 + ONNX Runtime 模型推理 光流运动补偿、三维空间反投影、自研 C++ 点云渲染器、程序化植被生长、HDR 环境光照重建、人物重打光、眼镜反射、景深与运动模糊💬10🔄3❤️84👀7569📊31⚡ Powered by xgo.ing"
+      "summary": "技术栈和流程： Python + C++17 + Blender 5.2 + Cycles + Metal + OpenCV + NumPy + SciPy + FFmpeg MediaPipe 人脸追踪 + RVM 视频抠像 + DAViD 单目深度估计与表面法线重建 + ONNX Runtime 模型推理 光流运动补偿、三维空间反投影、自研 C++ 点云渲染器、程序化植被生长、HDR 环境光照重建、人物重打光、眼镜反射、景深与运动模糊💬11🔄5❤️113👀9101📊41⚡ Powered by xgo.ing"
     },
     {
       "id": "07750f2df29313b26a61d57f2dcd7bb6e956c820",
@@ -304,7 +303,7 @@
       "title": "6.3 Astra 做的视频背景更换和 MR 特效\n\n零绿幕、零动作捕捉设备、零激光雷达，纯单目手机视频制作\n\n本来就是随便试试，没想到做的这么牛批！",
       "url": "https://x.com/op7418/status/2138120583703646329",
       "published_at": "2026-12-30T03:50:46Z",
-      "summary": "6.3 Astra 做的视频背景更换和 MR 特效 零绿幕、零动作捕捉设备、零激光雷达，纯单目手机视频制作 本来就是随便试试，没想到做的这么牛批！Your browser does not support the video tag.🔗 View on Twitter💬144🔄46❤️606👀58516📊282⚡ Powered by xgo.ing"
+      "summary": "6.3 Astra 做的视频背景更换和 MR 特效 零绿幕、零动作捕捉设备、零激光雷达，纯单目手机视频制作 本来就是随便试试，没想到做的这么牛批！Your browser does not support the video tag.🔗 View on Twitter💬168🔄65❤️826👀79607📊361⚡ Powered by xgo.ing"
     },
     {
       "id": "4fa6204e7c410d26c23213009eef8911e5df2ef7",
@@ -316,28 +315,6 @@
       "url": "https://x.com/op7418/status/2138083534619500560",
       "published_at": "2026-12-30T01:23:32Z",
       "summary": "转需，看起来很真实Zack Z@MENGYIZHANG10The neckline moves much more naturally than in my last test. At 0:08, the sides follow the body while the center drapes freely. I used #NeDO to guide the cloth and a reduced-order FEM model for two-way contact with soft tissue. #MetaCloth#UE5#GPT63Ast…"
-    },
-    {
-      "id": "d9b9061795d19d9f4c31fd3a2325965dc74c92c8",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google AI(@GoogleAI)",
-      "region": "global",
-      "title": "Check out how it works:\n\n1️⃣ You start broad: Give the system a rough baseline, and it guides you to...",
-      "url": "https://x.com/GoogleAI/status/2137940659055087652",
-      "published_at": "2026-12-29T15:55:48Z",
-      "summary": "Check out how it works: 1️⃣ You start broad: Give the system a rough baseline, and it guides you to break it into clear categories and exclusions (e.g., \"Healthy food includes salads and lean proteins, but excludes processed junk\"). 2️⃣ The AI system probes for the gray areas: Th…"
-    },
-    {
-      "id": "6b9f728027cb24ced222f64be009917c5147c23d",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "Google AI(@GoogleAI)",
-      "region": "global",
-      "title": "How can you train a model to understand subjective concepts like \"healthy food\" or \"inspiring art\"?\n...",
-      "url": "https://x.com/GoogleAI/status/2137940655716356180",
-      "published_at": "2026-12-29T15:55:47Z",
-      "summary": "How can you train a model to understand subjective concepts like \"healthy food\" or \"inspiring art\"? Traditional machine learning requires humans to give rigid labels and clear definitions right from the beginning. But the world is full of gray areas, and we often don't know our o…"
     }
   ]
 }
