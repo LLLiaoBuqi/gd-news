@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T00:48:02.219941Z",
+  "generated_at": "2026-12-31T07:36:23.946856Z",
   "enabled": true,
   "window_hours": 24,
-  "total_items": 5,
+  "total_items": 4,
   "feed_total": 12,
   "ok_feeds": 9,
   "failed_feeds": [
@@ -20,7 +20,7 @@
       "effective_feed_url": "https://rsshub.bestblogs.dev/anthropic/news",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1613,
+      "duration_ms": 407,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -34,7 +34,7 @@
       "effective_feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
       "ok": true,
       "item_count": 220,
-      "duration_ms": 72,
+      "duration_ms": 77,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -48,7 +48,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 562,
+      "duration_ms": 751,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -62,7 +62,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 553,
+      "duration_ms": 604,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -76,7 +76,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 537,
+      "duration_ms": 779,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -90,7 +90,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/8a1fc997e5c742e91ad7c253836c28ca3a69ccb1.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 416,
+      "duration_ms": 1073,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -118,7 +118,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1209,
+      "duration_ms": 758,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -132,7 +132,7 @@
       "effective_feed_url": "https://imjuya.github.io/juya-ai-daily/rss.xml",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 66,
+      "duration_ms": 22,
       "error": "404 Client Error: Not Found for url: https://imjuya.github.io/juya-ai-daily/rss.xml",
       "skipped": false,
       "skip_reason": null,
@@ -146,7 +146,7 @@
       "effective_feed_url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 644,
+      "duration_ms": 864,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -160,7 +160,7 @@
       "effective_feed_url": "rsshub://bilibili/user/video/385670211",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 0,
+      "duration_ms": 2,
       "error": "No connection adapters were found for 'rsshub://bilibili/user/video/385670211'",
       "skipped": false,
       "skip_reason": null,
@@ -174,7 +174,7 @@
       "effective_feed_url": "https://wechat2rss.bestblogs.dev/feed/d5ead392b0cf117d0ba4070e2261111fdde49711.xml",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1431,
+      "duration_ms": 1782,
       "error": null,
       "skipped": false,
       "skip_reason": null,
@@ -184,13 +184,24 @@
   "groups": {
     "domestic": {
       "label": "国内精选",
-      "total_items": 5,
+      "total_items": 4,
       "feed_total": 5,
       "ok_feeds": 4,
       "failed_feeds": [
         "https://imjuya.github.io/juya-ai-daily/rss.xml"
       ],
       "items": [
+        {
+          "id": "bb98103ba746cc9590ddcf5b055ddc494e41401a",
+          "site_id": "featuredrss",
+          "site_name": "常看博主精选",
+          "source": "歸藏(guizang.ai)(@op7418)",
+          "region": "domestic",
+          "title": "哈哈 就知道，为了庆祝新年，Codex 肯定还有一次重置。\n\nTibo 刚才说，他在宣布最后一次重置的时候，其实已经安排好了另一次重置。\n\n那感觉就是美国时间的 31 号白天或者零点进行重置，也就是我...",
+          "url": "https://x.com/op7418/status/2138489756262756372",
+          "published_at": "2026-12-31T04:17:43Z",
+          "summary": "哈哈 就知道，为了庆祝新年，Codex 肯定还有一次重置。 Tibo 刚才说，他在宣布最后一次重置的时候，其实已经安排好了另一次重置。 那感觉就是美国时间的 31 号白天或者零点进行重置，也就是我们这边明天下午前这段时间Tibo@thsottiauxI want to say that we’re sorry. The amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 As…"
+        },
         {
           "id": "343033b4956cca6b21c65a977695e29ea8a6d32b",
           "site_id": "featuredrss",
@@ -203,48 +214,26 @@
           "summary": "刚在微博刷到字节公关刘星辟谣说他们拿升腾 950 主要用来跑 Seedance 推理这个事情。 昇腾 950 有 144G 的 HBM 显存和 4.0T 的显存带宽，支持 8192 卡的直连，所以它拿出来就是为了做非常需要高显存吞吐的 LLM 大规模训练和高并发的 LLM 推理的。 而 DiT 视频模型生成一次并行处理海量时空块，它不像大语言模型那样每一个字都要放到 KV Cache 里、对显存要求极高。 用专家并行和序列并行切分到多张卡，再把吃算力的 DiT 和吃显存的 VAE 模型分开部署在不同的卡上，再加上量化，其实一些比较低端的卡也能完成视频模型…"
         },
         {
-          "id": "35f1fe34fc6989db2a04f20f5d5248849afdfc2d",
+          "id": "37c9fbcbe33dd4b86b43ea3edaa26dabd1c6ad2e",
           "site_id": "featuredrss",
           "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
+          "source": "卡尔的AI沃茨",
           "region": "domestic",
-          "title": "刚开始的眼镜部分有点问题，应该是后面处理的时候出的问题，第一版预渲染没问题，我眼镜度数太高了，不太好搞",
-          "url": "https://x.com/op7418/status/2138127023721865526",
-          "published_at": "2026-12-30T04:16:21Z",
-          "summary": "刚开始的眼镜部分有点问题，应该是后面处理的时候出的问题，第一版预渲染没问题，我眼镜度数太高了，不太好搞💬1🔄0❤️15👀6913📊3⚡ Powered by xgo.ing"
+          "title": "语音控制/3D白膜/动画复刻...年底是时候公开我的新AI视频制作工作流了",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247515376&idx=1&sn=ee339d73ca0f343976ae1aef796e7b72",
+          "published_at": "2026-12-30T11:47:00Z",
+          "summary": "总结到位！"
         },
         {
-          "id": "6bca4a0d0763ba20e6fdc9a7500b0bf319757adb",
+          "id": "a89d46febe04c97896c073329c0430336d2b750c",
           "site_id": "featuredrss",
           "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
+          "source": "阿真Irene",
           "region": "domestic",
-          "title": "技术栈和流程：\n\nPython + C++17 + Blender 5.2 + Cycles + Metal + OpenCV + NumPy + SciPy + FFmpeg\n\nMediaPipe ...",
-          "url": "https://x.com/op7418/status/2138120707167141918",
-          "published_at": "2026-12-30T03:51:15Z",
-          "summary": "技术栈和流程： Python + C++17 + Blender 5.2 + Cycles + Metal + OpenCV + NumPy + SciPy + FFmpeg MediaPipe 人脸追踪 + RVM 视频抠像 + DAViD 单目深度估计与表面法线重建 + ONNX Runtime 模型推理 光流运动补偿、三维空间反投影、自研 C++ 点云渲染器、程序化植被生长、HDR 环境光照重建、人物重打光、眼镜反射、景深与运动模糊💬11🔄6❤️120👀9437📊44⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "07750f2df29313b26a61d57f2dcd7bb6e956c820",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "6.3 Astra 做的视频背景更换和 MR 特效\n\n零绿幕、零动作捕捉设备、零激光雷达，纯单目手机视频制作\n\n本来就是随便试试，没想到做的这么牛批！",
-          "url": "https://x.com/op7418/status/2138120583703646329",
-          "published_at": "2026-12-30T03:50:46Z",
-          "summary": "6.3 Astra 做的视频背景更换和 MR 特效 零绿幕、零动作捕捉设备、零激光雷达，纯单目手机视频制作 本来就是随便试试，没想到做的这么牛批！Your browser does not support the video tag.🔗 View on Twitter💬171🔄72❤️884👀85364📊381⚡ Powered by xgo.ing"
-        },
-        {
-          "id": "4fa6204e7c410d26c23213009eef8911e5df2ef7",
-          "site_id": "featuredrss",
-          "site_name": "常看博主精选",
-          "source": "歸藏(guizang.ai)(@op7418)",
-          "region": "domestic",
-          "title": "转需，看起来很真实",
-          "url": "https://x.com/op7418/status/2138083534619500560",
-          "published_at": "2026-12-30T01:23:32Z",
-          "summary": "转需，看起来很真实Zack Z@MENGYIZHANG10The neckline moves much more naturally than in my last test. At 0:08, the sides follow the body while the center drapes freely. I used #NeDO to guide the cloth and a reduced-order FEM model for two-way contact with soft tissue. #MetaCloth#UE5#GPT63Ast…"
+          "title": "全网官方号都在整活的复古电视视频，完整制作教程来了。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzYzODgwNw%3D%3D&mid=2247499530&idx=1&sn=c9d0c2f1d52bd28238080a47b9d386a2",
+          "published_at": "2026-12-30T07:49:00Z",
+          "summary": "来学，用代码做好玩的视频！"
         }
       ]
     },
@@ -262,6 +251,17 @@
   },
   "items": [
     {
+      "id": "bb98103ba746cc9590ddcf5b055ddc494e41401a",
+      "site_id": "featuredrss",
+      "site_name": "常看博主精选",
+      "source": "歸藏(guizang.ai)(@op7418)",
+      "region": "domestic",
+      "title": "哈哈 就知道，为了庆祝新年，Codex 肯定还有一次重置。\n\nTibo 刚才说，他在宣布最后一次重置的时候，其实已经安排好了另一次重置。\n\n那感觉就是美国时间的 31 号白天或者零点进行重置，也就是我...",
+      "url": "https://x.com/op7418/status/2138489756262756372",
+      "published_at": "2026-12-31T04:17:43Z",
+      "summary": "哈哈 就知道，为了庆祝新年，Codex 肯定还有一次重置。 Tibo 刚才说，他在宣布最后一次重置的时候，其实已经安排好了另一次重置。 那感觉就是美国时间的 31 号白天或者零点进行重置，也就是我们这边明天下午前这段时间Tibo@thsottiauxI want to say that we’re sorry. The amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 As…"
+    },
+    {
       "id": "343033b4956cca6b21c65a977695e29ea8a6d32b",
       "site_id": "featuredrss",
       "site_name": "常看博主精选",
@@ -273,48 +273,26 @@
       "summary": "刚在微博刷到字节公关刘星辟谣说他们拿升腾 950 主要用来跑 Seedance 推理这个事情。 昇腾 950 有 144G 的 HBM 显存和 4.0T 的显存带宽，支持 8192 卡的直连，所以它拿出来就是为了做非常需要高显存吞吐的 LLM 大规模训练和高并发的 LLM 推理的。 而 DiT 视频模型生成一次并行处理海量时空块，它不像大语言模型那样每一个字都要放到 KV Cache 里、对显存要求极高。 用专家并行和序列并行切分到多张卡，再把吃算力的 DiT 和吃显存的 VAE 模型分开部署在不同的卡上，再加上量化，其实一些比较低端的卡也能完成视频模型…"
     },
     {
-      "id": "35f1fe34fc6989db2a04f20f5d5248849afdfc2d",
+      "id": "37c9fbcbe33dd4b86b43ea3edaa26dabd1c6ad2e",
       "site_id": "featuredrss",
       "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
+      "source": "卡尔的AI沃茨",
       "region": "domestic",
-      "title": "刚开始的眼镜部分有点问题，应该是后面处理的时候出的问题，第一版预渲染没问题，我眼镜度数太高了，不太好搞",
-      "url": "https://x.com/op7418/status/2138127023721865526",
-      "published_at": "2026-12-30T04:16:21Z",
-      "summary": "刚开始的眼镜部分有点问题，应该是后面处理的时候出的问题，第一版预渲染没问题，我眼镜度数太高了，不太好搞💬1🔄0❤️15👀6913📊3⚡ Powered by xgo.ing"
+      "title": "语音控制/3D白膜/动画复刻...年底是时候公开我的新AI视频制作工作流了",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247515376&idx=1&sn=ee339d73ca0f343976ae1aef796e7b72",
+      "published_at": "2026-12-30T11:47:00Z",
+      "summary": "总结到位！"
     },
     {
-      "id": "6bca4a0d0763ba20e6fdc9a7500b0bf319757adb",
+      "id": "a89d46febe04c97896c073329c0430336d2b750c",
       "site_id": "featuredrss",
       "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
+      "source": "阿真Irene",
       "region": "domestic",
-      "title": "技术栈和流程：\n\nPython + C++17 + Blender 5.2 + Cycles + Metal + OpenCV + NumPy + SciPy + FFmpeg\n\nMediaPipe ...",
-      "url": "https://x.com/op7418/status/2138120707167141918",
-      "published_at": "2026-12-30T03:51:15Z",
-      "summary": "技术栈和流程： Python + C++17 + Blender 5.2 + Cycles + Metal + OpenCV + NumPy + SciPy + FFmpeg MediaPipe 人脸追踪 + RVM 视频抠像 + DAViD 单目深度估计与表面法线重建 + ONNX Runtime 模型推理 光流运动补偿、三维空间反投影、自研 C++ 点云渲染器、程序化植被生长、HDR 环境光照重建、人物重打光、眼镜反射、景深与运动模糊💬11🔄6❤️120👀9437📊44⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "07750f2df29313b26a61d57f2dcd7bb6e956c820",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "6.3 Astra 做的视频背景更换和 MR 特效\n\n零绿幕、零动作捕捉设备、零激光雷达，纯单目手机视频制作\n\n本来就是随便试试，没想到做的这么牛批！",
-      "url": "https://x.com/op7418/status/2138120583703646329",
-      "published_at": "2026-12-30T03:50:46Z",
-      "summary": "6.3 Astra 做的视频背景更换和 MR 特效 零绿幕、零动作捕捉设备、零激光雷达，纯单目手机视频制作 本来就是随便试试，没想到做的这么牛批！Your browser does not support the video tag.🔗 View on Twitter💬171🔄72❤️884👀85364📊381⚡ Powered by xgo.ing"
-    },
-    {
-      "id": "4fa6204e7c410d26c23213009eef8911e5df2ef7",
-      "site_id": "featuredrss",
-      "site_name": "常看博主精选",
-      "source": "歸藏(guizang.ai)(@op7418)",
-      "region": "domestic",
-      "title": "转需，看起来很真实",
-      "url": "https://x.com/op7418/status/2138083534619500560",
-      "published_at": "2026-12-30T01:23:32Z",
-      "summary": "转需，看起来很真实Zack Z@MENGYIZHANG10The neckline moves much more naturally than in my last test. At 0:08, the sides follow the body while the center drapes freely. I used #NeDO to guide the cloth and a reduced-order FEM model for two-way contact with soft tissue. #MetaCloth#UE5#GPT63Ast…"
+      "title": "全网官方号都在整活的复古电视视频，完整制作教程来了。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzYzODgwNw%3D%3D&mid=2247499530&idx=1&sn=c9d0c2f1d52bd28238080a47b9d386a2",
+      "published_at": "2026-12-30T07:49:00Z",
+      "summary": "来学，用代码做好玩的视频！"
     }
   ]
 }
